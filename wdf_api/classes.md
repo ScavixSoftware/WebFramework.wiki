@@ -49,7 +49,6 @@
 
 
 * [FileInput](classes_lib_controls_form_fileinput.class#wiki-3a4c1f3462559faed0b00ac313fe02b6)
-* [FlashMovie](classes_lib_widgets_flashmovie.class#wiki-66da0d994ed2ab3bb28b9292792f6e0c)
 * [Form](classes_lib_controls_form_form.class#wiki-d359c6df99b25183d81f7d728b71de0e)
 * [FusionChart](classes_lib_fusioncharts_fusionchart.class#wiki-38048f8d20313b5f295c13de2467d16b)
 

@@ -107,7 +107,6 @@
 		* [uiNavigationItem](classes_lib_jquery-ui_uinavigationitem.class#wiki-83a5cb2672e5c6ec7aa8cdc043ffc1c3)
 		* [uiTreeNode](classes_lib_jquery-ui_uitreeview.class#wiki-3a2ddc0bb267df0961adc188f7f37e97)
 	* [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34)
-		* [FlashMovie](classes_lib_widgets_flashmovie.class#wiki-66da0d994ed2ab3bb28b9292792f6e0c)
 		* [GoogleAnalytics](classes_lib_widgets_googleanalytics.class#wiki-49c1f6ba43ca57e6df16f92e17e5052c)
 		* [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef)
 			* [SysAdmin](classes_essentials_admin_sysadmin.class#wiki-a0a02c22a8a05cda7b40dce67cd6e622)

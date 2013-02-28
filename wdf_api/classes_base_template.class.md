@@ -7,7 +7,7 @@ by this (base) class (see [Template::Make](classes_base_template.class#wiki-529a
 
 Extends: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
-Subclasses: [FlashMovie](classes_lib_widgets_flashmovie.class#wiki-66da0d994ed2ab3bb28b9292792f6e0c), [GoogleAnalytics](classes_lib_widgets_googleanalytics.class#wiki-49c1f6ba43ca57e6df16f92e17e5052c), [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef), [SocialBookmarks](classes_lib_widgets_socialbookmarks.class#wiki-36eb590bf4a8fe6abf999cb5bf3bb315)
+Subclasses: [GoogleAnalytics](classes_lib_widgets_googleanalytics.class#wiki-49c1f6ba43ca57e6df16f92e17e5052c), [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef), [SocialBookmarks](classes_lib_widgets_socialbookmarks.class#wiki-36eb590bf4a8fe6abf999cb5bf3bb315)
 
 ### <a id='0c9a39ec72ea85bbc8d757028c3a8d97'/>add2var
 Adds a value to an already defined var.	

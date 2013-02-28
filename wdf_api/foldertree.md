@@ -143,7 +143,6 @@
 			* [uiTreeView](classes_lib_jquery-ui_uitreeview.class#wiki-6866d79c9c16f07e6f78610966129cd7)
 			* [uiTreeNode](classes_lib_jquery-ui_uitreeview.class#wiki-3a2ddc0bb267df0961adc188f7f37e97)
 	* **widgets**
-		* [FlashMovie](classes_lib_widgets_flashmovie.class#wiki-66da0d994ed2ab3bb28b9292792f6e0c)
 		* [GoogleAnalytics](classes_lib_widgets_googleanalytics.class#wiki-49c1f6ba43ca57e6df16f92e17e5052c)
 		* [SocialBookmarks](classes_lib_widgets_socialbookmarks.class#wiki-36eb590bf4a8fe6abf999cb5bf3bb315)
 * **modules**
