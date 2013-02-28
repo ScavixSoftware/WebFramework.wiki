@@ -1,0 +1,60 @@
+# Classes in file lib/controls/form/select.class.php
+
+##  class <a id='e0626222614bdee31951d84c64e5e9ff'/>Select
+Represents a select element.
+
+Extends: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+Subclasses: [CurrencyFormatSelect](classes_lib_controls_locale_currencyformatselect.class#wiki-896b77430c88bb30f6e13243b2ab777e), [CurrencySelect](classes_lib_controls_locale_currencyselect.class#wiki-61082e690caaa824e0a89c2a1e0e7d4d), [DateTimeFormatSelect](classes_lib_controls_locale_datetimeformatselect.class#wiki-1f2e427f261322c48aca7e8d93d72026), [LanguageSelect](classes_lib_controls_locale_languageselect.class#wiki-024efd5411a9a2884209f4046fc29276), [RegionSelect](classes_lib_controls_locale_regionselect.class#wiki-24821a092b746a0ecdbf5d259251bf56), [TimezoneSelect](classes_lib_controls_locale_timezoneselect.class#wiki-26759f91f29a14a03e0041a43a237d4a)
+
+### <a id='8d74cb3cc688c778dcb6bda878aec846'/>AddGroup
+Creates an optgroup element.
+
+Definition: `public function AddGroup($label, $disabled=false)`
+
+Returns: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) `$this`
+
+Parameters:
+
+ * `string $label` The label text
+
+ * `bool $disabled` True if disabled
+
+### <a id='0e6a6b9eb32a4d55f277d45eff74250d'/>AddOption
+Creates an option element.
+
+Definition: `public function AddOption($value, $label, $selected=false, $htmlextra)`
+
+Returns: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) `$this`
+
+Parameters:
+
+ * `mixed $value` The value
+
+ * `mixed $label` An optional label
+
+ * `bool $selected` True if selected (hint: use [Select::SetCurrentValue](classes_lib_controls_form_select.class#wiki-9876521369855fc342384f7cb1e2e6a7) instead of evaluating selected state for each option)
+
+ * `string $htmlextra` This is so dirty that i'd say: deprecated
+
+### <a id='9876521369855fc342384f7cb1e2e6a7'/>SetCurrentValue
+Sets the current value.
+
+Definition: `public function SetCurrentValue($value)`
+
+Returns: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) `$this`
+
+Parameters:
+
+ * `mixed $value` The current value
+
+### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
+This is WDF constructor equivalent
+
+Definition: `public function __initialize($name=false)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `string $name` The name

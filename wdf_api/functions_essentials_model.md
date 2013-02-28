@@ -1,0 +1,68 @@
+# Functions in file essentials/model.php
+
+## <a id='1651127fe84fdc6e765ffa3b3eab45a0'/>model_init
+Initializes the model essential.
+
+Definition: `public function model_init()`
+
+Returns: `void`
+
+## <a id='4cf9857cc8af4e1e900e2afc9564828e'/>model_init_db
+Initializes a database connection.
+
+Definition: `public function model_init_db($name, $constr, $dstype)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $name` Alias name (like system, internal, data, mydb,...)
+
+ * `string $constr` Connection string
+
+ * `string $dstype` Datasource type
+
+## <a id='f08939fffeb6f3554aa519de2640b1b8'/>model_store
+**INTERNAL** Stores all connections states	
+
+
+## <a id='e8e93e7b3748e2b795ecccac10801221'/>model_datasource
+Get a database connection.
+
+Definition: `public function model_datasource($name)`
+
+Returns: [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) The database connection
+
+Parameters:
+
+ * `string $name` The datasource alias.
+
+## <a id='9ede339ac41731cc86905a23a8261286'/>model_datasource_name
+Get the name/alias of a given DataSource.
+
+Definition: `public function model_datasource_name($ds)`
+
+Returns: `string` the name/alias
+
+Parameters:
+
+ * `DataSource $ds` The datasource
+
+## <a id='2d07914b20cb8cf263b716e1895dd48f'/>model_build_connection_string
+Creates a valid connection string.
+
+Definition: `public function model_build_connection_string($type, $server, $username, $password, $database)`
+
+Returns: `string` A valid connection string
+
+Parameters:
+
+ * `string $type` Shouls be 'DataSource'
+
+ * `string $server` The Db server
+
+ * `string $username` The DB username
+
+ * `string $password` The DB password
+
+ * `string $database` The database name

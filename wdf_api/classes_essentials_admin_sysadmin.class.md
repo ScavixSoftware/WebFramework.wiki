@@ -1,0 +1,49 @@
+# Classes in file essentials/admin/sysadmin.class.php
+
+##  class <a id='a0a02c22a8a05cda7b40dce67cd6e622'/>SysAdmin
+WDF sysadmin page	
+This is a tweak mechanism that allows you to manage your application.	
+For example you can create strings, manage the cache and check the PHP configuration.
+
+Extends: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) &raquo; [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+Subclasses: [TranslationAdmin](classes_essentials_translation_poeditor_translationadmin.class#wiki-1c9350b228bf83f557a036b40603e330)
+
+### <a id='ab0cf104f39708eabd07b8cb67e149ba'/>Cache
+**INTERNAL** SysAdmin cache manager.	
+
+
+### <a id='e9d7fe3d71c4d21a000402ef557c13ee'/>CacheClear
+**INTERNAL** SysAdmin cache manager: clear event.	
+
+
+### <a id='4813627708d2b7a15de4ab28ae905f4b'/>CacheDel
+**INTERNAL** SysAdmin cache manager: delete event.	
+
+
+### <a id='087cd13392b7deb2e01523322ecaa26a'/>CacheDelMany
+**INTERNAL** SysAdmin cache manager: delete many event.	
+
+
+### <a id='9a0364b9e99bb480dd25e1f0284c8555'/>content
+**OVERRIDE** Redirects contents to inner content div	
+
+
+### <a id='88fa71f0a6e0dfedbb46d91cc0b37a50'/>Index
+**INTERNAL** SysAdmin index page.	
+
+
+### <a id='99dea78007133396a7b8ed70578ac6ae'/>Login
+**INTERNAL** SysAdmin login page.	
+
+
+### <a id='0323de4f66a1700e2173e9bcdce02715'/>Logout
+**INTERNAL** SysAdmin logout event.	
+
+
+### <a id='b2eed1c1b1823e58069496def3f45cba'/>PhpInfo
+**INTERNAL** SysAdmin phpinfo.	
+
+
+### <a id='fa6a5a3224d7da66d9e0bdec25f62cf0'/>Testing
+**INTERNAL** This is just an entry point for testing.	

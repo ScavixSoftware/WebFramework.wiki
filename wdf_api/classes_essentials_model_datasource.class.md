@@ -1,0 +1,259 @@
+# Classes in file essentials/model/datasource.class.php
+
+##  class <a id='54deb50017902b27c72b4f5361249106'/>DataSource
+Provides access to a database.	
+Use this to execute SQL statements directly when you need to do so.
+
+### <a id='fbb5ed502023d1104a639533914752cf'/>Affected_Rows
+**SHORTCUT** [DataSource::getAffectedRowsCount](classes_essentials_model_datasource.class#wiki-a0ae8933a2ed085ed0a76070389e0582)	
+
+
+### <a id='89e7f9b7714e31867d6d48a8503dd2b6'/>CacheDLookUp
+**SHORTCUT** to [DataSource::DLookUp](classes_essentials_model_datasource.class#wiki-a57ec97d28370e36b576f667fe3db23d) but uses cache	
+
+
+### <a id='64d64e9e6536ae92abc55f65014e9759'/>CacheExecuteScalar
+Same as ExecuteScalar, but uses the cache.
+
+Definition: `public function CacheExecuteScalar($sql, $prms, $lifetime)`
+
+Returns: `mixed` The first scalar
+
+Parameters:
+
+ * `string $sql` SQL statement
+
+ * `array $prms` Arguments for $sql
+
+ * `int $lifetime` Lifetime in seconds
+
+### <a id='dd7f8436b113da1395c17f2a4dbbbcbb'/>CacheExecuteSql
+Executes a statement and caches the result.	
+Of course returns the cached result if called again and cached result is still alive.
+
+Definition: `public function CacheExecuteSql($sql, $prms, $lifetime)`
+
+Returns: [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) The ResultSet
+
+Parameters:
+
+ * `string $sql` SQL statement
+
+ * `array $prms` Arguments for the query
+
+ * `int $lifetime` Lifetime in seconds
+
+### <a id='e307db07b3975fef922a80d07455ee5e'/>Database
+Returns the database name.
+
+Definition: `public function Database()`
+
+Returns: `string` The name
+
+### <a id='a57ec97d28370e36b576f667fe3db23d'/>DLookUp
+**SHORTCUT** for [DataSource::ExecuteScalar](classes_essentials_model_datasource.class#wiki-7a955658770c0158c4d80d87ace5d2fb)	
+
+
+### <a id='04fdbd7d6b670d9b63453e316ecd50c7'/>ErrorMsg
+Returns the last errormessage, if any.
+
+Definition: `public function ErrorMsg()`
+
+Returns: `string` The last error or false
+
+### <a id='e3f3ddae58e20e46bd8dac16a781f642'/>EscapeArgument
+Escapes an argument	
+The result will not contain escaping chars, but only perform an 'inner escaping'.	
+This is basically `substr($this->Quote,1,-1)`
+
+Definition: `public function EscapeArgument($value)`
+
+Returns: `string` escaped argument
+
+Parameters:
+
+ * `string $value` Argument to be escaped
+
+### <a id='40cd014b7b6251e3a22e6a45a73a64e1'/>Execute
+**SHORTCUT** [DataSource::ExecuteSql](classes_essentials_model_datasource.class#wiki-dc489dc71c5d505ceef7ea51b431faa5)	
+
+
+### <a id='7a955658770c0158c4d80d87ace5d2fb'/>ExecuteScalar
+Executes a query and returns the first column of the first row.
+
+Definition: `public function ExecuteScalar($sql, $prms)`
+
+Returns: `mixed` The first scalar
+
+Parameters:
+
+ * `string $sql` SQL statement
+
+ * `array $prms` Arguments for $sql
+
+### <a id='dc489dc71c5d505ceef7ea51b431faa5'/>ExecuteSql
+Executes an SQL statement.
+
+Definition: `public function ExecuteSql($sql, $parameter)`
+
+Returns: [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) The query result
+
+Parameters:
+
+ * `string $sql` SQL statement
+
+ * `array $parameter` Arguments
+
+### <a id='a0ae8933a2ed085ed0a76070389e0582'/>getAffectedRowsCount
+Gets the amount of rows affected by the last query.
+
+Definition: `public function getAffectedRowsCount()`
+
+Returns: `int` Number of affected rows
+
+### <a id='141d28cb1606cb8492d774d02014f771'/>GetDsn
+Returns the DSN
+
+Definition: `public function GetDsn()`
+
+Returns: `string` The Dsn
+
+### <a id='3246c0b37b5227af0faeefbb86ab0073'/>GetOne
+**SHORTCUT** [DataSource::ExecuteScalar](classes_essentials_model_datasource.class#wiki-7a955658770c0158c4d80d87ace5d2fb)	
+
+
+### <a id='c2ca16d048ec66e04bca283eab048ec2'/>Host
+Returns the database host.
+
+Definition: `public function Host()`
+
+Returns: `string` The host or false (for example sqlite has no host)
+
+### <a id='e56fbba1d674cb75c7832f2d12db6f47'/>LastInsertId
+Returns the id of the last inserted row.
+
+Definition: `public function LastInsertId($table=null)`
+
+Returns: `int` The last insert id
+
+Parameters:
+
+ * `string $table` The table to get last insert id for
+
+### <a id='1be90ebc1dd20466f6850b7f3f3f7ec3'/>ModelFromArray
+Creates a typed [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) from an array of data values.	
+Not nice, but fast.
+
+Definition: `public function ModelFromArray($type, $fields, $as_new=false)`
+
+Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) The created model
+
+Parameters:
+
+ * `string $type` Type of [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) class to create
+
+ * `array $fields` Data for the new model, keys must be columns, values will be assigned
+
+ * `bool $as_new` If true treats created Model as new instead of as if it was loaded from database.
+
+### <a id='1e1cc9bdeb2f29f5480106aec7e9bc48'/>Now
+Return now how the database sees it.
+
+Definition: `public function Now($seconds_to_add)`
+
+Returns: `string` String representing now
+
+Parameters:
+
+ * `int $seconds_to_add` Offset to now in seconds, may be negative too.
+
+### <a id='84882067e6b92f96122031b25a6de5a7'/>PageExecute
+Executes a pages query.	
+This will add LIMIT stuff to the statement.
+
+Definition: `public function PageExecute($sql, $items_per_page, $page, $parameter)`
+
+Returns: [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) The query result
+
+Parameters:
+
+ * `string $sql` SQL statement
+
+ * `int $items_per_page` Items per page
+
+ * `int $page` Page number (1-based!)
+
+ * `array $parameter` SQL arguments
+
+### <a id='dc647eb65e6711e155375218212b3964'/>Password
+Returns the database password.
+
+Definition: `public function Password()`
+
+Returns: `string` The password
+
+### <a id='f8199556cf6a62ca9268aa50c99b34a1'/>Prepare
+Prepares a statement
+
+Definition: `public function Prepare($sql)`
+
+Returns: [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) Prepared statement
+
+Parameters:
+
+ * `string $sql` SQL statement
+
+### <a id='66c1b4c7f3dc385b68a9fa903ccd016d'/>Query
+Entry point for anonymous queries.	
+If you dont want to write a [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) class for a table you can use this method to create an anonymous query:	
+```php	
+$entries = $dataSource->Query('my_bog_entries')->youngerThan('created',1,'month');	
+```
+
+Definition: `public function Query($tablename)`
+
+Returns: [CommonModel](classes_essentials_model_commonmodel.class#wiki-3542c90e3927dc9b058df8d8543eeea4) The query as CommonModel
+
+Parameters:
+
+ * `string $tablename` Name of table to query
+
+### <a id='7b9168e36a9292450ccea338a16ec967'/>QuoteArgument
+Quotes an argument
+
+Definition: `public function QuoteArgument($value)`
+
+Returns: `string` The quoted argument
+
+Parameters:
+
+ * `string $value` The argument to quote
+
+### <a id='a39b8155c9944a173238abcdb2b0590a'/>TableExists
+Checks if a table exists.
+
+Definition: `public function TableExists($name)`
+
+Returns: `bool` true or false
+
+Parameters:
+
+ * `string $name` Name of table to check
+
+### <a id='594f868259d13f56d91702f1ce6c9143'/>TableForType
+Returns the table where a [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) is stored.
+
+Definition: `public function TableForType($type)`
+
+Returns: `string` Table name
+
+Parameters:
+
+ * `string $type` Classname of [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) to check
+
+### <a id='f6039d44b29456b20f8f373155ae4973'/>Username
+Returns the database username.
+
+Definition: `public function Username()`
+
+Returns: `string` The username

@@ -1,0 +1,37 @@
+# Classes in file lib/jquery-ui/uibutton.class.php
+
+##  class <a id='5e904064988fda78cbf907dbf1dc9293'/>uiButton
+Wrapper around jQueryUI Butto	
+See http://jqueryui.com/button/
+
+Extends: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
+Overrides [Control::Make](classes_base_control.class#wiki-529a05ca6c1263aab080ec4f20754411) with own logic.
+
+Definition: `public static function Make($label, $onclick=false)`
+
+Returns: [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cbf907dbf1dc9293) The new button
+
+Parameters:
+
+ * `string $label` Label
+
+ * `string $onclick` OnClick JS code
+
+### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
+**OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
+
+
+### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
+This is WDF constructor equivalent
+
+Definition: `public function __initialize($text, $icon=false)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `string $text` Label
+
+ * `string $icon` Valid [uiControl::Icon](classes_lib_jquery-ui_uicontrol.class#wiki-817434295a673aed431435658b65d9a7)
