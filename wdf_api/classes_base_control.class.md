@@ -95,6 +95,21 @@ Parameters:
 
  * `object $extender` Object that shall extend this
 
+### <a id='8b04d5e3775d298e78455efc5ca404d5'/>first
+**SHORTCUT** [Control::get](classes_base_control.class#wiki-b5eda0a74558a342cf659187f06f746f)(0);	
+
+
+### <a id='b5eda0a74558a342cf659187f06f746f'/>get
+Gets the content at index $index.
+
+Definition: `public function get($index)`
+
+Returns: `mixed` Content at index $index
+
+Parameters:
+
+ * `int $index` Zerao based index of content to get
+
 ### <a id='f38848284c08dcf1d49f1cf0cad930d6'/>IsAllowedAttribute
 Checks if the given attribute is valid for a html element like this (depending on tag).
 
@@ -105,6 +120,10 @@ Returns: `bool` true if valid
 Parameters:
 
  * `string $attr` The attribute to check
+
+### <a id='98bd1c45684cf587ac2347a92dd7bb51'/>last
+**SHORTCUT** [Control::get](classes_base_control.class#wiki-b5eda0a74558a342cf659187f06f746f)(&ltlast_index;&gt;);	
+
 
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Static creator method	

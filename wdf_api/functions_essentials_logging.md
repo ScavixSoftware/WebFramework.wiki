@@ -109,6 +109,10 @@ Parameters:
 
  * `string $fieldname` Name of field/property to use as category ('name' will use $obj->name as category)
 
+## <a id='d3ab8d3e4586d41578f6454130af808e'/>log_write
+**SHORTCUT** Logs to specified severity	
+
+
 ## <a id='d7c2d06ed2d9bfcf381156a461260e97'/>log_trace
 **SHORTCUT** Logs to severity TRACE	
 

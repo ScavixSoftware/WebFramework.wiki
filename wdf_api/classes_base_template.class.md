@@ -126,6 +126,10 @@ Definition: `public function __construct()`
 
 Returns: NOT DOCUMENTED
 
+### <a id='85416c4a6608262c5210e698a76d7357'/>__get
+**INTERNAL** Magic method __get. See [Member overloading](http://ch2.php.net/manual/en/language.oop5.overloading.php#language.oop5.overloading.members)	
+
+
 ### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
 Override this method instead of writing a constructor.
 

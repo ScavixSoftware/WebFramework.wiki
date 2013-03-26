@@ -26,6 +26,7 @@
 * [cache_set](functions_system#wiki-2a8b2f4eb132ca7f301650ffd487097e)
 * [can_nocache](functions_system_functions#wiki-933e26e4eeadd2216eff3631e3675dcb)
 * [can_rewrite](functions_system_functions#wiki-4a60ad9adb8ede73e087075c2d528037)
+* [castObject](functions_system_functions#wiki-2fac7c538e4e94ef2559c2854c70749d)
 * [cfg_add](functions_system_functions#wiki-6b82fcf13a89c13f371707d784d37880)
 * [cfg_check](functions_system_functions#wiki-efe05d7298e0371550767e30f4630bd1)
 * [cfg_del](functions_system_functions#wiki-b27cd09ef4d0c16d3f1f09653519b40e)
@@ -174,6 +175,7 @@
 * [log_start_report](functions_essentials_logging#wiki-6d911062c88457fcbded181a7c376132)
 * [log_trace](functions_essentials_logging#wiki-d7c2d06ed2d9bfcf381156a461260e97)
 * [log_warn](functions_essentials_logging#wiki-ea3d558e653d0eb190a9925dc489696c)
+* [log_write](functions_essentials_logging#wiki-d3ab8d3e4586d41578f6454130af808e)
 
 ## M
 

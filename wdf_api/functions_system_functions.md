@@ -413,7 +413,7 @@ Parameters:
 
 ## <a id='027dbd52a478a18bb3db0433b4d39f51'/>system_glob
 Find pathnames matching a pattern.	
-glob() cant be used directly in foreach when open_basedir is set.	
+glob() cant be used directly in foreach when [open_basedir](http://www.php.net/manual/en/ini.core.php#ini.open-basedir) is set.	
 See https://bugs.php.net/bug.php?id=47358 and [glob](http://www.php.net/manual/en/function.glob.php)
 
 Definition: `public function system_glob($pattern, $flags)`
@@ -485,3 +485,26 @@ Returns: `array` The resulting array
 Parameters:
 
  * `mixed $data` Anything you want to be an array if it is not aready
+
+## <a id='2fac7c538e4e94ef2559c2854c70749d'/>castObject
+Casts an object to another type.	
+There are situations where PHP provides you with stdClasses where you want your own type.	
+This function casts any object into another one:	
+```php	
+class SomeClass { var $someProperty; }	
+class SomeOtherClass { }	
+$std = json_decode('{"someProperty":"someValue"}');	
+$typed = castObject($std,'SomeClass');	
+$othertyped = castObject($typed,'SomeOtherClass');	
+```
+See stackoverflow: [Convert/cast an stdClass object to another class](http://stackoverflow.com/questions/3243900/convert-cast-an-stdclass-object-to-another-class)
+
+Definition: `public function castObject($instance, $className)`
+
+Returns: `object` Typed object
+
+Parameters:
+
+ * `object $instance` Object of any type
+
+ * `string $className` Classname of the type you want

@@ -2,7 +2,8 @@
 
 ## <a id='f4d8b25e25360cbeee5fa0dd156e6f21'/>zend_init
 Initializes the zend module	
-This module provides access to the Zend framework from within the WDF.
+This module provides access to the Zend framework from within the WDF.	
+Note: We do not deliver a copy of the Zend Framework. Please set the path there manually: [cfg_set](functions_system_functions#wiki-427690182c0c7e6b1c960af62fd1d113)('zend','include_path','/path/to/zend/fw')
 
 Definition: `public function zend_init()`
 

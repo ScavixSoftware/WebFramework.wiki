@@ -20,6 +20,13 @@ Definition: `public function GetCellContentArray()`
 
 Returns: `array` Contents of all cells
 
+### <a id='ea300844766e6c1126a71ef12f12ffb8'/>GetCurrentRow
+Return the current row, if any.
+
+Definition: `public function GetCurrentRow()`
+
+Returns: [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7) The last added row object or false
+
 ### <a id='29557872d574cffb3659fe950f26c09f'/>GetMaxCellCount
 Returns the maximum cell count.	
 Loops thru all rows and finds the maximum count of cells in a row.

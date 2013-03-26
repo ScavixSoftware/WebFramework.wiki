@@ -294,6 +294,10 @@ Parameters:
 
  * `string $property` Property-/Fieldname
 
+### <a id='09722fe2ef483f3f68c279f9702d895f'/>isPast
+**SHORTCUT** [Model::olderThan](classes_essentials_model_model.class#wiki-b9c6d0b90a05f2cd7e36ec3d38916441)($property,0,'second')	
+
+
 ### <a id='72a44aae982abdd6672d5896c64a3c73'/>IsQuery
 Returns true is this is a query, false if this represents a datatset
 

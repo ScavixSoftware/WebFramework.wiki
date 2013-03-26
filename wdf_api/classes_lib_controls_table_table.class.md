@@ -94,6 +94,13 @@ Parameters:
 
  * `int $index` Zero based column index
 
+### <a id='ea300844766e6c1126a71ef12f12ffb8'/>GetCurrentRow
+Returns the current row, if any.
+
+Definition: `public function GetCurrentRow()`
+
+Returns: [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7) The current row object or false
+
 ### <a id='b8895fed19506ed3f587d76e9c50bb28'/>GetRowModel
 Gets the model for a specific row id.	
 Note that $row_id is the id of the [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7) object, not the index in the row listing!
