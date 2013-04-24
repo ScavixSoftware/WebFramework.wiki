@@ -174,7 +174,8 @@
 * [ToDoException](classes_system_objects#wiki-74a9769eab2d7ac9e892bc7df6529d2e)
 * [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7)
 * [TraceLogger](classes_essentials_logging_tracelogger.class#wiki-e77314c1d95bdf526e2c1ae097b13620)
-* [TranslationAdmin](classes_essentials_translation_poeditor_translationadmin.class#wiki-1c9350b228bf83f557a036b40603e330)
+* [TranslationAdmin](classes_essentials_translation_scavix_translationadmin.class#wiki-1c9350b228bf83f557a036b40603e330)
+* [TranslationAdminBase](classes_essentials_translation_translationadminbase.class#wiki-fe90201953bfdbb9e433e2b6f88ac100)
 * [Trendline](classes_lib_fusioncharts_trendline.class#wiki-95c88d69cb248dae432d70452874b22d)
 
 ## U

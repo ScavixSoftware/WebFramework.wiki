@@ -3,6 +3,20 @@
 ##  class <a id='c68b74b93436d41649e5ba0b88fa3b3e'/>AjaxResponse
 Helper class to easily create standard AJAX responses.
 
+### <a id='9306457580783c46e93b20fa39c4c2ce'/>AddScript
+Allows addition of scripts to responses.	
+Sometimes it is useful to add JS codes for immediate execution. In plain HTML request this	
+would be done with for example [Control::script](classes_base_control.class#wiki-3205c0ded576131ea255ad2bd38b0fb2)() which adds the script to the parent pages init method,	
+but for AJAX requests we need to go this way.
+
+Definition: `public function AddScript($script)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `array|string $script` script code or array of script codes to be added.
+
 ### <a id='902b0d55fddef6f8d651fe1035b7d4bd'/>Error
 Return an error.	
 If $abort_handling is true the clietside error handling will not be polled

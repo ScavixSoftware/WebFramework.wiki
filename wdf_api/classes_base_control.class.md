@@ -38,6 +38,26 @@ Parameters:
 
  * `mixed $target` Object of type [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) or [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef)
 
+### <a id='815be97df65d6c4b510cd07189c5347a'/>attr
+Attribute handling.	
+This method may be used in four different ways:	
+1. to get all attributes	
+2. to get one attribute	
+3. to set one attribute	
+4. to set many attributes	
+	
+To achieve this pass different parameters into like this:	
+1. $c->attr() returns all attributes	
+2. $c->attr('name') returns the 'name' attributes value	
+3. $c->attr('name','mycontrol') sets the 'name' attribute values	
+4. $c->attr(array('name'=>'myname','href'=>'my.domain')) sets 'name' and 'href' attribute values	
+	
+Note: Will return `$this` in cases 3. and 4. (the set cases).
+
+Definition: `public function attr()`
+
+Returns: `mixed` `$this`, an attribute value or an array of attribute values
+
 ### <a id='48f59366053b17a00fc4feaf9a0df38b'/>clearContent
 Clears all contents.
 

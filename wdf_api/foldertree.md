@@ -51,7 +51,10 @@
 		* [SessionBase](classes_essentials_session_sessionbase.class#wiki-f6f19dd0d8cd59b8979c57fd2020e8b6)
 	* **translation**
 		* **poeditor**
-			* [TranslationAdmin](classes_essentials_translation_poeditor_translationadmin.class#wiki-1c9350b228bf83f557a036b40603e330)
+			* [TranslationAdmin](classes_essentials_translation_scavix_translationadmin.class#wiki-1c9350b228bf83f557a036b40603e330)
+		* **scavix**
+			* [TranslationAdmin](classes_essentials_translation_scavix_translationadmin.class#wiki-1c9350b228bf83f557a036b40603e330)
+		* [TranslationAdminBase](classes_essentials_translation_translationadminbase.class#wiki-fe90201953bfdbb9e433e2b6f88ac100)
 * **lib**
 	* **controls**
 		* [Anchor](classes_lib_controls_anchor.class#wiki-a34285645af2703a9501db6fc881e5df)

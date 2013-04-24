@@ -153,8 +153,6 @@
 ## L
 
 
-* [ldif_to_array](functions_modules_textdata#wiki-5fd7e38104fa3081345effe8846745ad)
-* [ldif_valid](functions_modules_textdata#wiki-949dcd535812c0b01bbb089ab924ee2c)
 * [localization_init](functions_essentials_localization#wiki-a0dba1b11d887764420f3f0cc34f4321)
 * [localized_to_float_number](functions_essentials_localization#wiki-b0b0c06cae23fe9867afe73ac041852d)
 * [logging_add_category](functions_essentials_logging#wiki-94056a7c868ffd4f03ecb999a56930d4)
@@ -290,6 +288,7 @@
 * [textdata_init](functions_modules_textdata#wiki-13ce5342b92d28773074d4a858bf8399)
 * [timeframe_init](functions_modules_timeframe#wiki-45c8d9fa503b710aa344b78e9e90787d)
 * [translation_add_function](functions_essentials_translation#wiki-cf27964546c31929d9c5044f684fc689)
+* [translation_add_unknown_strings](functions_essentials_translation#wiki-1c7eb6d35908ca447fb8cb54c07431d8)
 * [translation_do_includes](functions_essentials_translation#wiki-afb59a75039d78ff173dd06de6d1534f)
 * [translation_ensure_nt](functions_essentials_translation#wiki-149f169c72503ab6507c500f7024f8b8)
 * [translation_init](functions_essentials_translation#wiki-90c1dfc5c6c5201248a586a7502f41dc)
@@ -307,12 +306,6 @@
 * [urlScheme](functions_system_functions#wiki-40a81e6c9ec3ddd61afa67438a4c9ffc)
 * [use_minified_file](functions_modules_minify#wiki-6baae0fe8b569142108f6cb0d9bced3e)
 * [utf8_clean](functions_system_functions#wiki-d05271ddd0de3b38e2d9fe220bd8e5b0)
-
-## V
-
-
-* [vcard_to_array](functions_modules_textdata#wiki-9571d8b3595d865b5bbce7bf83c9c81d)
-* [vcard_valid](functions_modules_textdata#wiki-0223c25c6ee133feac08b77554d2bbc0)
 
 ## W
 

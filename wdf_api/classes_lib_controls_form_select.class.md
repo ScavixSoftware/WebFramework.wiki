@@ -23,7 +23,7 @@ Parameters:
 ### <a id='0e6a6b9eb32a4d55f277d45eff74250d'/>AddOption
 Creates an option element.
 
-Definition: `public function AddOption($value, $label, $selected=false, $htmlextra)`
+Definition: `public function AddOption($value, $label, $selected=false, $opt_group=false)`
 
 Returns: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) `$this`
 
@@ -35,7 +35,21 @@ Parameters:
 
  * `bool $selected` True if selected (hint: use [Select::SetCurrentValue](classes_lib_controls_form_select.class#wiki-9876521369855fc342384f7cb1e2e6a7) instead of evaluating selected state for each option)
 
- * `string $htmlextra` This is so dirty that i'd say: deprecated
+ * `Control $opt_group` If given the option will be added to this optgroup element. Create one via [Select::CreateGroup](classes_lib_controls_form_select.class#wiki-db27061d418632341d465f9dcb240a2b).
+
+### <a id='db27061d418632341d465f9dcb240a2b'/>CreateGroup
+Creates an optgroup element and returns it.	
+Same as [Select::AddGroup](classes_lib_controls_form_select.class#wiki-8d74cb3cc688c778dcb6bda878aec846), but return the OptGroup [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) instead to `$this`.
+
+Definition: `public function CreateGroup($label, $disabled=false)`
+
+Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) OptGroup element
+
+Parameters:
+
+ * `string $label` The label text
+
+ * `bool $disabled` True if disabled
 
 ### <a id='9876521369855fc342384f7cb1e2e6a7'/>SetCurrentValue
 Sets the current value.
@@ -47,6 +61,17 @@ Returns: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee319
 Parameters:
 
  * `mixed $value` The current value
+
+### <a id='de5d7a1c8b618fecc81bd22b79ef798a'/>setName
+Sets the name attribute.
+
+Definition: `public function setName($name)`
+
+Returns: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) `$this`
+
+Parameters:
+
+ * `string $name` The type
 
 ### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
 This is WDF constructor equivalent

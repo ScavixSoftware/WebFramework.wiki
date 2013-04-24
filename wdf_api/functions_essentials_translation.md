@@ -35,6 +35,10 @@ Parameters:
 **INTERNAL** [preg_replace_callback](http://www.php.net/manual/en/function.preg-replace-callback.php) handler	
 
 
+## <a id='1c7eb6d35908ca447fb8cb54c07431d8'/>translation_add_unknown_strings
+**INTERNAL** Used to add some new/unknown strings to the translation system	
+
+
 ## <a id='078a594953d3b142f669263e4c593045'/>noTranslate
 Ensures that a specific content remains untranslated.	
 This may be useful when automatic translation would match one of you texts.	
