@@ -11,7 +11,7 @@ but for AJAX requests we need to go this way.
 
 Definition: `public function AddScript($script)`
 
-Returns: NOT DOCUMENTED
+Returns: `void`
 
 Parameters:
 
