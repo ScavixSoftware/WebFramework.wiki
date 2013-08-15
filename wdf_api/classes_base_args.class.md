@@ -18,6 +18,8 @@ the Args::setOrder() method (default is GPC -> Cookie overrides Post overrides G
 	
 See method commets for details.
 
+**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
+
 ### <a id='2dccd1ab3e03990aea77359831c85ca2'/>cookie
 **SHORTCUT** To access COOKIE values.	
 

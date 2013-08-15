@@ -3,6 +3,8 @@
 ##  class <a id='454811dd62c658e0dcdbf9c3f65d94e5'/>TableSchema
 Schema of a database table.
 
+**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
+
 ### <a id='ec11e42824cc051da701605af843cd20'/>ColumnNames
 Returns a list of column names.
 

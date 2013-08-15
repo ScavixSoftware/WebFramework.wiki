@@ -4,6 +4,8 @@
 Provides access to a database.	
 Use this to execute SQL statements directly when you need to do so.
 
+**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
+
 ### <a id='fbb5ed502023d1104a639533914752cf'/>Affected_Rows
 **SHORTCUT** [DataSource::getAffectedRowsCount](classes_essentials_model_datasource.class#wiki-a0ae8933a2ed085ed0a76070389e0582)	
 

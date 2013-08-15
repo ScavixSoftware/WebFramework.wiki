@@ -2,10 +2,13 @@
 
 ##  class <a id='e77314c1d95bdf526e2c1ae097b13620'/>TraceLogger
 Generates a machine readable log.	
-Use PHPTracer from scavix-wdf-tools repository to read these files.	
+Use WdfTracer to read these files.	
+https://github.com/ScavixSoftware/WebFramework/tree/master/tools	
 In fact writes a JSON encoded object per line that contains full tracing information.
 
-Extends: [Logger](classes_essentials_logging_logger.class#wiki-959112efd77bcbe18a8c9e70e3274220)
+**Namespace**: [ScavixWDF\Logging](namespacetree#wiki-b897984c0d896174d161daf5d576ebde)
+
+**Extends**: [Logger](classes_essentials_logging_logger.class#wiki-959112efd77bcbe18a8c9e70e3274220)
 
 ### <a id='efb2a684e4afb7d55e6147fbe5a332ee'/>write
 Writes a log entry.

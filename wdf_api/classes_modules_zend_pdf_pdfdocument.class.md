@@ -3,9 +3,9 @@
 ##  class <a id='0656c83bb41fda09a1c0333e522555f4'/>PdfDocument
 Extends <Zend_Pdf> with some useful/essential methods.
 
-Extends: [Zend_Pdf](http://framework.zend.com/)
+**Extends**: [Zend_Pdf](http://framework.zend.com/)
 
-Subclasses: [InvoicePdf](classes_modules_invoices_invoicepdf.class#wiki-85e9351d4f95619a38bf60c8ec41304b)
+**Subclasses**: [InvoicePdf](classes_modules_invoices_invoicepdf.class#wiki-85e9351d4f95619a38bf60c8ec41304b)
 
 ### <a id='69ffc67b42d7974f4d517a83d85b7c23'/>drawImage
 Drwas an image to the current page.

@@ -10,7 +10,9 @@ $dataSource->Query('my_db_table')->all();
 ```
 Will create a CommonModel and let you perform all chaining methods on it as if it was a real typed model.
 
-Extends: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
+
+**Extends**: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
 
 ### <a id='75123a1cfa4419846e9ee39334411ab9'/>GetTableName
 Returns the table name	

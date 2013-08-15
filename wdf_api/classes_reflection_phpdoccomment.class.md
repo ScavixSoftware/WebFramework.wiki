@@ -4,6 +4,8 @@
 Represents a PHP DocComment as described in http://en.wikipedia.org/wiki/PHPDoc	
 Use [PhpDocComment::Parse](classes_reflection_phpdoccomment.class#wiki-c9ad95228aa735bdda1aebf38da022af) to create an instance.
 
+**Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
+
 ### <a id='e33273b2352247772af501e6e17e5010'/>EnsureDescription
 Ensures that there's a short description set.
 
@@ -106,7 +108,7 @@ Returns: `bool` true or false
 
 ### <a id='c9ad95228aa735bdda1aebf38da022af'/>Parse
 Creates a PhpDocComment instance from a string	
-See [System_Reflector::getCommentObject](classes_reflection_system_reflector.class#wiki-ae9dfb9f35d7858a63cefcafa962ff0f) for how to use this best.
+See [WdfReflector::getCommentObject](classes_reflection_wdfreflector.class#wiki-ae9dfb9f35d7858a63cefcafa962ff0f) for how to use this best.
 
 Definition: `public static function Parse($comment)`
 

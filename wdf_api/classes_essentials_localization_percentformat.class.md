@@ -3,6 +3,8 @@
 ##  class <a id='deacf2ce984a090d1c25ab6169fa54a9'/>PercentFormat
 Helper class to deal with percent values.
 
+**Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
+
 ### <a id='520d0db389f362bf79ef56ca0af3dcab'/>Format
 Formats a number to a percent string.
 

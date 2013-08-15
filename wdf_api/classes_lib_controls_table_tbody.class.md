@@ -3,9 +3,11 @@
 ##  class <a id='c6fe630084a297e2eaea2c1fbcb8dbd7'/>TBody
 This is tbody in div annotation.
 
-Extends: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+**Namespace**: [ScavixWDF\Controls\Table](namespacetree#wiki-2f2870a08f5e5a9621415c3c41112991)
 
-Subclasses: [TFoot](classes_lib_controls_table_tfoot.class#wiki-6f152e7113f861c34f8554568769c37b), [THead](classes_lib_controls_table_thead.class#wiki-dcca76c14c5d7102df5bff480a155221)
+**Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+**Subclasses**: [TFoot](classes_lib_controls_table_tfoot.class#wiki-6f152e7113f861c34f8554568769c37b), [THead](classes_lib_controls_table_thead.class#wiki-dcca76c14c5d7102df5bff480a155221)
 
 ### <a id='c5386d723786b66e611019f62052eff7'/>GetCell
 **SHORTCUT** To get a cell from the current row ([Tr::GetCell](classes_lib_controls_table_tr.class#wiki-c5386d723786b66e611019f62052eff7))	

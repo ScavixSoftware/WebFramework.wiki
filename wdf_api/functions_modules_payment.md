@@ -12,4 +12,4 @@ Returns a list of payment providers.
 
 Definition: `public function payment_list_providers()`
 
-Returns: `array` List of [PaymentProvider](classes_modules_payment#wiki-0b0338e43c86ba9ae611bca2aea03774) objects
+Returns: `array` List of [PaymentProvider](classes_modules_payment_paymentprovider.class#wiki-0b0338e43c86ba9ae611bca2aea03774) objects

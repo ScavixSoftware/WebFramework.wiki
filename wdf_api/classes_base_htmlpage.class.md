@@ -4,11 +4,13 @@
 Base class for all Html pages.	
 Will perform all rendering and collect js, css, meta and more.
 
-Implements: [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
+**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
 
-Extends: [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+**Implements**: [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
 
-Subclasses: [SysAdmin](classes_essentials_admin_sysadmin.class#wiki-a0a02c22a8a05cda7b40dce67cd6e622)
+**Extends**: [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+**Subclasses**: [SysAdmin](classes_essentials_admin_sysadmin.class#wiki-a0a02c22a8a05cda7b40dce67cd6e622)
 
 ### <a id='8868a8ff0a6f03cb1daf58a955c20e3d'/>addCss
 Adds a link tag (type=css) to the page	

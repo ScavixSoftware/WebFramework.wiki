@@ -39,6 +39,7 @@
 * [classpath_add](functions_system_functions#wiki-6bf7b3c3e3fb22c853643abdeace6bae)
 * [constant_from_name](functions_system#wiki-d35de90916f0b503672b0f46b6807a2d)
 * [contains](functions_system_functions#wiki-857af22f119fefbfa24769ed2ad6d5e7)
+* [create_class_alias](functions_system#wiki-71d253de5b9f6c4991f45630f90f7358)
 * [create_storage_id](functions_essentials_session#wiki-c9c85650843366ace3051d93cd596c52)
 * [creditcard_check](functions_modules_creditcard#wiki-88a9a7162fd3313395b845c64c0eded5)
 * [creditcard_getnames](functions_modules_creditcard#wiki-edf8cdd30b41546bbc2225ea96ac97bd)
@@ -62,6 +63,7 @@
 ## E
 
 
+* [ends_iwith](functions_system_functions#wiki-af3793fe474730ba63dd2073bb87ed31)
 * [ends_with](functions_system_functions#wiki-6ed8b7b43ec4674c0ef761589e1581d4)
 * [equals](functions_essentials_session#wiki-51c3f59625962b899c03595d6cdfb284)
 * [execute_hooks](functions_system#wiki-885ec1e4e7847b7fc05ad16fffb03165)
@@ -70,6 +72,7 @@
 
 
 * [force_array](functions_system_functions#wiki-e4fe95882a3e67e7aca9b21e4588d5d8)
+* [fq_class_name](functions_system#wiki-1676e9a7246ad851469b152f80cd573a)
 
 ## G
 
@@ -84,6 +87,7 @@
 * [getString](functions_essentials_translation#wiki-6dcf13197d7a5901a5ad213f34001fe4)
 * [getStringLang](functions_essentials_translation#wiki-ff6bf725a6c40b552333fdaa49168a6b)
 * [getStringOrig](functions_essentials_translation#wiki-e8d4bc98f104737fc428b4d84a28beac)
+* [get_class_simple](functions_system_functions#wiki-89c0de762a82dc1730865fc7905c6c0a)
 * [get_coordinates_by_ip](functions_modules_geoip#wiki-3dfae228121c07c690a6d88606fa6cf0)
 * [get_countrycode_by_ip](functions_modules_geoip#wiki-b30631eb54d12c15e5590c77c736ebab)
 * [get_countryname_by_ip](functions_modules_geoip#wiki-64df3c5ec742149f69e3dbcee6b7e466)
@@ -265,7 +269,6 @@
 * [system_die](functions_system#wiki-1ca5ac7ae66ce286b72a98084029e58d)
 * [system_ensure_path_ending](functions_system_functions#wiki-8aa4d9f7fb8e8cf1e28b23acd7b90397)
 * [system_execute](functions_system#wiki-5d4c6455b2da0684810f81f147fcdf46)
-* [system_find](functions_system#wiki-e569a2b8ca25b18d5b04fe3bfea1c2fe)
 * [system_glob](functions_system_functions#wiki-027dbd52a478a18bb3db0433b4d39f51)
 * [system_glob_rec](functions_system_functions#wiki-3296f1e8f9ad18481b6c15dc1df23196)
 * [system_init](functions_system#wiki-dcc54ce1364334e3fbb9ae818cfd1fdd)

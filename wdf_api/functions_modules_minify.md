@@ -10,7 +10,7 @@ Returns: `void`
 
 ## <a id='ea072699da6bb0c74549e2241bf84528'/>minify_pre_render_handler
 Handler for HOOK_PRE_RENDER	
-Checks if there are minified files present as sets up WDF to use them.	
+Checks if there are minified files present as sets up ScavixWDF to use them.	
 Do not call this directly!
 
 Definition: `public function minify_pre_render_handler($args)`

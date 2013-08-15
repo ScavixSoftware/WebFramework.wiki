@@ -3,9 +3,11 @@
 ##  class <a id='51c45b795d5d18a3e4e0c37e8b20a141'/>Table
 An HTML table in DIV notation.
 
-Extends: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+**Namespace**: [ScavixWDF\Controls\Table](namespacetree#wiki-2f2870a08f5e5a9621415c3c41112991)
 
-Subclasses: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8), [uiTable](classes_lib_jquery-ui_uitable.class#wiki-7cf644a4b4e4185638c87fcac9d15ee1)
+**Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+**Subclasses**: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8), [uiTable](classes_lib_jquery-ui_uitable.class#wiki-7cf644a4b4e4185638c87fcac9d15ee1)
 
 ### <a id='7fc0bc1e96eae812dc6ceeba8e963022'/>AddDataToRow
 Adds a data object to the current row.	

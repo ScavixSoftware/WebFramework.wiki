@@ -3,6 +3,8 @@
 ##  class <a id='a84e70a2312c5c70650d9c364e5c527f'/>AjaxAction
 Helper class to build common JavaScript codes for usage in AJAX aware controls.
 
+**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
+
 ### <a id='70d9be9b139893aa6c69b5e77e614311'/>Confirm
 High level confirm procedure.	
 This will return a standard confirmation dialog that will perform the specified action	

@@ -1,12 +1,14 @@
-# Classes in file essentials/resources.php
+# Classes in file essentials/resources/wdfresource.class.php
 
 ##  class <a id='9bf47540f44ad4d0a9606152573e3329'/>WdfResource
-This is a wrapper/router for system (wdf) resources.	
+This is a wrapper/router for system (ScavixWDF) resources.	
 It tries to map *WdfResource* urls to the file in the local filessystem and writes it out using readfile().	
-This is to let users place the wdf folder outside the doc root while still beeing able to access resources in there	
+This is to let users place the ScavixWDF folder outside the doc root while still beeing able to access resources in there	
 without having to create a domain for that. Natually doing that would be better because faster!
 
-Implements: [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
+**Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
+
+**Implements**: [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
 
 ### <a id='32981a13284db7a021131df49e6cd203'/>js
 **INTERNAL** Returns a JS resource	

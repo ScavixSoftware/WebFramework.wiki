@@ -4,9 +4,11 @@
 Wraps a jQueryUI DatePicker	
 See http://jqueryui.com/datepicker/
 
-Extends: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+**Namespace**: [ScavixWDF\JQueryUI](namespacetree#wiki-7471c7e0039c6c62538840305c5464f4)
 
-Subclasses: [uiDateTimePicker](classes_lib_jquery-ui_uidatetimepicker.class#wiki-571f22afdcad7b7e2c48900b22b56311)
+**Extends**: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+**Subclasses**: [uiDateTimePicker](classes_lib_jquery-ui_uidatetimepicker.class#wiki-571f22afdcad7b7e2c48900b22b56311)
 
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
 **OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	

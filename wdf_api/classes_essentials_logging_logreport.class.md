@@ -14,6 +14,8 @@ if( $user ) $r->add("User",$user);
 log_report($r);	
 ```
 
+**Namespace**: [ScavixWDF\Logging](namespacetree#wiki-b897984c0d896174d161daf5d576ebde)
+
 ### <a id='34ec78fcc91ffb1e54cd85e4a0924332'/>add
 Adds information to the report.
 

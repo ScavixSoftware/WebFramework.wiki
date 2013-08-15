@@ -4,7 +4,9 @@
 Wraps a superfish menu control	
 See http://users.tpg.com.au/j_birch/plugins/superfish/
 
-Extends: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+**Namespace**: [ScavixWDF\Controls](namespacetree#wiki-afbdd231deebc87eb0f6baa6e7bb6d72)
+
+**Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='ccc92040c173cd0b9c6cc558f6646aa2'/>AddExternalItem
 Adds a new item to an external URL	
@@ -61,7 +63,9 @@ Returns: `array` List of [SuperfishMenuItem](classes_lib_controls_superfishmenu.
 Represents a menu item in a [SuperfishMenu](classes_lib_controls_superfishmenu.class#wiki-bf1666fd6bab3dc5d79c02d4225e8398).	
 May also be a subitem to another [SuperfishMenuItem](classes_lib_controls_superfishmenu.class#wiki-6af246f911fb2235db0552e75b1451ff)
 
-Extends: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+**Namespace**: [ScavixWDF\Controls](namespacetree#wiki-afbdd231deebc87eb0f6baa6e7bb6d72)
+
+**Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='ccc92040c173cd0b9c6cc558f6646aa2'/>AddExternalItem
 Adds a subitem to an external URL	

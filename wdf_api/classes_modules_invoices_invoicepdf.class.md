@@ -3,7 +3,7 @@
 ##  class <a id='85e9351d4f95619a38bf60c8ec41304b'/>InvoicePdf
 This is a PDF document with some invoice specific features.
 
-Extends: [PdfDocument](classes_modules_zend_pdf_pdfdocument.class#wiki-0656c83bb41fda09a1c0333e522555f4) &raquo; [Zend_Pdf](http://framework.zend.com/)
+**Extends**: [PdfDocument](classes_modules_zend_pdf_pdfdocument.class#wiki-0656c83bb41fda09a1c0333e522555f4) &raquo; [Zend_Pdf](http://framework.zend.com/)
 
 ### <a id='55c0010271ffa56800e55196d9acd283'/>AddItem
 Adds an item to the invoice.

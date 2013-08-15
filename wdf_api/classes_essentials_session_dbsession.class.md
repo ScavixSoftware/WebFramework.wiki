@@ -5,7 +5,9 @@ A DB Session handler.
 THIS WHOLE CLASS IS UNTESTED!!!	
 Still just prototype from the times when session handling was initially implemented
 
-Extends: [SessionBase](classes_essentials_session_sessionbase.class#wiki-f6f19dd0d8cd59b8979c57fd2020e8b6)
+**Namespace**: [ScavixWDF\Session](namespacetree#wiki-f4f962d579053c46c366847eaad311aa)
+
+**Extends**: [SessionBase](classes_essentials_session_sessionbase.class#wiki-f6f19dd0d8cd59b8979c57fd2020e8b6)
 
 ### <a id='f2a6c498fb90ee345d997f888fce3b18'/>Delete
 **IMPLEMENTS** [SessionBase::Delete](classes_essentials_session_sessionbase.class#wiki-f2a6c498fb90ee345d997f888fce3b18)	

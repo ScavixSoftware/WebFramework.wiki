@@ -5,6 +5,8 @@ Represents culture information.
 See http://msdn.microsoft.com/en-us/library/system.globalization.cultureinfo%28v=vs.71%29.aspx	
 for some theory
 
+**Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
+
 ### <a id='a28ab681a2b25cddb7c94338767aa3c2'/>DefaultRegion
 Gets the default region.	
 If set, will return the current Region.

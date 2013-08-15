@@ -52,9 +52,9 @@ Parameters:
  * `string $mod` The name of the module (not the path!)
 
 ## <a id='dcc54ce1364334e3fbb9ae818cfd1fdd'/>system_init
-Initializes the Scavix WDF.	
+Initializes the Scavix ScavixWDF.	
 This is one of two essential functions you must know about.	
-Initializes the complete WDF, loads all essentials and defined modules and initializes them,	
+Initializes the complete ScavixWDF, loads all essentials and defined modules and initializes them,	
 prepares the session and writes out some headers (from config too).
 
 Definition: `public function system_init($application_name, $skip_header=false, $logging_category=false)`
@@ -101,7 +101,7 @@ Parameters:
 Executes the current request.	
 This is the second of two essential functions.	
 It runs the actual execution. If fact it is the only place where you will	
-find an [echo](/manual/en/function.echo.php) in the WDF code.
+find an [echo](/manual/en/function.echo.php) in the ScavixWDF code.
 
 Definition: `public function system_execute()`
 
@@ -425,27 +425,6 @@ Parameters:
 
  * `string $host_or_ip` Hostname or IP to be checked
 
-## <a id='e569a2b8ca25b18d5b04fe3bfea1c2fe'/>system_find
-Finds all objects of a given classname in the given content.	
-Used to query a complete object tree for specific classes.	
-Currently only used in uiDatabaseTable, so may be removed if we find a better way.
-
-Definition: `public function system_find($content, $classname, $result, $recursion, $stack)`
-
-Returns: `bool` true if something is found
-
-Parameters:
-
- * `array $content` Content to search in
-
- * `string $classname` Classname to find
-
- * `array $result` Found objects
-
- * `int $recursion` INTERNAL
-
- * `array $stack` INTERNAL
-
 ## <a id='f1f5a7de86e24d129b7888c77ed7f0bd'/>cache_get
 Returns a value from the wdf cache.	
 There are multiple caches: SESSION and global.	
@@ -663,3 +642,10 @@ Returns: `mixed` An array containing the rendered strings
 Parameters:
 
  * `array $array_of_objects` Array of objects
+
+## <a id='71d253de5b9f6c4991f45630f90f7358'/>create_class_alias
+**INTERNAL** Called from the autoloader and used for backwards compatibility: This is needed for projects that do not yet use WDF with namespaces).	
+
+
+## <a id='1676e9a7246ad851469b152f80cd573a'/>fq_class_name
+**INTERNAL** Maps a classname given as string to a full qualified class identifier.	

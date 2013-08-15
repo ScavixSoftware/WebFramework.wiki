@@ -3,11 +3,13 @@
 ## abstract class <a id='8e0b76eaf181bf93240896711abf859b'/>GoogleVisualization
 Base class for google visualization controls.
 
-Implements: [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
+**Namespace**: [ScavixWDF\Google](namespacetree#wiki-16b8a3fc30ccafe840ac79ecaa37d393)
 
-Extends: [GoogleControl](classes_lib_google_googlecontrol.class#wiki-fb737e17205e2271e777caea0f597892) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+**Implements**: [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
 
-Subclasses: [gvAreaChart](classes_lib_google_gvareachart.class#wiki-7e9a4d5e122632276647ba33886f255e), [gvBarChart](classes_lib_google_gvbarchart.class#wiki-b629ed600e75d858273484427434a00b), [gvColumnChart](classes_lib_google_gvcolumnchart.class#wiki-bdce5979d2eb9a129131167b512cf97a), [gvGeoChart](classes_lib_google_gvgeochart.class#wiki-7adf4d433c738d256b8a17a2b993edcd), [gvPieChart](classes_lib_google_gvpiechart.class#wiki-a9dd5a7c9c5893bbac294cf74f78ce34), [gvTable](classes_lib_google_gvtable.class#wiki-6d17a3c60aba3ff427eb1a1fb8f2b5bf)
+**Extends**: [GoogleControl](classes_lib_google_googlecontrol.class#wiki-fb737e17205e2271e777caea0f597892) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+**Subclasses**: [gvAreaChart](classes_lib_google_gvareachart.class#wiki-7e9a4d5e122632276647ba33886f255e), [gvBarChart](classes_lib_google_gvbarchart.class#wiki-b629ed600e75d858273484427434a00b), [gvColumnChart](classes_lib_google_gvcolumnchart.class#wiki-bdce5979d2eb9a129131167b512cf97a), [gvGeoChart](classes_lib_google_gvgeochart.class#wiki-7adf4d433c738d256b8a17a2b993edcd), [gvPieChart](classes_lib_google_gvpiechart.class#wiki-a9dd5a7c9c5893bbac294cf74f78ce34), [gvTable](classes_lib_google_gvtable.class#wiki-6d17a3c60aba3ff427eb1a1fb8f2b5bf)
 
 ### <a id='dcd7b0024c6600282fcf4411571e6bf9'/>addDataRow
 Adds a data row.	

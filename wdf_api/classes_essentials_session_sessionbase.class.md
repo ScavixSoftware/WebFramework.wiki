@@ -5,11 +5,13 @@ Base class for SessionHandlers.
 Implements basic functionalities and defines some more as	
 abstract which must be implemented by inherited classes.
 
-Subclasses: [DbSession](classes_essentials_session_dbsession.class#wiki-89dda6cfbd96fe0b6fe06681ba13e9a8), [PhpSession](classes_essentials_session_phpsession.class#wiki-c55db4f4ff8315b49a522fd7b312bd9c)
+**Namespace**: [ScavixWDF\Session](namespacetree#wiki-f4f962d579053c46c366847eaad311aa)
+
+**Subclasses**: [DbSession](classes_essentials_session_dbsession.class#wiki-89dda6cfbd96fe0b6fe06681ba13e9a8), [PhpSession](classes_essentials_session_phpsession.class#wiki-c55db4f4ff8315b49a522fd7b312bd9c)
 
 ### <a id='a4545ad333ff41c182f4ea050e04e8b5'/>CreateId
 Creates a object id	
-WDF will create IDs for [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) objects automatically and ensures uniqueness for	
+ScavixWDF will create IDs for [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) objects automatically and ensures uniqueness for	
 the whole session. This method creates such an id based on the given objects classname.	
 It will store it to `$obj->_storage_id` and return it.
 
@@ -87,7 +89,7 @@ Parameters:
 
 ### <a id='63e990cae50543723e60745fccef173a'/>RequestId
 Returns a (new) request id	
-WDF creates a new ID for every request and passed it to every subsequent AJAX call.	
+ScavixWDF creates a new ID for every request and passed it to every subsequent AJAX call.	
 This method does the real magic and creates a new request id or returns the current.
 
 Definition: `public function RequestId()`
@@ -131,7 +133,7 @@ Calls [store_object](functions_essentials_session#wiki-2bcb5b3e5dce680ae57c3aae8
 objects really match the serialized ones. This is needed because fields/properties can change after	
 the initial save and our caching will hide that from system.	
 	
-No need to call this manually, WDF will do!
+No need to call this manually, ScavixWDF will do!
 
 Definition: `public function Update()`
 

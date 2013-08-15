@@ -3,7 +3,9 @@
 ##  class <a id='9df306f03daedccf83f5e2983dbb5422'/>MySql
 MySQL database driver.
 
-Implements: [IDatabaseDriver](classes_essentials_model_driver_idatabasedriver.class#wiki-83dc15b791033247d2ca63dda2028449)
+**Namespace**: [ScavixWDF\Model\Driver](namespacetree#wiki-433a37cdee7ffdafc25c5e1ab6963b7e)
+
+**Implements**: [IDatabaseDriver](classes_essentials_model_driver_idatabasedriver.class#wiki-83dc15b791033247d2ca63dda2028449)
 
 ### <a id='6b463f2cc2f409da62a14ee5fe4b816a'/>createTable
 **IMPLEMENTS** [IDatabaseDriver::createTable](classes_essentials_model_driver_idatabasedriver.class#wiki-6b463f2cc2f409da62a14ee5fe4b816a)	

@@ -4,10 +4,12 @@
 We use this to test access to controllers.
 All controllers must implement this interface
 
+**Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
+
 ##  class <a id='8e2732da78358e2815cafb7dd802ce07'/>WdfException
 Transparently wraps Exceptions thus providing a way to catch them easily while still having the original
 Exception information.	
-Using static [WdfException::Raise](classes_system_objects#wiki-36ec8dc76bf55896199b1276242944af)() method you can pass in multiple arguments. WDF will try to detect	
+Using static [WdfException::Raise](classes_system_objects#wiki-36ec8dc76bf55896199b1276242944af)() method you can pass in multiple arguments. ScavixWDF will try to detect	
 if there's an exception object given and use it (the first one detected) as inner exception object.	
 ```php	
 WdfException::Raise('My simple test');	
@@ -15,9 +17,11 @@ WdfException::Raise('My simple test2',$obj_to_debug_1,'and',$obj_to_debug_2);
 try{ $i=42/0; }catch(Exception $ex){ WdfException::Raise('That was stupid!',$ex); }	
 ```
 
-Extends: [Exception](http://www.php.net/manual/en/class.exception.php)
+**Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
 
-Subclasses: [ToDoException](classes_system_objects#wiki-74a9769eab2d7ac9e892bc7df6529d2e), [WdfDbException](classes_system_objects#wiki-5354ab88b2a6ad50e58a6379a25ca1c8)
+**Extends**: [Exception](http://www.php.net/manual/en/class.exception.php)
+
+**Subclasses**: [ToDoException](classes_system_objects#wiki-74a9769eab2d7ac9e892bc7df6529d2e), [WdfDbException](classes_system_objects#wiki-5354ab88b2a6ad50e58a6379a25ca1c8)
 
 ### <a id='86f1b51550543322cd1d584eef2b2d90'/>getCodeEx
 Calls this or the inner exceptions getCode() method.	
@@ -89,11 +93,15 @@ Returns: `void`
 Thrown when something still needs investigation	
 We use this like this: `ToDoException::Raise('Not yet implemented')`
 
-Extends: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; [Exception](http://www.php.net/manual/en/class.exception.php)
+**Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
+
+**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; [Exception](http://www.php.net/manual/en/class.exception.php)
 
 ##  class <a id='5354ab88b2a6ad50e58a6379a25ca1c8'/>WdfDbException
 Thrown from all database related system parts	
 All code in the model essential (essentials/model.php + essentials/model/*) use this instead of WdfException.	
 Just to have everyting nicely wrapped.
 
-Extends: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; [Exception](http://www.php.net/manual/en/class.exception.php)
+**Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
+
+**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; [Exception](http://www.php.net/manual/en/class.exception.php)

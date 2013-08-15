@@ -174,7 +174,7 @@ Parameters:
 
 ## <a id='41042607c869800412b9434d71e3d247'/>default_string
 'Registers' a string in the translation system with a default value.	
-This is used in WDF when components require user-interaction without forcing the implementor to	
+This is used in ScavixWDF when components require user-interaction without forcing the implementor to	
 create 100ths of strings as the first he must do.
 
 Definition: `public function default_string($constant, $text)`

@@ -11,9 +11,11 @@ $some_does = MyModelClass::Make()->orAll()->like('firstname','%john%')->equal('l
 foreach( $some_does as $sd ) echo $sd;	
 ```
 
-Implements: [Iterator](http://www.php.net/manual/en/class.iterator.php) [Countable](http://www.php.net/manual/en/class.countable.php) [ArrayAccess](http://www.php.net/manual/en/class.arrayaccess.php)
+**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
 
-Subclasses: [CommonModel](classes_essentials_model_commonmodel.class#wiki-3542c90e3927dc9b058df8d8543eeea4)
+**Implements**: [Iterator](http://www.php.net/manual/en/class.iterator.php) [Countable](http://www.php.net/manual/en/class.countable.php) [ArrayAccess](http://www.php.net/manual/en/class.arrayaccess.php)
+
+**Subclasses**: [CommonModel](classes_essentials_model_commonmodel.class#wiki-3542c90e3927dc9b058df8d8543eeea4)
 
 ### <a id='a181a603769c1f98ad927e7367c7aa51'/>all
 Ensures a valid select query.	
@@ -333,7 +335,7 @@ Parameters:
 Check if a fields value is LIKE another value.	
 See http://www.w3schools.com/sql/sql_like.asp
 
-Definition: `public function like($property, $value)`
+Definition: `public function like($property, $value, $flipped=false)`
 
 Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
 
@@ -342,6 +344,8 @@ Parameters:
  * `string $property` Property-/Fieldname
 
  * `mixed $value` Value to check against
+
+ * `bool $flipped` If true, expects the roles of $property and $value switched
 
 ### <a id='aa9f73eea60a006820d0f8768bc8a3fc'/>limit
 **SHORTCUT** [Model::page](classes_essentials_model_model.class#wiki-71860c77c6745379b0d44304d66b6a13)(0,$limit);	
@@ -581,6 +585,19 @@ Parameters:
 
  * `int $items` Maximum items to return
 
+### <a id='5075140835d0bc504791c76b04c33d2b'/>process
+Calls a callback function for each result dataset.	
+Callback function will receive each row as [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) object and must return the (eventually changed) [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) object.	
+Note that this method will not clone the result, but return the object itself!
+
+Definition: `public function process($callback)`
+
+Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) Returns `$this`
+
+Parameters:
+
+ * `mixed $callback` Anonymous callback function
+
 ### <a id='66c1b4c7f3dc385b68a9fa903ccd016d'/>Query
 Queries the database for [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)s but using an SQL statement.	
 Use this if you do not like the QueryBuilder or if you have really complicated queries.
@@ -597,6 +614,15 @@ Parameters:
 
  * `DataSource $datasource` Use this datasource
 
+### <a id='53e61336bb49ec978968786b07dea50b'/>results
+Returns an array containing all results.	
+In fact you may use the [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) itself in foreach loops or stuff, but sometimes	
+it is better to get a plain array. For example if you need to test with [is_array](http://www.php.net/manual/en/function.is-array.php).
+
+Definition: `public function results()`
+
+Returns: `array` Array of results (may be empty)
+
 ### <a id='1015307c21fadb78521ae845ea7074f7'/>rewind
 **IMPLEMENTS** [Iterator::rewind](http://www.php.net/manual/en/iterator.rewind.php)	
 
@@ -605,7 +631,7 @@ Parameters:
 Check if a fields value is RLIKE another value.	
 MySQL specific: see http://dev.mysql.com/doc/refman/5.1/en/regexp.html
 
-Definition: `public function rlike($property, $value)`
+Definition: `public function rlike($property, $value, $flipped=false)`
 
 Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
 
@@ -614,6 +640,8 @@ Parameters:
  * `string $property` Property-/Fieldname
 
  * `mixed $value` Value to check against
+
+ * `bool $flipped` If true switches the roles of $property and $value
 
 ### <a id='cc3021f05ef05afc5762f5607222975a'/>SanitizeValues
 Uses <system_sanitize_parameters> to sanitze all field values.

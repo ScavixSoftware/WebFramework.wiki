@@ -3,7 +3,9 @@
 ##  class <a id='c40f926ec9d29fb3e38f11c21602aea6'/>ImageLink
 &lt;a&gt; element containing an &lt;img&gt;
 
-Extends: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+**Namespace**: [ScavixWDF\Controls](namespacetree#wiki-afbdd231deebc87eb0f6baa6e7bb6d72)
+
+**Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='40d4d354b32c7259bcb82379de2deb67'/>GetImage
 Gets the inner image.

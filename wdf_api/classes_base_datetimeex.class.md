@@ -3,7 +3,9 @@
 ##  class <a id='db78c362b1a080c25a40fccf6816153d'/>DateTimeEx
 Extends [DateTime](http://www.php.net/manual/en/class.datetime.php) with sime useful methods.
 
-Extends: [DateTime](http://www.php.net/manual/en/class.datetime.php)
+**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
+
+**Extends**: [DateTime](http://www.php.net/manual/en/class.datetime.php)
 
 ### <a id='9d8d2d5ab12b515182a505f54db7f538'/>Age
 Calculates the age in x	

@@ -5,7 +5,9 @@ This is our own Statement class
 There are some difficulties with PHPs PDOStatement class as it will not allow us to override all methods (Traversable hides Iterator).	
 So we cannot simply inherit from there, but must wrap it.
 
-Implements: [Iterator](http://www.php.net/manual/en/class.iterator.php) [ArrayAccess](http://www.php.net/manual/en/class.arrayaccess.php)
+**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
+
+**Implements**: [Iterator](http://www.php.net/manual/en/class.iterator.php) [ArrayAccess](http://www.php.net/manual/en/class.arrayaccess.php)
 
 ### <a id='558b85e80332fbf11c050345f0bb9f8e'/>bindValue
 Overrides parent to capture arguments	
@@ -158,6 +160,22 @@ Definition: `public function LogDebug()`
 
 Returns: `void`
 
+### <a id='a867c1a0d3db388d7c0f547895c65380'/>MergeSql
+Merges arguments into an SQL statement.	
+Note that this is meant for debug output only!
+
+Definition: `public static function MergeSql($ds, $sql, $arguments)`
+
+Returns: `string` Merged statement
+
+Parameters:
+
+ * `DataSource $ds` [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) used to escape the arguments ([DataSource::EscapeArgument](classes_essentials_model_datasource.class#wiki-e3f3ddae58e20e46bd8dac16a781f642))
+
+ * `string $sql` SQL statement
+
+ * `array $arguments` Array of arguments
+
 ### <a id='d0cab90d8d20d57e2f2b9be52f7dd25d'/>next
 **IMPLEMENTS** [Iterator::next](http://www.php.net/manual/en/iterator.next.php)	
 
@@ -176,6 +194,10 @@ Returns: `void`
 
 ### <a id='953a5899650dbe1ec17e60caea723dd8'/>offsetUnset
 **IMPLEMENTS** [ArrayAccess::offsetUnset](http://www.php.net/manual/en/arrayaccess.offsetunset.php)	
+
+
+### <a id='53e61336bb49ec978968786b07dea50b'/>results
+**SHORTCUT** [ResultSet::fetchAll](classes_essentials_model_resultset.class#wiki-b52e4f8aa7bf7a6b27166b881c34d9ad).	
 
 
 ### <a id='1015307c21fadb78521ae845ea7074f7'/>rewind
@@ -214,4 +236,6 @@ Parameters:
 **INTERNAL** Extends PDOStatement so that we can easily capture calling [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106)	
 
 
-Extends: [PDOStatement](http://www.php.net/manual/en/class.pdostatement.php)
+**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
+
+**Extends**: [PDOStatement](http://www.php.net/manual/en/class.pdostatement.php)

@@ -3,6 +3,8 @@
 ##  class <a id='369686331c93d55e587441143ccdf427'/>Localization
 Helper class to wrap some tool functions.
 
+**Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
+
 ### <a id='f17c2d125db6ccba633f9c527533de00'/>detectCulture
 Tries to detect the culture for the remote user.
 

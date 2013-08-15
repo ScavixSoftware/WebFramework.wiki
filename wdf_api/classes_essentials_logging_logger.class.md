@@ -6,7 +6,9 @@ Do not use this directly but the functions in logging.php instead.
 Will ensure that logging information is writte to specified files.	
 Will also take care of rotating the logs and cleaning up old logfiles.
 
-Subclasses: [TraceLogger](classes_essentials_logging_tracelogger.class#wiki-e77314c1d95bdf526e2c1ae097b13620)
+**Namespace**: [ScavixWDF\Logging](namespacetree#wiki-b897984c0d896174d161daf5d576ebde)
+
+**Subclasses**: [TraceLogger](classes_essentials_logging_tracelogger.class#wiki-e77314c1d95bdf526e2c1ae097b13620)
 
 ### <a id='3aea34a0cc77bcae22b69f2e35012688'/>addCategory
 Adds a category

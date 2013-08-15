@@ -43,7 +43,8 @@
 			* [WdfPdoStatement](classes_essentials_model_resultset.class#wiki-0cc94d8bea5461afa3dd837ce14c6626)
 		* [SelectQuery](classes_essentials_model_selectquery.class#wiki-9e18b615a0b4c55cde1b831716ea4d85)
 		* [TableSchema](classes_essentials_model_tableschema.class#wiki-454811dd62c658e0dcdbf9c3f65d94e5)
-	* [WdfResource](classes_essentials_resources#wiki-9bf47540f44ad4d0a9606152573e3329)
+	* **resources**
+		* [WdfResource](classes_essentials_resources_wdfresource.class#wiki-9bf47540f44ad4d0a9606152573e3329)
 	* **session**
 		* [DbSession](classes_essentials_session_dbsession.class#wiki-89dda6cfbd96fe0b6fe06681ba13e9a8)
 		* [PhpSession](classes_essentials_session_phpsession.class#wiki-c55db4f4ff8315b49a522fd7b312bd9c)
@@ -152,13 +153,12 @@
 	* **invoices**
 		* [InvoicePdf](classes_modules_invoices_invoicepdf.class#wiki-85e9351d4f95619a38bf60c8ec41304b)
 	* **payment**
-		* [PaymentProvider](classes_modules_payment#wiki-0b0338e43c86ba9ae611bca2aea03774)
-		* [IShopOrder](classes_modules_payment#wiki-1c67f96d00c3c22f1ab9002cd0e3acbb)
-		* [ShopOrderAddress](classes_modules_payment#wiki-064d187135f42d9d24f043d594a29c6c)
-		* [IShopOrderItem](classes_modules_payment#wiki-97745ff2e14aebb2225c7647a8a059bc)
-	* **payment**
 		* [Gate2Shop](classes_modules_payment_gate2shop.class#wiki-9108b16eb29d91556814735f87bd5dc5)
+		* [IShopOrder](classes_modules_payment_ishoporder.class#wiki-1c67f96d00c3c22f1ab9002cd0e3acbb)
+		* [IShopOrderItem](classes_modules_payment_ishoporderitem.class#wiki-97745ff2e14aebb2225c7647a8a059bc)
+		* [PaymentProvider](classes_modules_payment_paymentprovider.class#wiki-0b0338e43c86ba9ae611bca2aea03774)
 		* [PayPal](classes_modules_payment_paypal.class#wiki-ad69e733ebae8d264bccaa38d68830e8)
+		* [ShopOrderAddress](classes_modules_payment_shoporderaddress.class#wiki-064d187135f42d9d24f043d594a29c6c)
 		* [TestingPaymentProvider](classes_modules_payment_testingpaymentprovider.class#wiki-93310ce0fb01fda9c188427a37e08702)
 	* **timeframe**
 		* [ITimeframeDataobject](classes_modules_timeframe#wiki-ad1992e63a37a9f052f7cec547cd2336)
@@ -172,9 +172,9 @@
 	* [PublicAttribute](classes_reflection_publicattribute.class#wiki-c18d5cded690ce3dc18a5d231052e216)
 	* [RequestParamAttribute](classes_reflection_requestparamattribute.class#wiki-3b979a957f9e8a5e775eab3d032c3a5d)
 	* [ResourceAttribute](classes_reflection_resourceattribute.class#wiki-dd7bc5b5307b8c55cf6110310bc47628)
-	* [System_Attribute](classes_reflection_system_attribute.class#wiki-b9881ade1432a5fe4156fc29faa253ae)
-	* [System_ReflectionMethod](classes_reflection_system_reflectionmethod.class#wiki-bfe2e3c736466d8c38e8047a11d25275)
-	* [System_Reflector](classes_reflection_system_reflector.class#wiki-b02a7948c620cd30a9c8a6b1634ac939)
+	* [WdfAttribute](classes_reflection_wdfattribute.class#wiki-050fd79d90004f09bc5ad9caaf0a93da)
+	* [WdfReflectionMethod](classes_reflection_wdfreflectionmethod.class#wiki-e774e750a52cc541605f2aec50ead477)
+	* [WdfReflector](classes_reflection_wdfreflector.class#wiki-8de27681613d9e686d769041a1a73184)
 * **system_objects**
 	* [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
 	* [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07)

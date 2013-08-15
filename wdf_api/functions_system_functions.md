@@ -266,6 +266,20 @@ Parameters:
 
  * `string $end` The end to be checked
 
+## <a id='af3793fe474730ba63dd2073bb87ed31'/>ends_iwith
+Checks if a string ends with another one.	
+Same as [ends_with](functions_system_functions#wiki-6ed8b7b43ec4674c0ef761589e1581d4) but ignores case.
+
+Definition: `public function ends_iwith($string, $end)`
+
+Returns: `bool` true or false
+
+Parameters:
+
+ * `string $string` String to check
+
+ * `string $end` The end to be checked
+
 ## <a id='d2664d0431a31b992b8d5aba00a947e3'/>is_in
 Tests if the first given argument is one of the others.	
 Use like this: `is_in('nice','Hello','nice','World')`	
@@ -508,3 +522,18 @@ Parameters:
  * `object $instance` Object of any type
 
  * `string $className` Classname of the type you want
+
+## <a id='89c0de762a82dc1730865fc7905c6c0a'/>get_class_simple
+Returns the classname for the given object.	
+This function ignores all namespace stuff and only return the good old classname.	
+Not sure if we will need it for a longer time, but in fact it IS needed for namespace redesign.
+
+Definition: `public function get_class_simple($object, $lower_case=false)`
+
+Returns: `string` Simplified classname
+
+Parameters:
+
+ * `object $object` The object to get the classname from
+
+ * `bool $lower_case` What do you think?
