@@ -649,3 +649,56 @@ Parameters:
 
 ## <a id='1676e9a7246ad851469b152f80cd573a'/>fq_class_name
 **INTERNAL** Maps a classname given as string to a full qualified class identifier.	
+
+
+## <a id='1f5d459517a87d8d97595992aa50f869'/>system_process_running
+Checks if a process it still running.	
+Note that this depends on [shell_exec](http://www.php.net/manual/en/function.shell-exec.php)(), so make sure it not  disabled in `php.ini`.
+
+Definition: `public function system_process_running($pid)`
+
+Returns: `bool` true if running, else false
+
+Parameters:
+
+ * `int $pid` Process id to check
+
+## <a id='e34702ee0d2fb7ae4dbcb483dda83198'/>system_get_lock
+Creates a named lock.	
+This is useful in some special cases where different PHP processes are creating for example datasets that must be	
+unique. So use it like this:	
+```php	
+system_get_lock('creating_something');	
+// do critical things	
+system_release_lock('creating_something');	
+```
+Note that [system_get_lock](functions_system#wiki-e34702ee0d2fb7ae4dbcb483dda83198) will check all existent locks if the processes that created them are still running	
+by using [system_process_running](functions_system#wiki-1f5d459517a87d8d97595992aa50f869)(). That one depends on [shell_exec](http://www.php.net/manual/en/function.shell-exec.php)() so make sure it is not disabled.	
+Another note to the datasource argument: This defaults to 'internal' and the 'internal' datasource defaults to 'sqlite:memory'.	
+So if you dont change this the locks will have no effect beyond process bounds!
+
+Definition: `public function system_get_lock($name, $datasource, $timeout)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $name` A name for the lock.
+
+ * `mixed $datasource` Name of datasource to use or [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) object itself.
+
+ * `int $timeout` Timeout in seconds (an Exception will be thrown on timeout).
+
+## <a id='a6a02bfca4e5ac88460a9344ca968b86'/>system_release_lock
+Releases a named lock.	
+See [system_get_lock](functions_system#wiki-e34702ee0d2fb7ae4dbcb483dda83198)() for details about this.
+
+Definition: `public function system_release_lock($name, $datasource)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $name` Name of the lock to release
+
+ * `mixed $datasource` Name of datasource to use or [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) object itself.

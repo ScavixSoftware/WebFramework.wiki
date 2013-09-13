@@ -537,3 +537,15 @@ Parameters:
  * `object $object` The object to get the classname from
 
  * `bool $lower_case` What do you think?
+
+## <a id='25a91ab8d861ffc636b40352d5590c39'/>is_assoc
+Checks if an array is associative.	
+Stolen from [stackoverflow.com](http://stackoverflow.com/questions/173400/php-arrays-a-good-way-to-check-if-an-array-is-associative-or-sequential/4254008#4254008)
+
+Definition: `public function is_assoc($array)`
+
+Returns: `bool` true if $array contains at least one key that is not numeric
+
+Parameters:
+
+ * `array $array` Input array

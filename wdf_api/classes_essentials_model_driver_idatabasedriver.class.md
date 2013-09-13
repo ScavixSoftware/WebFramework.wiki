@@ -63,7 +63,7 @@ Parameters:
 ### <a id='d82703cad4dbaac43ff442d1131f7765'/>getSaveStatement
 Creates a valid save statement to store an object into the database.
 
-Definition: `public function getSaveStatement($model, $args)`
+Definition: `public function getSaveStatement($model, $args, $columns_to_update=false)`
 
 Returns: `string` SQL statement with argument placeholders for all change columns (see $args)
 
@@ -72,6 +72,8 @@ Parameters:
  * `Model $model` The model to store
 
  * `array $args` <b>OUT:</b>The values extracted from $model that have changed wince last save (or all if new object)
+
+ * `array $columns_to_update` If given only these fields will be updated. If not Model tries to detect changed columns automatically.
 
 ### <a id='600affe7cad0fb2fa17b1052467488de'/>getTableSchema
 Returns the schema of a table.

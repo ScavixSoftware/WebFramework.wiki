@@ -652,11 +652,16 @@ Returns: `void`
 
 ### <a id='c9cc8cce247e49bae79f15173ce97354'/>Save
 Saves this model to the database.	
-New datasets will be inserted, loaded ones will be updated automatically.
+New datasets will be inserted, loaded ones will be updated automatically.	
+If $columns_to_update is given only those columns will be stored. This may be useful to avoid DB conflicts in multithread scenarios.
 
-Definition: `public function Save()`
+Definition: `public function Save($columns_to_update=false)`
 
 Returns: `boolean` In fact always true, WdfDbException will be thrown in error case
+
+Parameters:
+
+ * `array $columns_to_update` If given only these fields will be updated. If not Model tries to detect changed columns automatically.
 
 ### <a id='a27a6549ade38cc036f7b8c58a840510'/>scalar
 Returns a single value from the first result object in the query.	
@@ -692,6 +697,16 @@ Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086
 ### <a id='9af6de1e20c0aee5176e05aeb9d84cc2'/>TypeOf
 **INTERNAL** Wrapper around private method to allow overriding without breaking internal functionality	
 
+
+### <a id='06933067aafd48425d67bcb01bba5cb6'/>Update
+Passes all given arguments as array to the Save method.	
+Use it like this: `$model->Update('age','last_action');`	
+when you want to ensure that only these columns are written.	
+See [Model::Save](classes_essentials_model_model.class#wiki-c9cc8cce247e49bae79f15173ce97354)() for more information.
+
+Definition: `public function Update()`
+
+Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
 
 ### <a id='9f7d0ee82b6a6ca7ddeae841f3253059'/>valid
 **IMPLEMENTS** [Iterator::valid](http://www.php.net/manual/en/iterator.valid.php)	
