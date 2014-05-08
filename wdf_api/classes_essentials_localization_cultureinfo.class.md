@@ -35,12 +35,37 @@ Returns: [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2
 **SHORTCUT** [DateTimeFormat::Format](classes_essentials_localization_datetimeformat.class#wiki-520d0db389f362bf79ef56ca0af3dcab)	
 
 
+### <a id='666f4509a92fd841a0621ed307f51a48'/>FormatDuration
+Formats a duration given in seconds as string.	
+Format is like this:	
+```php	
+$ci = Localozation::getBrowserCulture();	
+$with_days = $ci->FormatDuration(86500);      // "1 d 00:01:40"	
+$no_days   = $ci->FormatDuration(86500,true); // "24:01:40"	
+```
+	
+This is not very nicely globalozed, but it works for now.
+
+Definition: `public function FormatDuration($durationInSeconds, $days_as_hours=false)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `int $durationInSeconds` Duration to be formatted
+
+ * `bool $days_as_hours` If true, no days will be printed, but hours may extend the 23 mark return string Formatted duration string
+
 ### <a id='ef2ffa20222bf75697984445d6e45dde'/>FormatInt
 **SHORTCUT** <NumberFormat::Format($number, 0)	
 
 
 ### <a id='7d1742cece37080e9d0dad2322062097'/>FormatNumber
 **SHORTCUT** [NumberFormat::Format](classes_essentials_localization_numberformat.class#wiki-520d0db389f362bf79ef56ca0af3dcab)($number, $decimals, $use_plain)	
+
+
+### <a id='d39687beb038bf339f4cd7ea2e2cdcc4'/>FormatPercent
+**SHORTCUT** <PercentFormat::Format($number)	
 
 
 ### <a id='5c5aa3b4c6ce2108e0ad4495577e93db'/>FormatTime

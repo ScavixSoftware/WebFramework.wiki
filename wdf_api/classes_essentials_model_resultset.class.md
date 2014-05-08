@@ -43,6 +43,7 @@ Returns all values for a specified column
 Will build an array with all values for the specified column in this result sets rows.	
 ```php	
 $ids = $dataSource->ExecuteSql("SELECT * FROM my_table WHERE id<1000")->Enumerate("id");	
+$tables = $dataSource->ExecuteSql("SHOW TABLES")->Enumerate(0);	
 ```
 
 Definition: `public function Enumerate($column_name, $distinct=true)`
@@ -51,7 +52,7 @@ Returns: `type`
 
 Parameters:
 
- * `string $column_name` Column to enumerate values for
+ * `int|string $column_name` Column to enumerate values for. If an integer is given will see that as zero-based index.
 
  * `bool $distinct` True to array_unique, false to keep duplicates
 

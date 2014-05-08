@@ -189,3 +189,41 @@ Parameters:
 
 ## <a id='3b84f8cfd144e7211160037ebacbf0e7'/>tds
 **SHORTCUT** for [default_string](functions_essentials_translation#wiki-41042607c869800412b9434d71e3d247)($constant, $text)	
+
+
+## <a id='de9f1dac804851c925ca40a7e067fc91'/>set_trans_data
+**SHORTCUT** for [clear_trans_data](functions_essentials_translation#wiki-f3a5bb66414efca1b82156881897f11c)() followed by [add_trans_data](functions_essentials_translation#wiki-91e8260eb741b778b8f4bc414c5b7217)($name,$data)	
+
+
+## <a id='91e8260eb741b778b8f4bc414c5b7217'/>add_trans_data
+Adds data to the automatic translation system.	
+Use this to add a bunch of data to the translation system.	
+Sample is best to understand:	
+```php	
+function SomeControllersInitMethod()	
+{	
+$str_const = default_string('TXT_TEST','Hello {user.name}! I want to tell you all about {product.name}. Is {user.email} your email address?');	
+add_trans_data('user',UserModel::Make()->eq('id',1)->current());	
+add_trans_data('product',ProductModel::Make()->eq('id',1)->current());	
+$this->content($str_content);	
+}	
+```
+
+Definition: `public function add_trans_data($name, $data, $depth)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $name` Name of the data
+
+ * `mixed $data` The data do add. Can be int, bool string, object, array, ...
+
+ * `int $depth` Current recursion depth. Ignore this, it's internal only.
+
+## <a id='f3a5bb66414efca1b82156881897f11c'/>clear_trans_data
+Clears the translation data store.
+
+Definition: `public function clear_trans_data()`
+
+Returns: NOT DOCUMENTED

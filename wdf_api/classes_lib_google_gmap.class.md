@@ -91,6 +91,17 @@ Parameters:
 
  * `string $type` One of gMap::ROADMAP, gMap::SATELLITE, gMap::HYBRID, gMap::TERRAIN
 
+### <a id='65b15adebf1d9ae4d6c0bece4c8fb7c6'/>setUiDisabled
+En-/Disabled the default map UI
+
+Definition: `public function setUiDisabled($disabled=false)`
+
+Returns: [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575) `$this`
+
+Parameters:
+
+ * `bool $disabled` If true UI will be disabled
+
 ### <a id='554e74e87e1cca93d3284df2c688b243'/>setZoom
 Sets the maps zoom level.
 

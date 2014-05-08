@@ -124,6 +124,19 @@ Parameters:
 
  * `int $pre_execute_hook_type` Type of Hook to be executed pre call
 
+## <a id='7797267736885abcb91d4f6bf46f5946'/>system_exit
+Terminats the current run and presents a result to the browser.
+
+Definition: `public function system_exit($result=null, $die=true)`
+
+Returns: `void`
+
+Parameters:
+
+ * `mixed $result` The result that shall be passed to the browser
+
+ * `bool $die` If true uses [die](/manual/en/function.die.php)() for output, else uses [echo](/manual/en/function.echo.php)()
+
 ## <a id='1ca5ac7ae66ce286b72a98084029e58d'/>system_die
 Terminats the current run.	
 Will be called from exception and error handlers. You may, call this directly, but we	
@@ -679,7 +692,7 @@ So if you dont change this the locks will have no effect beyond process bounds!
 
 Definition: `public function system_get_lock($name, $datasource, $timeout)`
 
-Returns: `void`
+Returns: `void|bool` Returns true|false only if $timeout is <=0. Else will return nothing or throw an exception
 
 Parameters:
 
@@ -687,7 +700,7 @@ Parameters:
 
  * `mixed $datasource` Name of datasource to use or [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) object itself.
 
- * `int $timeout` Timeout in seconds (an Exception will be thrown on timeout).
+ * `int $timeout` Timeout in seconds (an Exception will be thrown on timeout). If <=0 will return immediately true|false
 
 ## <a id='a6a02bfca4e5ac88460a9344ca968b86'/>system_release_lock
 Releases a named lock.	

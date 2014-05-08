@@ -549,3 +549,40 @@ Returns: `bool` true if $array contains at least one key that is not numeric
 Parameters:
 
  * `array $array` Input array
+
+## <a id='d630b26d96d94df85186b21e7c619dd9'/>ifnull
+Returns the first property of an object that is not null.	
+Requires at least two parameters. The first must be an object or array to check.	
+All others represent property/key names that shall be checked for existance.	
+```php	
+$data = array('name'=>'helloworld','display_name'=>'Hello World!');	
+$result = ifnull($data,'email','username','display_name','name');	
+// $result is now "Hello World!"	
+```
+
+Definition: `public function ifnull()`
+
+Returns: `mixed` The first non-null value or null of none found
+
+## <a id='09bf96e249f57fe6540506b9a029368a'/>sif
+Shorthand IF funcation.	
+This function is something similar to the ?: syntax for IF control structures.	
+Complicated to explain, here's a sample:	
+```php	
+$a = true ? 1 : true ? 2 : 3;    // -> 2	
+$a = true ? 1 : (true ? 2 : 3);  // -> 1	
+$b = sif(true,1,sif(true,2,3));  // -> 1	
+```
+So we use [sif](functions_system_functions#wiki-09bf96e249f57fe6540506b9a029368a) to get readable code in a one-liner.
+
+Definition: `public function sif($condition, $true_value, $false_value)`
+
+Returns: `mixed` $true_value or $false_value
+
+Parameters:
+
+ * `bool $condition` Condition to check
+
+ * `mixed $true_value` Returnvalue if $condition is true
+
+ * `mixed $false_value` Returnvalue if $condition is false

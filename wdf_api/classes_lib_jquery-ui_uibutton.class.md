@@ -8,6 +8,21 @@ See http://jqueryui.com/button/
 
 **Extends**: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
+### <a id='982f4b0f3e972d5bbc10de722b9f2d4a'/>LinkTo
+Creates javascript code to redirect elsewhere on button click.
+
+Definition: `public function LinkTo($controller, $method, $data)`
+
+Returns: [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cbf907dbf1dc9293) `$this`
+
+Parameters:
+
+ * `mixed $controller` The page to be loaded (can be [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) or string)
+
+ * `$method` NOT DOCUMENTED
+
+ * `array|string $data` Optional data to be passed
+
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Overrides [Control::Make](classes_base_control.class#wiki-529a05ca6c1263aab080ec4f20754411) with own logic.
 

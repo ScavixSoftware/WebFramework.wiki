@@ -40,6 +40,10 @@ Parameters:
 **SHORTCUT** [Form::AddInput](classes_lib_controls_form_form.class#wiki-07622e7dca9f7f3ef2549e33dc4620d8)('password',$name,$value)	
 
 
+### <a id='4f31dd21ecc448d455f08dd1f7f6841a'/>AddSelect
+**SHORTCUT** [Form::AddInput](classes_lib_controls_form_form.class#wiki-07622e7dca9f7f3ef2549e33dc4620d8)('file',$name,$value)	
+
+
 ### <a id='4d628d5217c4bcc912733e5e1f979e53'/>AddSubmit
 Creates and adds a [SubmitButton](classes_lib_controls_form_submitbutton.class#wiki-103a6245152f9c38b7a8a7129cea7b70).
 

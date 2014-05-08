@@ -89,7 +89,7 @@ Parameters:
 Adds a meta tag to the page	
 Like this &lt;meta name='$name' content='$content' scheme='$scheme'/&gt;
 
-Definition: `public function addMeta($name, $content, $scheme)`
+Definition: `public function addMeta($name, $content, $scheme, $type)`
 
 Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
 
@@ -101,16 +101,7 @@ Parameters:
 
  * `string $scheme` The scheme
 
-### <a id='9a0364b9e99bb480dd25e1f0284c8555'/>content
-Adds content to the page
-
-Definition: `public function content($content)`
-
-Returns: `mixed` The content
-
-Parameters:
-
- * `mixed $content` Content to be added
+ * `string $type` The meta-tags name ('name','http-equiv',...)
 
 ### <a id='037d52bd3647c64f92e9fe5fd4376b89'/>SetIE9PinningData
 Sets InternetExplorer 'Pinned Site Metadata'	

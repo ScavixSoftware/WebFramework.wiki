@@ -61,9 +61,13 @@ Parameters:
 ### <a id='6adf97f83acf6453d4a6a4b1070f3754'/>None
 This is a valid Noop return.
 
-Definition: `public static function None()`
+Definition: `public static function None($abort_handling=false)`
 
 Returns: [AjaxResponse](classes_base_ajaxresponse.class#wiki-c68b74b93436d41649e5ba0b88fa3b3e) The created response
+
+Parameters:
+
+ * `bool $abort_handling` Abort clientside success/error handling
 
 ### <a id='4202ef115ebede37eb22297113f5fb32'/>Redirect
 Let the client redirect.
@@ -79,6 +83,13 @@ Parameters:
  * `string $event` The event to be executed
 
  * `mixed $data` Optional data to be passed (string or array)
+
+### <a id='4d1c8263ba1036754f8db14a98f9f006'/>Reload
+Let the client reload the current page.
+
+Definition: `public static function Reload()`
+
+Returns: [AjaxResponse](classes_base_ajaxresponse.class#wiki-c68b74b93436d41649e5ba0b88fa3b3e) The created response
 
 ### <a id='5e520da5341f2fec6d3bbfe7ef357922'/>Render
 **INTERNAL** Renders the response for output.	

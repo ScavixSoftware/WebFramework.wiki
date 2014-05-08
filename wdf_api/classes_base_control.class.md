@@ -25,21 +25,6 @@ Parameters:
 **SHORTCUT** [Control::script](classes_base_control.class#wiki-3205c0ded576131ea255ad2bd38b0fb2)	
 
 
-### <a id='9516dfb15f51c7ee19a4d46b8c0dbe1d'/>append
-**SHORTCUT** [Control::content](classes_base_control.class#wiki-9a0364b9e99bb480dd25e1f0284c8555)	
-
-
-### <a id='a55f79ea0fe7caa4604b9c92d9cb6814'/>appendTo
-Append this control to another control.
-
-Definition: `public function appendTo($target)`
-
-Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) `$this`
-
-Parameters:
-
- * `mixed $target` Object of type [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) or [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef)
-
 ### <a id='815be97df65d6c4b510cd07189c5347a'/>attr
 Attribute handling.	
 This method may be used in four different ways:	
@@ -60,37 +45,12 @@ Definition: `public function attr()`
 
 Returns: `mixed` `$this`, an attribute value or an array of attribute values
 
-### <a id='48f59366053b17a00fc4feaf9a0df38b'/>clearContent
-Clears all contents.
-
-Definition: `public function clearContent()`
-
-Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) `$this`
-
 ### <a id='4d1d84d9d8d2d946f6b9ab4d1d9b2048'/>CloseTagNeeded
 Checks whether this control needs a closing tag (in HTML code).
 
 Definition: `protected function CloseTagNeeded()`
 
 Returns: `bool` true if needed
-
-### <a id='9a0364b9e99bb480dd25e1f0284c8555'/>content
-Adds content to the Control.	
-Note that this will not return `$this` but the $content.	
-This allows for method chaining like this:	
-```php	
-$this->content( new Control('div') )->css('border','1px solid red')->addClass('mydiv')->content('DIVs content');	
-```
-
-Definition: `public function content($content, $replace=false)`
-
-Returns: `mixed` The content added
-
-Parameters:
-
- * `mixed $content` The content to be added
-
- * `bool $replace` if true replaces the whole content.
 
 ### <a id='c7a628cba22e28eb17b5f5c6ae2a266a'/>css
 Adds a CSS property to the control.	
@@ -117,21 +77,6 @@ Parameters:
 
  * `object $extender` Object that shall extend this
 
-### <a id='8b04d5e3775d298e78455efc5ca404d5'/>first
-**SHORTCUT** [Control::get](classes_base_control.class#wiki-b5eda0a74558a342cf659187f06f746f)(0);	
-
-
-### <a id='b5eda0a74558a342cf659187f06f746f'/>get
-Gets the content at index $index.
-
-Definition: `public function get($index)`
-
-Returns: `mixed` Content at index $index
-
-Parameters:
-
- * `int $index` Zerao based index of content to get
-
 ### <a id='f38848284c08dcf1d49f1cf0cad930d6'/>IsAllowedAttribute
 Checks if the given attribute is valid for a html element like this (depending on tag).
 
@@ -142,10 +87,6 @@ Returns: `bool` true if valid
 Parameters:
 
  * `string $attr` The attribute to check
-
-### <a id='98bd1c45684cf587ac2347a92dd7bb51'/>last
-**SHORTCUT** [Control::get](classes_base_control.class#wiki-b5eda0a74558a342cf659187f06f746f)(&ltlast_index;&gt;);	
-
 
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Static creator method	
@@ -162,17 +103,6 @@ Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd
 Parameters:
 
  * `string $tag` HTML tag name (like div, span, a, img,...)
-
-### <a id='67e583b1e62d699d84ae6db4aa9aa627'/>prepend
-Prepends something to the contents of this control.
-
-Definition: `public function prepend($content)`
-
-Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) `$this`
-
-Parameters:
-
- * `mixed $content` Content to be prepended
 
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
 **INTERNAL** 	
@@ -236,32 +166,6 @@ Parameters:
 ### <a id='15c7cbab98febe16433287cfce8c1f6d'/>WdfRenderAsRoot
 **OVERRIDE** [Renderable::WdfRenderAsRoot](classes_base_renderable.class#wiki-15c7cbab98febe16433287cfce8c1f6d)	
 
-
-### <a id='ccfc59a528a109fa4204e8ea06e8b68b'/>wrap
-Wraps this control into another one.	
-Not words, just samples:	
-```php	
-$wrapper = new Control('div');	
-$inner = new Control('span');	
-$inner->content('INNER');	
-$inner->wrap($wrapper)->content("I am below 'INNER'");	
-// or	
-$inner = new Control('span');	
-$inner->content('INNER');	
-$inner->wrap('div')->content("I am below 'INNER'");	
-// or	
-$inner = new Control('span');	
-$inner->content('INNER');	
-$inner->wrap(new Control('div'))->content("I am below 'INNER'");	
-```
-
-Definition: `public function wrap($tag_or_obj)`
-
-Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) The (new) wrapping control
-
-Parameters:
-
- * `mixed $tag_or_obj` String or [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1), see samples
 
 ### <a id='c8e61305c856beb3b5fa11a7216020a2'/>__call
 **INTERNAL** Magic method __call. See [Member overloading](http://ch2.php.net/manual/en/language.oop5.overloading.php#language.oop5.overloading.members)	

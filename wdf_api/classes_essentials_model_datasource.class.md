@@ -106,6 +106,23 @@ Parameters:
 
  * `array $parameter` Arguments
 
+### <a id='c55582518cba2c464f29f5bae1c68def'/>Get
+Returns a [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) by name.	
+You may use this as alternative for [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)::$DefaultDatasource by ignoring the $name parameter;	
+```php	
+$a = Model::$DefaultDatasource;	
+// is the same as	
+$b = DataSource::Get();	
+```
+
+Definition: `public static function Get($name=false)`
+
+Returns: [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) The requested datasource
+
+Parameters:
+
+ * `string $name` Aliasname for the datasource or (default) false to get the default datasource
+
 ### <a id='a0ae8933a2ed085ed0a76070389e0582'/>getAffectedRowsCount
 Gets the amount of rows affected by the last query.
 
@@ -230,6 +247,26 @@ Returns: `string` The quoted argument
 Parameters:
 
  * `string $value` The argument to quote
+
+### <a id='34bafac0a152ef37a7f370cf90f1ecc1'/>SetDefault
+Sets the default datasource.	
+This is nicer alternative to setting [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)::$DefaultDatasource manually.	
+```php	
+Datasource::SetDefault('system');	
+// or	
+$ds = model_datasource('system');	
+Datasource::SetDefault($ds);	
+// or	
+Model::$DefaultDatasource = model_datasource('system');	
+```
+
+Definition: `public static function SetDefault($ds)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `DataSource|string $ds` The default datasource or it's aliasname return void
 
 ### <a id='a39b8155c9944a173238abcdb2b0590a'/>TableExists
 Checks if a table exists.

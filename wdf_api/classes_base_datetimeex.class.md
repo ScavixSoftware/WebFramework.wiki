@@ -11,13 +11,15 @@ Extends [DateTime](http://www.php.net/manual/en/class.datetime.php) with sime us
 Calculates the age in x	
 Depending on $unit returns the age of the object in years, months, days, hours, minutes or secods.
 
-Definition: `public function Age($unit)`
+Definition: `public function Age($unit, $zero_point=false)`
 
 Returns: `float` The calculated age
 
 Parameters:
 
  * `string $unit` Values: sec, min, hour, day, weeks, month, year
+
+ * `DateTimeEx $zero_point` The point in time this DateTimeEx object shall be compared to. Defaults to [DateTimeEx::Now](classes_base_datetimeex.class#wiki-1e1cc9bdeb2f29f5480106aec7e9bc48)()
 
 ### <a id='f1f2b2fcbb82793a13c4e75d4f7b7b72'/>age_secs
 **SHORTCUT** [DateTimeEx::Age](classes_base_datetimeex.class#wiki-9d8d2d5ab12b515182a505f54db7f538)(DateTimeEx::SECONDS)	

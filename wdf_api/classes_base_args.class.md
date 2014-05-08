@@ -20,6 +20,15 @@ See method commets for details.
 
 **Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
 
+### <a id='d9e8251ba0c1495802660cd3eb679147'/>clearBuffer
+Clears all internal buffers.	
+In some cases it may be usefule to let [Args](classes_base_args.class#wiki-942fc2710fabf2420410841b11be2c0a) parse again instead of relying on previously calculated values.	
+return void
+
+Definition: `public static function clearBuffer()`
+
+Returns: NOT DOCUMENTED
+
 ### <a id='2dccd1ab3e03990aea77359831c85ca2'/>cookie
 **SHORTCUT** To access COOKIE values.	
 

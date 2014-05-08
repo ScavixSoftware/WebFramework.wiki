@@ -73,6 +73,21 @@ Parameters:
 
  * `mixed $value` Value to check against
 
+### <a id='6aaeb9dc0b395521e067aa3443fd90b0'/>CastFrom
+Typecasts a [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) (sub-)class to another type.	
+```php	
+$entry = $ds->Query('my_table')->eq('id',1)->current(); // $entry is instance of CommonModel	
+$entry = MyTableModel::CastFrom($entry);                // now it is type of MyTableModel	
+```
+
+Definition: `public static function CastFrom($model)`
+
+Returns: `subclass_of_Model` The typed object
+
+Parameters:
+
+ * `[Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) $model` Object of (sub-)type [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+
 ### <a id='e2942a04780e223b215eb8b663cf5353'/>count
 Returns the amount of results in the current query.
 
@@ -424,6 +439,26 @@ Parameters:
 
  * `mixed $pk_value` Primary key value
 
+### <a id='5bc03fd3f9f178853fb4efc8013d5d1e'/>MakeFromData
+Creates a typed [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) object from array-based data.	
+You may optionally add a datasource.	
+```php	
+function make_new_contact(array $data)	
+{	
+ContactModel::MakeFromData($data)->Save();	
+}	
+```
+
+Definition: `public static function MakeFromData($data, $datasource=null)`
+
+Returns: `subclass_of_Model` The newly created typed [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+
+Parameters:
+
+ * `array $data` Associative array with data
+
+ * `[DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) $datasource` Optional datasource to assign to the created [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+
 ### <a id='bc68613fd1fb63c55cd63311464adfbf'/>neq
 **SHORTCUT** [Model::notEqual](classes_essentials_model_model.class#wiki-80bfff5241ffe1f0c9eb31d4e01a3581)($property,$value)	
 
@@ -689,6 +724,19 @@ Like [Model::orderBy](classes_essentials_model_model.class#wiki-4294376261299ba2
 Definition: `public function shuffle()`
 
 Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
+
+### <a id='ac5c74b64b4b8352ef2f181affb5ac2a'/>sql
+Adds a raw SQL part to the statement.
+
+Definition: `public function sql($sql_statement_part, $args)`
+
+Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
+
+Parameters:
+
+ * `string $sql_statement_part` The raw SQL code
+
+ * `array $args` The arguments of the raw SQL query part
 
 ### <a id='1bd0737c2020a17b96068565fee85593'/>TypedValue
 **INTERNAL** Wrapper around private method to allow overriding without breaking internal functionality	

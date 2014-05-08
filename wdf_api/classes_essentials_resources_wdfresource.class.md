@@ -16,3 +16,17 @@ without having to create a domain for that. Natually doing that would be better 
 
 ### <a id='37c24a3158dc6f1aab7f6398e8cf5f70'/>skin
 **INTERNAL** Returns a CSS resource	
+
+
+### <a id='f8dc8fe7691f860ceaf522cd6ca25de7'/>ValidatedCacheResponse
+Writes out correct cache headers.	
+Writes best matching and of course correct caching headers to the browser	
+for a given file (full path).
+
+Definition: `public static function ValidatedCacheResponse($file)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `string $file` Full path and filename return void
