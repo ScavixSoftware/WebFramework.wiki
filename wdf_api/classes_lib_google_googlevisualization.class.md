@@ -79,8 +79,15 @@ Parameters:
  * `string $alias` Alias name this can be referenced as
 
 ### <a id='799d28f86c1331ded46c1ee2d7600b19'/>linkSelect
+Interconnects two visualizations 'select' events.
 
-NOT DOCUMENTED
+Definition: `public function linkSelect($other_vis)`
+
+Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+
+Parameters:
+
+ * `GoogleVisualization $other_vis` The other visualization
 
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Static creator function.
@@ -195,8 +202,19 @@ Parameters:
 
 
 ### <a id='41cbcefd01e763bd73b74179e9b223ef'/>setSqlQuery
+Sets up an SQL query (optionally with arguments) as data for this visualization.
 
-NOT DOCUMENTED
+Definition: `public function setSqlQuery($sql, $args, $datasource=false)`
+
+Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+
+Parameters:
+
+ * `string $sql` The SQL statement
+
+ * `array $args` Optional arguments
+
+ * `mixed $datasource` Optional [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) to be used
 
 ### <a id='51e19f59e833beaf5a38207229f438f7'/>setTitle
 **SHORTCUT** [GoogleVisualization::opt](classes_lib_google_googlevisualization.class#wiki-4d29ea5f748c4cfda37434ce76a5e788)('title',$title);	

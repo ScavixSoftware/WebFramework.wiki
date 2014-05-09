@@ -48,13 +48,13 @@ This is not very nicely globalozed, but it works for now.
 
 Definition: `public function FormatDuration($durationInSeconds, $days_as_hours=false)`
 
-Returns: NOT DOCUMENTED
+Returns: `string` Formatted duration string
 
 Parameters:
 
  * `int $durationInSeconds` Duration to be formatted
 
- * `bool $days_as_hours` If true, no days will be printed, but hours may extend the 23 mark return string Formatted duration string
+ * `bool $days_as_hours` If true, no days will be printed, but hours may extend the 23 mark
 
 ### <a id='ef2ffa20222bf75697984445d6e45dde'/>FormatInt
 **SHORTCUT** <NumberFormat::Format($number, 0)	

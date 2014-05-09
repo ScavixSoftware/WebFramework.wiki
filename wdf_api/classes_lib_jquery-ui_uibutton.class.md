@@ -17,9 +17,9 @@ Returns: [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cb
 
 Parameters:
 
- * `mixed $controller` The page to be loaded (can be [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) or string)
+ * `mixed $controller` The controller to be loaded (can be [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) or string)
 
- * `$method` NOT DOCUMENTED
+ * `string $method` The method to be executed
 
  * `array|string $data` Optional data to be passed
 

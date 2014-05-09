@@ -252,21 +252,21 @@ Parameters:
 Sets the default datasource.	
 This is nicer alternative to setting [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)::$DefaultDatasource manually.	
 ```php	
-Datasource::SetDefault('system');	
+$ds = Datasource::SetDefault('system');	
 // or	
 $ds = model_datasource('system');	
 Datasource::SetDefault($ds);	
 // or	
-Model::$DefaultDatasource = model_datasource('system');	
+$ds = Model::$DefaultDatasource = model_datasource('system');	
 ```
 
 Definition: `public static function SetDefault($ds)`
 
-Returns: NOT DOCUMENTED
+Returns: [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) The newly set default [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) object
 
 Parameters:
 
- * `DataSource|string $ds` The default datasource or it's aliasname return void
+ * `mixed $ds` The default datasource or it's aliasname
 
 ### <a id='a39b8155c9944a173238abcdb2b0590a'/>TableExists
 Checks if a table exists.

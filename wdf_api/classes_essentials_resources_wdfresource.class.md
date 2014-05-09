@@ -25,8 +25,8 @@ for a given file (full path).
 
 Definition: `public static function ValidatedCacheResponse($file)`
 
-Returns: NOT DOCUMENTED
+Returns: `void`
 
 Parameters:
 
- * `string $file` Full path and filename return void
+ * `string $file` Full path and filename

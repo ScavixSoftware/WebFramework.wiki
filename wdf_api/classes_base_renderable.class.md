@@ -24,11 +24,11 @@ This works exactly as [Renderable::content](classes_base_renderable.class#wiki-9
 
 Definition: `public function append($content)`
 
-Returns: NOT DOCUMENTED
+Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
 
 Parameters:
 
- * `mixed $content` The content to be appended return Renderable `$this`
+ * `mixed $content` The content to be appended
 
 ### <a id='a55f79ea0fe7caa4604b9c92d9cb6814'/>appendTo
 Append this Renderable to another Renderable.

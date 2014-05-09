@@ -22,12 +22,11 @@ See method commets for details.
 
 ### <a id='d9e8251ba0c1495802660cd3eb679147'/>clearBuffer
 Clears all internal buffers.	
-In some cases it may be usefule to let [Args](classes_base_args.class#wiki-942fc2710fabf2420410841b11be2c0a) parse again instead of relying on previously calculated values.	
-return void
+In some cases it may be usefule to let [Args](classes_base_args.class#wiki-942fc2710fabf2420410841b11be2c0a) parse again instead of relying on previously calculated values.
 
 Definition: `public static function clearBuffer()`
 
-Returns: NOT DOCUMENTED
+Returns: `void`
 
 ### <a id='2dccd1ab3e03990aea77359831c85ca2'/>cookie
 **SHORTCUT** To access COOKIE values.	

@@ -226,4 +226,4 @@ Clears the translation data store.
 
 Definition: `public function clear_trans_data()`
 
-Returns: NOT DOCUMENTED
+Returns: `void`

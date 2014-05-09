@@ -86,7 +86,7 @@ Returns: `subclass_of_Model` The typed object
 
 Parameters:
 
- * `[Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) $model` Object of (sub-)type [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+ * `Model $model` Object of (sub-)type [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
 
 ### <a id='e2942a04780e223b215eb8b663cf5353'/>count
 Returns the amount of results in the current query.
@@ -457,7 +457,7 @@ Parameters:
 
  * `array $data` Associative array with data
 
- * `[DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) $datasource` Optional datasource to assign to the created [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+ * `DataSource $datasource` Optional datasource to assign to the created [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
 
 ### <a id='bc68613fd1fb63c55cd63311464adfbf'/>neq
 **SHORTCUT** [Model::notEqual](classes_essentials_model_model.class#wiki-80bfff5241ffe1f0c9eb31d4e01a3581)($property,$value)	
