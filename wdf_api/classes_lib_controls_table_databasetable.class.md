@@ -23,20 +23,8 @@ Parameters:
  * `array $keys` Array of columns this [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) contains
 
 ### <a id='95f25db5d9d7374993130515d3235d18'/>AddPager
-Adds a Pager to the table	
-Will be displayed in the tables footer.
+**OVERRIDE** [Table::AddPager](classes_lib_controls_table_table.class#wiki-95f25db5d9d7374993130515d3235d18) and hides $total_items argument	
 
-Definition: `public function AddPager($items_per_page, $current_page, $max_pages_to_show)`
-
-Returns: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) `$this`
-
-Parameters:
-
- * `int $items_per_page` Items per page to be displayed
-
- * `int $current_page` One (1) based index of current page
-
- * `int $max_pages_to_show` Maximum links to pages to be shown
 
 ### <a id='e6f2581443e044355bc2066a224f7b6f'/>AddRow
 Default AddRow method	
@@ -92,10 +80,6 @@ Parameters:
 
 ### <a id='52600e5be768512cc215866649a5eee8'/>GetData
 **INTERNAL** Builds the SQL query and executed it	
-
-
-### <a id='ea3f2b716e37357dfa99a7a13d357d5f'/>GotoPage
-**INTERNAL** Will be polled via AJAX to change the page if you defined a pager using [DatabaseTable::AddPager](classes_lib_controls_table_databasetable.class#wiki-95f25db5d9d7374993130515d3235d18)	
 
 
 ### <a id='02756e57041e41de2f173046c0b95c45'/>OverrideExecuteSql

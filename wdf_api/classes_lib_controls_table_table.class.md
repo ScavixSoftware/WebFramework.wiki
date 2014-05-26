@@ -39,6 +39,25 @@ Parameters:
 
  * `array $options` See [TBody](classes_lib_controls_table_tbody.class#wiki-c6fe630084a297e2eaea2c1fbcb8dbd7) for options
 
+### <a id='95f25db5d9d7374993130515d3235d18'/>AddPager
+Adds a Pager to the table	
+Will be displayed in the tables footer. See [Table::SetDataCallback](classes_lib_controls_table_table.class#wiki-8a0bd951431f8b1f28e36721f012fd44) for details how to	
+add data to a paged table.
+
+Definition: `public function AddPager($total_items, $items_per_page, $current_page, $max_pages_to_show)`
+
+Returns: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) `$this`
+
+Parameters:
+
+ * `int $total_items` Total number of items
+
+ * `int $items_per_page` Items per page to be displayed
+
+ * `int $current_page` One (1) based index of current page
+
+ * `int $max_pages_to_show` Maximum links to pages to be shown
+
 ### <a id='27c4e50909f1b2da9ef947d64307e805'/>AddRowAction
 Adds an action to the current row.	
 This is in fact a little icon displayed on hovering the row. Clicking on it	
@@ -114,6 +133,10 @@ Returns: `mixed` The data object
 Parameters:
 
  * `string $row_id` Id of the [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7) object
+
+### <a id='ea3f2b716e37357dfa99a7a13d357d5f'/>GotoPage
+**INTERNAL** Will be polled via AJAX to change the page if you defined a pager using [DatabaseTable::AddPager](classes_lib_controls_table_databasetable.class#wiki-95f25db5d9d7374993130515d3235d18)	
+
 
 ### <a id='bf50d5e661106d0abe925af3c2e6f7e7'/>Header
 Gets the table header.	
@@ -222,6 +245,20 @@ Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e
 Parameters:
 
  * `CultureInfo $ci` [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) object speficying the culture
+
+### <a id='8a0bd951431f8b1f28e36721f012fd44'/>SetDataCallback
+Sets a handler to be called whenever the table needs data.	
+Use this in conjuction with [Table::AddPager](classes_lib_controls_table_table.class#wiki-95f25db5d9d7374993130515d3235d18) to generate dynamic data.
+
+Definition: `public function SetDataCallback($handler, $method)`
+
+Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+
+Parameters:
+
+ * `object $handler` Object that will handle the request.
+
+ * `string $method` Name of the method to be called
 
 ### <a id='c13bb1e8b249a369432c84a3bdda0277'/>SetFooter
 Takes all arguments given and uses each as row-title.

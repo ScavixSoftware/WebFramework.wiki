@@ -40,6 +40,17 @@ Parameters:
 **OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
 
 
+### <a id='012a899bcaa9b064b824ff0ba35eaed6'/>setIcon
+Sets the [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cbf907dbf1dc9293)s icon.
+
+Definition: `public function setIcon($icon)`
+
+Returns: [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cbf907dbf1dc9293) `$this`
+
+Parameters:
+
+ * `string $icon` Valid [uiControl::Icon](classes_lib_jquery-ui_uicontrol.class#wiki-817434295a673aed431435658b65d9a7)
+
 ### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
 This is WDF constructor equivalent
 
