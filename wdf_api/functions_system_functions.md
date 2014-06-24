@@ -565,7 +565,7 @@ Definition: `public function ifnull()`
 Returns: `mixed` The first non-null value or null of none found
 
 ## <a id='09bf96e249f57fe6540506b9a029368a'/>sif
-Shorthand IF funcation.	
+Shorthand IF function.	
 This function is something similar to the ?: syntax for IF control structures.	
 Complicated to explain, here's a sample:	
 ```php	
@@ -586,3 +586,30 @@ Parameters:
  * `mixed $true_value` Returnvalue if $condition is true
 
  * `mixed $false_value` Returnvalue if $condition is false
+
+## <a id='2a63117de6700b21651ea40db979a948'/>avail
+Returns true if an object's/array's property/key is set.	
+[avail](functions_system_functions#wiki-2a63117de6700b21651ea40db979a948) is a shorthand function to recursively check if an object property or array key is present and set.	
+It needs at least two arguments: The object/array to check and a property/key to check. If you want to check	
+more deeply just add more arguments.	
+In fact using avail is equivalent to using [isset](/manual/en/function.isset.php) and `== true`.	
+See this sample and you will understand:	
+```php	
+$o = new stdClass();	
+$o->attributes = new stdClass();	
+$o->attributes->url = 'http://www.scavix.com';	
+$a = array();	
+$a['system']['atad'] = 'wrong order';	
+if( avail($o,'attributes','url') )	
+log_debug("URL",$o->attributes->url);	
+if( isset($o) && is_object($o->attributes) && isset($o->attributes->url) && $o->attributes->url )	
+log_debug("URL",$o->attributes->url);	
+if( avail($a,'system','data') )	
+log_debug("SysData",$a['system']['data']);	
+if( isset($a) && is_array($a['system']) && isset($a['system']['data']) && $a['system']['data'] )	
+log_debug("SysData",$a['system']['data']);	
+```
+
+Definition: `public function avail()`
+
+Returns: `boolean` True if the requested data is available, else false

@@ -2,7 +2,7 @@
 
 ##  class <a id='6d17a3c60aba3ff427eb1a1fb8f2b5bf'/>gvTable
 A data table	
-See https://developers.google.com/chart/interactive/docs/gallery
+See https://google-developers.appspot.com/chart/interactive/docs/gallery/table
 
 **Namespace**: [ScavixWDF\Google](namespacetree#wiki-16b8a3fc30ccafe840ac79ecaa37d393)
 

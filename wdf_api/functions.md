@@ -9,6 +9,7 @@
 * [appendVersion](functions_system#wiki-ad36d55ffabdccdfe761fc3283c9585f)
 * [array_val](functions_system_functions#wiki-b6c75ee151a8f0c233a4a9ae8c6f6e43)
 * [array_val_is](functions_system_functions#wiki-40be4bcb013a3e42f6f1a45ad5d754c4)
+* [avail](functions_system_functions#wiki-2a63117de6700b21651ea40db979a948)
 
 ## B
 
