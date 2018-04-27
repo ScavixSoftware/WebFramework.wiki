@@ -2,7 +2,7 @@
 
 ##  interface <a id='83dc15b791033247d2ca63dda2028449'/>IDatabaseDriver
 Interface for database drivers.	
-Although ScavixWDF uses [PDO](http://www.php.net/manual/en/class.pdo.php) each database has it's specialities so we need a driver interface.	
+Although ScavixWDF uses <PDO> each database has it's specialities so we need a driver interface.	
 The actual database drivers must imeplement this to be compatible with ScavixWDF.
 
 **Namespace**: [ScavixWDF\Model\Driver](namespacetree#wiki-433a37cdee7ffdafc25c5e1ab6963b7e)

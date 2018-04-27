@@ -60,6 +60,10 @@ Parameters:
 
  * `mixed $value` option value or null
 
+### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
+**OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
+
+
 ### <a id='aff10bf1618da00a8a80b74044e719b2'/>Resizable
 Add resizable init code to the uiControl.
 

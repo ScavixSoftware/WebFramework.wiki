@@ -24,12 +24,23 @@ Definition: `public function logging_init()`
 
 Returns: `void`
 
+## <a id='569116819fae5e7c6cc2d615ef12099e'/>logging_mem_ok
+Checks if there's enough memory.
+
+Definition: `public function logging_mem_ok()`
+
+Returns: `bool` true if ok, else false
+
 ## <a id='fdfdfb42848b63404acbc98cdebfd99f'/>global_error_handler
-**INTERNAL** Global error handler. See [set_error_handler](http://www.php.net/manual/en/function.set-error-handler.php)	
+**INTERNAL** Global error handler. See <set_error_handler>	
 
 
 ## <a id='fb3dced548c13a33749ac33553acf7bd'/>global_exception_handler
-**INTERNAL** Global exception handler. See [set_exception_handler](http://www.php.net/manual/en/function.set-exception-handler.php)	
+**INTERNAL** Global exception handler. See <set_exception_handler>	
+
+
+## <a id='cc9998ead1a691a3b1f79073acbb1ad6'/>global_fatal_handler
+**INTERNAL** Global shutdown handler. See <register-shutdown-function>	
 
 
 ## <a id='a6ad01e149b664a0669687c2d19cc026'/>logging_extend_logger
@@ -163,7 +174,7 @@ log_if( !isset($some_var), "Missing data");
 
 Definition: `public function log_if($condition, $a1=null, $a2=null, $a3=null, $a4=null, $a5=null, $a6=null, $a7=null, $a8=null, $a9=null, $a10=null)`
 
-Returns: `void`
+Returns: `bool` Returns the $condition itself (true|false)
 
 Parameters:
 
@@ -272,3 +283,41 @@ Parameters:
 
 ## <a id='06ab0557fdf5c90d13f3ba924b4fdf19'/>render_var
 **SHORTCUT** [logging_render_var](functions_essentials_logging#wiki-3a6f2dd17832f2ad79d7707b2f892481)	
+
+
+## <a id='b246d8d42d7bee30f75f89d4fc34a252'/>start_timer
+Starts a named timer.
+
+Definition: `public function start_timer($name)`
+
+Returns: `string` Timer-Identifier
+
+Parameters:
+
+ * `string $name` Name of the timer
+
+## <a id='7bbe2d4f78861cde2d3184069e42c520'/>hit_timer
+Set a marker in a named timer.
+
+Definition: `public function hit_timer($id, $label)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $id` Timer-Identifier
+
+ * `string $label` Label to be written
+
+## <a id='e24d39518877f71376a79db5bf5d71c7'/>finish_timer
+Finishes a timer and writes it to log.
+
+Definition: `public function finish_timer($id, $min_ms=false)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $id` Timer-Identifier
+
+ * `int $min_ms` Minimum milliseconds that must be reached for the timer to be written to log

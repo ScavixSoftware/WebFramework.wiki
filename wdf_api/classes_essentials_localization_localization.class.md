@@ -33,7 +33,7 @@ Parameters:
 
 ### <a id='609603d885772d7208638ebc33cf9d8b'/>getAllTimeZones
 Returns a list of all defined Timezones.	
-Wraps [DateTimeZone::listIdentifiers](http://www.php.net/manual/en/datetimezone.listidentifiers.php)
+Wraps DateTimeZone
 
 Definition: `public static function getAllTimeZones()`
 

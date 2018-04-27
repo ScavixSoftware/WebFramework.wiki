@@ -44,12 +44,25 @@
 		* [SelectQuery](classes_essentials_model_selectquery.class#wiki-9e18b615a0b4c55cde1b831716ea4d85)
 		* [TableSchema](classes_essentials_model_tableschema.class#wiki-454811dd62c658e0dcdbf9c3f65d94e5)
 	* **resources**
+		* **lessphp**
+			* **lessc**
+				* [lessc](classes_essentials_resources_lessphp_lessc.inc#wiki-72ec9d416e3447148d45e741035f415b)
+				* [lessc_parser](classes_essentials_resources_lessphp_lessc.inc#wiki-62a8591a574e0ef07bc6513fea27c55b)
+				* [lessc_formatter_classic](classes_essentials_resources_lessphp_lessc.inc#wiki-2cc3c1b143ab1e212fd752680a171e47)
+				* [lessc_formatter_compressed](classes_essentials_resources_lessphp_lessc.inc#wiki-eefe4849f1aa4a1552c472eb88f44d90)
+				* [lessc_formatter_lessjs](classes_essentials_resources_lessphp_lessc.inc#wiki-250a02cbfb33c02ec14c3079ac7ce96e)
 		* [WdfResource](classes_essentials_resources_wdfresource.class#wiki-9bf47540f44ad4d0a9606152573e3329)
 	* **session**
+		* [APCStore](classes_essentials_session_apcstore.class#wiki-d1c527887b14bcbb6b3d7e6ef7e19dce)
 		* [DbSession](classes_essentials_session_dbsession.class#wiki-89dda6cfbd96fe0b6fe06681ba13e9a8)
+		* [DbStore](classes_essentials_session_dbstore.class#wiki-aa463889315d37e5426871792a69aac4)
+		* [FilesStore](classes_essentials_session_filesstore.class#wiki-0ec23b428592f32af64973d061f83a78)
+		* [ObjectStore](classes_essentials_session_objectstore.class#wiki-4ba74563164839d0b8410b3f864f8e58)
 		* [PhpSession](classes_essentials_session_phpsession.class#wiki-c55db4f4ff8315b49a522fd7b312bd9c)
+		* [RedisStore](classes_essentials_session_redisstore.class#wiki-8c3d0f327d19934814a9070874765c2b)
 		* [Serializer](classes_essentials_session_serializer.class#wiki-a6503f935101663a5fc196e528a78907)
 		* [SessionBase](classes_essentials_session_sessionbase.class#wiki-f6f19dd0d8cd59b8979c57fd2020e8b6)
+		* [SessionStore](classes_essentials_session_sessionstore.class#wiki-8b5a7fde5a1d4c5ceeaae9793ec90dc0)
 	* **translation**
 		* **poeditor**
 			* [TranslationAdmin](classes_essentials_translation_scavix_translationadmin.class#wiki-1c9350b228bf83f557a036b40603e330)
@@ -113,13 +126,14 @@
 		* [gvAreaChart](classes_lib_google_gvareachart.class#wiki-7e9a4d5e122632276647ba33886f255e)
 		* [gvBarChart](classes_lib_google_gvbarchart.class#wiki-b629ed600e75d858273484427434a00b)
 		* [gvColumnChart](classes_lib_google_gvcolumnchart.class#wiki-bdce5979d2eb9a129131167b512cf97a)
-		* [gvComboChart](classes_lib_google_gvcombochart.class#wiki-2853a86e49b7d39ac8a0dd21b8a500b8)
 		* [gvGauge](classes_lib_google_gvgauge.class#wiki-cd80209d385802a868ca18eb11765df4)
 		* [gvGeoChart](classes_lib_google_gvgeochart.class#wiki-7adf4d433c738d256b8a17a2b993edcd)
 		* [gvLineChart](classes_lib_google_gvlinechart.class#wiki-9ac521df18260e485e791f76c3749fec)
+		* [gvOrgChart](classes_lib_google_gvorgchart.class#wiki-54f51050e80f6f33884274a19771fa39)
 		* [gvPieChart](classes_lib_google_gvpiechart.class#wiki-a9dd5a7c9c5893bbac294cf74f78ce34)
 		* [gvSteppedAreaChart](classes_lib_google_gvsteppedareachart.class#wiki-5301acf6b1b56c4dd50de85c54886352)
 		* [gvTable](classes_lib_google_gvtable.class#wiki-6d17a3c60aba3ff427eb1a1fb8f2b5bf)
+		* [gvWordTree](classes_lib_google_gvwordtree.class#wiki-2ca265b52df1d05b4046e93117b06dea)
 	* **jquery-ui**
 		* **dialog**
 			* [uiConfirmation](classes_lib_jquery-ui_dialog_uiconfirmation.class#wiki-a02e0b0dde7d80937c36d0957fe18ccb)
@@ -179,6 +193,7 @@
 	* [WdfAttribute](classes_reflection_wdfattribute.class#wiki-050fd79d90004f09bc5ad9caaf0a93da)
 	* [WdfReflectionMethod](classes_reflection_wdfreflectionmethod.class#wiki-e774e750a52cc541605f2aec50ead477)
 	* [WdfReflector](classes_reflection_wdfreflector.class#wiki-8de27681613d9e686d769041a1a73184)
+* [IDN](classes_system_functions#wiki-91b986165f8990bf44fd00cd6eaec922)
 * **system_objects**
 	* [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
 	* [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07)

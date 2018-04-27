@@ -17,7 +17,7 @@ Use this to execute SQL statements directly when you need to do so.
 ### <a id='64d64e9e6536ae92abc55f65014e9759'/>CacheExecuteScalar
 Same as ExecuteScalar, but uses the cache.
 
-Definition: `public function CacheExecuteScalar($sql, $prms, $lifetime)`
+Definition: `public function CacheExecuteScalar($sql, $prms, $lifetime=false)`
 
 Returns: `mixed` The first scalar
 
@@ -33,7 +33,7 @@ Parameters:
 Executes a statement and caches the result.	
 Of course returns the cached result if called again and cached result is still alive.
 
-Definition: `public function CacheExecuteSql($sql, $prms, $lifetime)`
+Definition: `public function CacheExecuteSql($sql, $prms, $lifetime=false)`
 
 Returns: [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) The ResultSet
 
@@ -158,6 +158,10 @@ Returns: `int` The last insert id
 Parameters:
 
  * `string $table` The table to get last insert id for
+
+### <a id='dd9a7c109a37be85768387a254e8edd8'/>LogLastStatement
+**SHORTCUT** [ResultSet::LogDebug](classes_essentials_model_resultset.class#wiki-214c4405f21e8ee843d5c79c77ae4e7d)	
+
 
 ### <a id='1be90ebc1dd20466f6850b7f3f3f7ec3'/>ModelFromArray
 Creates a typed [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) from an array of data values.	

@@ -22,7 +22,7 @@ Returns: `bool` true if running, else false
 Tests two objects for equality.	
 Checks reference-equality or storage_id equality (if storage_id is set)
 
-Definition: `public function equals($o1, $o2)`
+Definition: `public function equals($o1, $o2, $compare_classes=true)`
 
 Returns: `bool` true if eual, else false
 
@@ -32,20 +32,25 @@ Parameters:
 
  * `object $o2` Second object to compare
 
+ * `bool $compare_classes` Seems to be deprecated
+
 ## <a id='3b07b18ff0b52229d083bfc341d86995'/>session_sanitize
 **SHORTCUT** [SessionBase::Sanitize](classes_essentials_session_sessionbase.class#wiki-fd119d2b662085fa54a3dd22e0688cea)	
 
 
 ## <a id='22fc4916d74b39857f70d777b4c7f1e5'/>session_kill_all
-**SHORTCUT** [SessionBase::KillAll](classes_essentials_session_sessionbase.class#wiki-27e03a2d27a59d4fc0e3efb538bcf7de)	
+Truncates the session.
 
+Definition: `public function session_kill_all()`
+
+Returns: `void`
 
 ## <a id='b7b182f6a178752e6badb4031ab22ee6'/>session_keep_alive
-**SHORTCUT** [SessionBase::KeepAlive](classes_essentials_session_sessionbase.class#wiki-17229586d3c63a13bfdc6c71c569c867)	
+**INTERNAL** Keeps session alive	
 
 
 ## <a id='2dd8b3aff25f034e23b7cf6fc3b6c344'/>session_update
-**SHORTCUT** [SessionBase::Update](classes_essentials_session_sessionbase.class#wiki-06933067aafd48425d67bcb01bba5cb6)	
+**INTERNAL** Keeps used stored objects alive	
 
 
 ## <a id='f68d2c3658a26018e43729b214bc84c9'/>request_id

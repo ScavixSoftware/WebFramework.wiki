@@ -28,6 +28,17 @@ Definition: `public function CurrentCell()`
 
 Returns: [Td](classes_lib_controls_table_td.class#wiki-7205636bb6ee2cc464c30ce1cda43caa) The current cell of false if none
 
+### <a id='362e5c489b3cb3e0b574f7cd2a8c8fee'/>FormatCells
+Applies the format to all cells.
+
+Definition: `public function FormatCells($table=false)`
+
+Returns: `void`
+
+Parameters:
+
+ * `Table $table` Optional [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) object (this [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7) belongs to)
+
 ### <a id='c5386d723786b66e611019f62052eff7'/>GetCell
 Get the cell at index.
 
@@ -51,6 +62,17 @@ Parameters:
  * `mixed $content` Contents for it
 
  * `array $options` See [Td::__initialize](classes_lib_controls_table_td.class#wiki-e73fd58146475678530a4e335d7f34fe) for options
+
+### <a id='43ad04e3390b4469e8e3e0d4ef838844'/>SetAlignment
+Sets the alignment for all columns.
+
+Definition: `public function SetAlignment($alignment)`
+
+Returns: `$this`
+
+Parameters:
+
+ * `array $alignment` Array of alignments for each column l(eft)|r(ight)|c(enter)
 
 ### <a id='2c457306ffece3e9320051be76a1b4d5'/>WdfRender
 **OVERRIDE** [Control::WdfRender](classes_base_control.class#wiki-2c457306ffece3e9320051be76a1b4d5)	

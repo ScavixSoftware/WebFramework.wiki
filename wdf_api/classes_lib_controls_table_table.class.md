@@ -192,9 +192,27 @@ Parameters:
 **INTERNAL** Handles the sort-drop event and calls the hanlder ([Table::Sortable](classes_lib_controls_table_table.class#wiki-73c130f2bcae405bc5d5cf58bb857991))	
 
 
+### <a id='5a7dacb6e9b5ba37e22f825429355174'/>Persist
+Store this tables current page in the Session.
+
+Definition: `public function Persist($name)`
+
+Returns: `$this`
+
+Parameters:
+
+ * `string $name` A (session-)unique name for the table
+
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
 **OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
 
+
+### <a id='1753cb04cf29a1f2e8dea11d8c489ebc'/>ResetPager
+Resets the current page to be the first.
+
+Definition: `public function ResetPager()`
+
+Returns: `$this`
 
 ### <a id='43ad04e3390b4469e8e3e0d4ef838844'/>SetAlignment
 Takes one argument for each (previously set) column	

@@ -8,7 +8,7 @@ Helper class to easily create standard AJAX responses.
 ### <a id='9306457580783c46e93b20fa39c4c2ce'/>AddScript
 Allows addition of scripts to responses.	
 Sometimes it is useful to add JS codes for immediate execution. In plain HTML request this	
-would be done with for example [Control::script](classes_base_control.class#wiki-3205c0ded576131ea255ad2bd38b0fb2)() which adds the script to the parent pages init method,	
+would be done with for example [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1)() which adds the script to the parent pages init method,	
 but for AJAX requests we need to go this way.
 
 Definition: `public function AddScript($script)`
@@ -98,13 +98,15 @@ Returns: [AjaxResponse](classes_base_ajaxresponse.class#wiki-c68b74b93436d41649e
 ### <a id='f77c38be501be6af485917f8d6525bde'/>Renderable
 Return a Controller (with full init-code).
 
-Definition: `public static function Renderable(Renderable $content)`
+Definition: `public static function Renderable(Renderable $content, $force_dependency_loading=null)`
 
 Returns: [AjaxResponse](classes_base_ajaxresponse.class#wiki-c68b74b93436d41649e5ba0b88fa3b3e) The created response
 
 Parameters:
 
  * `Renderable $content` Content to be passed out
+
+ * `bool $force_dependency_loading` If false, stops automatic JS/CSS dependency search and delivery
 
 ### <a id='9dffbf69ffba8bc38bc4e01abf4b1675'/>Text
 Return a plain text.

@@ -1,11 +1,11 @@
 # Classes in file base/datetimeex.class.php
 
 ##  class <a id='db78c362b1a080c25a40fccf6816153d'/>DateTimeEx
-Extends [DateTime](http://www.php.net/manual/en/class.datetime.php) with sime useful methods.
+Extends <DateTime> with sime useful methods.
 
 **Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
 
-**Extends**: [DateTime](http://www.php.net/manual/en/class.datetime.php)
+**Extends**: DateTime
 
 ### <a id='9d8d2d5ab12b515182a505f54db7f538'/>Age
 Calculates the age in x	
@@ -24,6 +24,42 @@ Parameters:
 ### <a id='f1f2b2fcbb82793a13c4e75d4f7b7b72'/>age_secs
 **SHORTCUT** [DateTimeEx::Age](classes_base_datetimeex.class#wiki-9d8d2d5ab12b515182a505f54db7f538)(DateTimeEx::SECONDS)	
 
+
+### <a id='78d828b36f532df34b0e0e4b382229a1'/>FirstDayOfMonth
+Returns a new DateTimeEx object representing the first day of the month.	
+If `$date` is given that date's first day of month will be returned.
+
+Definition: `public static function FirstDayOfMonth($date=false)`
+
+Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d) The created instance
+
+Parameters:
+
+ * `mixed $date` Starting point for the calculation
+
+### <a id='d6452a8571b9103daece73d7fd828045'/>FirstDayOfWeek
+Returns a new DateTimeEx object representing the first day of the week.	
+If `$date` is given that date's first day of week will be returned.
+
+Definition: `public static function FirstDayOfWeek($date=false)`
+
+Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d) The created instance
+
+Parameters:
+
+ * `mixed $date` Starting point for the calculation
+
+### <a id='ba62778e58877908d2493fc5b6dd4b39'/>FirstDayOfYear
+Returns a new DateTimeEx object representing the first day of the year.	
+If `$date` is given that date's first day of year will be returned.
+
+Definition: `public static function FirstDayOfYear($date=false)`
+
+Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d) The created instance
+
+Parameters:
+
+ * `mixed $date` Starting point for the calculation
 
 ### <a id='049acce86eda81acfc89151ebf3133a5'/>is_future_date
 Checks if this represents a date/time in the future.	
@@ -44,13 +80,22 @@ Returns: `bool` true or false
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Creates a new DateTimeEx object ready for method chaining.
 
-Definition: `public static function Make($source)`
+Definition: `public static function Make($source=false, $format=false)`
 
 Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d) The created instance
 
 Parameters:
 
- * `mixed $source` [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d), [DateTime](http://www.php.net/manual/en/class.datetime.php) or anything [DateTime](http://www.php.net/manual/en/class.datetime.php) accepts in it's constructor
+ * `mixed $source` [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d), <DateTime> or anything <DateTime> accepts in it's constructor
+
+ * `string $format` Optional format to use when parsing $source
+
+### <a id='1506aeeb8c3a699b1e3c87db03156428'/>midnight
+Returns the midnight value.
+
+Definition: `public function midnight()`
+
+Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d) $this
 
 ### <a id='1e1cc9bdeb2f29f5480106aec7e9bc48'/>Now
 Returns a new DateTimeEx object representing 'now'.
@@ -74,9 +119,9 @@ Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fcc
 
 Parameters:
 
- * `string $value` See [DateInterval::createFromDateString](http://www.php.net/manual/en/dateinterval.createfromdatestring.php)
+ * `string $value` See DateInterval
 
- * `string $interval` See [DateInterval::createFromDateString](http://www.php.net/manual/en/dateinterval.createfromdatestring.php)
+ * `string $interval` See DateInterval
 
 ### <a id='b9c6d0b90a05f2cd7e36ec3d38916441'/>olderThan
 Checks if this object is older than x	
@@ -108,6 +153,13 @@ Parameters:
 ### <a id='ea7ec86ed1d1af83c6765ff1b5e7c5bf'/>ot_mins
 **SHORTCUT** [DateTimeEx::olderThan](classes_base_datetimeex.class#wiki-b9c6d0b90a05f2cd7e36ec3d38916441)($days,DateTimeEx::MINUTES)	
 
+
+### <a id='1dd1c5fb7f25cd41b291d43a89e3aefd'/>Today
+Returns a new DateTimeEx object representing the current day at midnight.
+
+Definition: `public static function Today()`
+
+Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d) The created instance
 
 ### <a id='e2d4b33fb502e06299390d8146558d7f'/>youngerThan
 Checks if this object is younger than x	

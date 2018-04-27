@@ -37,6 +37,19 @@ Parameters:
 
  * `bool $jq_wrapped` If true adds the code to the ready event handler, else will be added inline into the head script element
 
+### <a id='e1b0a2014ecda0a1abadb0f099fb9487'/>addHeaderRaw
+Adds raw code to the header
+
+Definition: `public function addHeaderRaw($code, $pre=false)`
+
+Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
+
+Parameters:
+
+ * `string $code` The raw code
+
+ * `bool $pre` Should it be added before the standard css and js files in the header?
+
 ### <a id='60f82c59bda55222eb5d67f716bef359'/>AddIE9PinningTask
 Adds a task to the InternetExplorer 'Jump List'	
 See http://msdn.microsoft.com/en-us/library/ie/gg491725%28v=vs.85%29.aspx

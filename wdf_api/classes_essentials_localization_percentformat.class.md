@@ -8,10 +8,12 @@ Helper class to deal with percent values.
 ### <a id='520d0db389f362bf79ef56ca0af3dcab'/>Format
 Formats a number to a percent string.
 
-Definition: `public function Format($number)`
+Definition: `public function Format($number, $decimals=false)`
 
 Returns: `string` The formatted string
 
 Parameters:
 
  * `float $number` The value to be formatted
+
+ * `int $decimals` Number of decimals, defaults to this objects DecimalDigits property

@@ -12,7 +12,7 @@ Returns: `void`
 Parses CSV data into an array.	
 See http://www.php.net/manual/de/function.str-getcsv.php#95132
 
-Definition: `public function csv_to_array($csv, $delimiter, $enclosure, $escape, $terminator)`
+Definition: `public function csv_to_array($csv, $delimiter=false, $enclosure, $escape)`
 
 Returns: `array` An array with one entry per line, each beeing an array of fields
 
@@ -26,13 +26,11 @@ Parameters:
 
  * `string $escape` CSV escape string
 
- * `string $terminator` CSV line terminator
-
 ## <a id='822bbe34acbb3434f534718801be608a'/>csv_header
 Extracts the header from a CSV data string	
 This is usually the first line which contains the field names.
 
-Definition: `public function csv_header($csv, $delimiter, $enclosure, $escape, $terminator)`
+Definition: `public function csv_header($csv, $delimiter, $enclosure, $escape)`
 
 Returns: `array` An array with one entry per field
 
@@ -46,13 +44,11 @@ Parameters:
 
  * `string $escape` CSV escape string
 
- * `string $terminator` CSV line terminator
-
 ## <a id='e746dab87281da7b6fe791fb1328bcf6'/>csv_detect_delimiter
 Tries to detect the CSV field delimiter	
 This may be one of: ';'  ','  '|'  '\t'
 
-Definition: `public function csv_detect_delimiter($csv, $terminator)`
+Definition: `public function csv_detect_delimiter($csv)`
 
 Returns: `string` The delimiter that seems to match best
 
@@ -60,4 +56,13 @@ Parameters:
 
  * `string $csv` CSV data as string
 
- * `string $terminator` CSV line terminator
+## <a id='1b65383bc47fa700c60abf15cb4d1db8'/>remove_utf8_bom
+Removes the BOM header from a string.
+
+Definition: `public function remove_utf8_bom($text)`
+
+Returns: `string` Clean string
+
+Parameters:
+
+ * `string $text` Text, potentially with leading BOM

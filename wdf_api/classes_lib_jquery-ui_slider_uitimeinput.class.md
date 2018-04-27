@@ -10,7 +10,7 @@ Double slider input control allowing you to input time values.
 ### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
 This is WDF constructor equivalent
 
-Definition: `public function __initialize($defvalue, $onchange)`
+Definition: `public function __initialize($defvalue, $onchange, $name=false)`
 
 Returns: NOT DOCUMENTED
 
@@ -19,3 +19,5 @@ Parameters:
  * `int $defvalue` Initial value (seconds)
 
  * `string $onchange` onChange JS code
+
+ * `$name [default: false]` NOT DOCUMENTED

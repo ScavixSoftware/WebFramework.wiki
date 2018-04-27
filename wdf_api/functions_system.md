@@ -101,7 +101,7 @@ Parameters:
 Executes the current request.	
 This is the second of two essential functions.	
 It runs the actual execution. If fact it is the only place where you will	
-find an [echo](/manual/en/function.echo.php) in the ScavixWDF code.
+find an `echo` in the ScavixWDF code.
 
 Definition: `public function system_execute()`
 
@@ -135,7 +135,7 @@ Parameters:
 
  * `mixed $result` The result that shall be passed to the browser
 
- * `bool $die` If true uses [die](/manual/en/function.die.php)() for output, else uses [echo](/manual/en/function.echo.php)()
+ * `bool $die` If true uses <die>() for output, else uses <echo>()
 
 ## <a id='1ca5ac7ae66ce286b72a98084029e58d'/>system_die
 Terminats the current run.	
@@ -183,6 +183,19 @@ Parameters:
  * `object $handler_obj` The object containig the handler method
 
  * `string $handler_method` name of method to call
+
+## <a id='f8edc36e339f3b1e4905c42e8b2f8182'/>release_hooks
+Removes previously registered hook handler from all hook types.	
+This is automatically called when content is removed from [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) objects to avoid performing actions on objects that are not part	
+of the DOM anymore.
+
+Definition: `public function release_hooks($handler_obj)`
+
+Returns: `void`
+
+Parameters:
+
+ * `object $handler_obj` The object taht shall be removed from the hanlder stack
 
 ## <a id='885ec1e4e7847b7fc05ad16fffb03165'/>execute_hooks
 Executes a system hook (calls all registered handlers).	
@@ -382,13 +395,17 @@ Parameters:
 Generates random string in the given length.	
 Can be used as password, sessionid, ticket....
 
-Definition: `public function generatePW($len)`
+Definition: `public function generatePW($len, $case_sensitive=true, $chars)`
 
 Returns: `string` The generated string sequence
 
 Parameters:
 
  * `int $len` The length of the return string
+
+ * `int $case_sensitive` If FALSE, only upper case chars are used. Applies only if $chars is not given
+
+ * `int $chars` Chars to generate password from
 
 ## <a id='ad36d55ffabdccdfe761fc3283c9585f'/>appendVersion
 Appends a version parameter to a link.	
@@ -542,6 +559,18 @@ Definition: `public function current_event()`
 
 Returns: `string` The current event
 
+## <a id='439224c5fe691cc4c51690bff6f7d763'/>system_current_request
+Returns information about the current request.	
+If the current request is an AJAX request, it returns info about the last 'normal' call.
+
+Definition: `public function system_current_request($as_url=false)`
+
+Returns: `array` Array with (string)controller,(string)method,(array)get and (array)post
+
+Parameters:
+
+ * `bool $as_url` If true will return a string URL containing all the GET parametes
+
 ## <a id='d35de90916f0b503672b0f46b6807a2d'/>constant_from_name
 Returns the value of a given class constant.	
 Will check against name match and will use endswith to try to find	
@@ -601,8 +630,8 @@ Parameters:
 
 ## <a id='7672ca700ae8e7466f027e0b18231ab4'/>system_call_user_func_array_byref
 Calls an objects method with given arguments	
-[call_user_func_array](http://www.php.net/manual/en/function.call-user-func-array.php) does not allow byref arguments since 5.3 anymore	
-so we wrap this in our own funtion. This is even faster then [call_user_func_array](http://www.php.net/manual/en/function.call-user-func-array.php).
+`call_user_func_array` does not allow byref arguments since 5.3 anymore	
+so we wrap this in our own funtion. This is even faster then `call_user_func_array`.
 
 Definition: `public function system_call_user_func_array_byref($object, $funcname, $args)`
 
@@ -656,6 +685,24 @@ Parameters:
 
  * `array $array_of_objects` Array of objects
 
+## <a id='4983a51e6259bd2ffb5a6db9b872c75a'/>system_encode_for_output
+Encodes a string for output to the browser.	
+This function basically uses htmlentities to savely encode output thus avoiding XSS attacks.	
+If recursively walks given arrays/objects and is able to encode [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) objects properties only.	
+It also avoid double encoding $values.	
+	
+Note that [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) objects that are assigned to [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1)s or [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34)s are automatically encoded by the WDF.
+
+Definition: `public function system_encode_for_output($value, $encode_models_only=false)`
+
+Returns: `mixed` The encoded value(s)
+
+Parameters:
+
+ * `mixed $value` Value or array/object of values to be encoded
+
+ * `array $encode_models_only` If true only properties of [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) objects are encoded
+
 ## <a id='71d253de5b9f6c4991f45630f90f7358'/>create_class_alias
 **INTERNAL** Called from the autoloader and used for backwards compatibility: This is needed for projects that do not yet use WDF with namespaces).	
 
@@ -666,7 +713,7 @@ Parameters:
 
 ## <a id='1f5d459517a87d8d97595992aa50f869'/>system_process_running
 Checks if a process it still running.	
-Note that this depends on [shell_exec](http://www.php.net/manual/en/function.shell-exec.php)(), so make sure it not  disabled in `php.ini`.
+Note that this depends on <shell_exec>(), so make sure it not  disabled in `php.ini`.
 
 Definition: `public function system_process_running($pid)`
 
@@ -686,7 +733,7 @@ system_get_lock('creating_something');
 system_release_lock('creating_something');	
 ```
 Note that [system_get_lock](functions_system#wiki-e34702ee0d2fb7ae4dbcb483dda83198) will check all existent locks if the processes that created them are still running	
-by using [system_process_running](functions_system#wiki-1f5d459517a87d8d97595992aa50f869)(). That one depends on [shell_exec](http://www.php.net/manual/en/function.shell-exec.php)() so make sure it is not disabled.	
+by using [system_process_running](functions_system#wiki-1f5d459517a87d8d97595992aa50f869)(). That one depends on <shell_exec>() so make sure it is not disabled.	
 Another note to the datasource argument: This defaults to 'internal' and the 'internal' datasource defaults to 'sqlite:memory'.	
 So if you dont change this the locks will have no effect beyond process bounds!
 

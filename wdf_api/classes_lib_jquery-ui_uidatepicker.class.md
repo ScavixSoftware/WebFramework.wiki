@@ -11,8 +11,23 @@ See http://jqueryui.com/datepicker/
 **Subclasses**: [uiDateTimePicker](classes_lib_jquery-ui_uidatetimepicker.class#wiki-571f22afdcad7b7e2c48900b22b56311)
 
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
-**OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
+**OVERRIDE** [uiControl::PreRender](classes_lib_jquery-ui_uicontrol.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
 
+
+### <a id='8464a6ff4e216fb3bb106bb45c3445ba'/>PromoteDefaults
+Add default uiDatepicker settings to the given [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef)s JavaScript code.
+
+Definition: `public static function PromoteDefaults(HtmlPage $page, $cultureInfo, $options)`
+
+Returns: `void`
+
+Parameters:
+
+ * `HtmlPage $page` The HtmlPage
+
+ * `CultureInfo $cultureInfo` The [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) to be default
+
+ * `array $options` Default options
 
 ### <a id='347ee8e45e565571451e00a1da9ae46a'/>SetCulture
 Sets the culture.

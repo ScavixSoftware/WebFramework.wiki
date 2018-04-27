@@ -9,12 +9,12 @@ Base class for google visualization controls.
 
 **Extends**: [GoogleControl](classes_lib_google_googlecontrol.class#wiki-fb737e17205e2271e777caea0f597892) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
-**Subclasses**: [gvAreaChart](classes_lib_google_gvareachart.class#wiki-7e9a4d5e122632276647ba33886f255e), [gvBarChart](classes_lib_google_gvbarchart.class#wiki-b629ed600e75d858273484427434a00b), [gvColumnChart](classes_lib_google_gvcolumnchart.class#wiki-bdce5979d2eb9a129131167b512cf97a), [gvComboChart](classes_lib_google_gvcombochart.class#wiki-2853a86e49b7d39ac8a0dd21b8a500b8), [gvGauge](classes_lib_google_gvgauge.class#wiki-cd80209d385802a868ca18eb11765df4), [gvGeoChart](classes_lib_google_gvgeochart.class#wiki-7adf4d433c738d256b8a17a2b993edcd), [gvLineChart](classes_lib_google_gvlinechart.class#wiki-9ac521df18260e485e791f76c3749fec), [gvPieChart](classes_lib_google_gvpiechart.class#wiki-a9dd5a7c9c5893bbac294cf74f78ce34), [gvSteppedAreaChart](classes_lib_google_gvsteppedareachart.class#wiki-5301acf6b1b56c4dd50de85c54886352), [gvTable](classes_lib_google_gvtable.class#wiki-6d17a3c60aba3ff427eb1a1fb8f2b5bf)
+**Subclasses**: [gvAreaChart](classes_lib_google_gvareachart.class#wiki-7e9a4d5e122632276647ba33886f255e), [gvBarChart](classes_lib_google_gvbarchart.class#wiki-b629ed600e75d858273484427434a00b), [gvColumnChart](classes_lib_google_gvcolumnchart.class#wiki-bdce5979d2eb9a129131167b512cf97a), [gvGauge](classes_lib_google_gvgauge.class#wiki-cd80209d385802a868ca18eb11765df4), [gvGeoChart](classes_lib_google_gvgeochart.class#wiki-7adf4d433c738d256b8a17a2b993edcd), [gvLineChart](classes_lib_google_gvlinechart.class#wiki-9ac521df18260e485e791f76c3749fec), [gvOrgChart](classes_lib_google_gvorgchart.class#wiki-54f51050e80f6f33884274a19771fa39), [gvPieChart](classes_lib_google_gvpiechart.class#wiki-a9dd5a7c9c5893bbac294cf74f78ce34), [gvSteppedAreaChart](classes_lib_google_gvsteppedareachart.class#wiki-5301acf6b1b56c4dd50de85c54886352), [gvTable](classes_lib_google_gvtable.class#wiki-6d17a3c60aba3ff427eb1a1fb8f2b5bf), [gvWordTree](classes_lib_google_gvwordtree.class#wiki-2ca265b52df1d05b4046e93117b06dea)
 
 ### <a id='f4e0b04051ab0453e9e18d0bde082fd9'/>addColumn
 Manually adds a column specification to the visualization.
 
-Definition: `public function addColumn($name, $label=false, $type=false)`
+Definition: `public function addColumn($name, $label=false, $type=false, $style=false)`
 
 Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
 
@@ -26,6 +26,8 @@ Parameters:
 
  * `string $type` Type of values
 
+ * `string $style` Style of values
+
 ### <a id='cc27dab993abe53ff88244ed90aac5d8'/>addColumnRole
 Adds a role to the last added column.	
 A role consists of a name and a callback that will be polled for each column in each data row.	
@@ -34,7 +36,7 @@ Note that this is only implementend for role 'annotation'.
 	
 See https://developers.google.com/chart/interactive/docs/roles
 
-Definition: `public function addColumnRole($role, $callback)`
+Definition: `public function addColumnRole($role, $callback=false)`
 
 Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
 
@@ -100,6 +102,24 @@ Parameters:
 
  * `string $title` Title string
 
+### <a id='0f1eff1a854a1f483908d791cbf8e4b8'/>makeContinousDateAxis
+Ensures a continous axis of type Date.
+
+Definition: `public function makeContinousDateAxis($format)`
+
+Returns: `$this`
+
+Parameters:
+
+ * `string $format` Optional format
+
+### <a id='ffb2ea71ede850ec36f566594e1f5341'/>makeContinousIntAxis
+Ensures a continous axis of type Integer.
+
+Definition: `public function makeContinousIntAxis()`
+
+Returns: `$this`
+
 ### <a id='4d29ea5f748c4cfda37434ce76a5e788'/>opt
 Sets an option.	
 Valid options vary for the different visualizations.
@@ -121,18 +141,6 @@ Parameters:
 ### <a id='66c1b4c7f3dc385b68a9fa903ccd016d'/>Query
 **INTERNAL** AJAX callback for google queries. See https://developers.google.com/chart/interactive/docs/reference#queryobjects	
 
-
-### <a id='ca8f3ae138d388b70e6631bf95509908'/>setCulture
-Assigns a culture to this visualization.	
-This will be used for value formatting.
-
-Definition: `public function setCulture(CultureInfo $ci)`
-
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
-
-Parameters:
-
- * `CultureInfo $ci` The culture object
 
 ### <a id='25f824eb095266597fadb1149cfc82ff'/>setDataHeader
 Sets the data header.	
@@ -183,6 +191,25 @@ Parameters:
  * `mixed $query` The [goolge query](https://google-developers.appspot.com/chart/interactive/docs/querylanguage)
 
  * `DataSource $datasource` Optional [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) to use. This may also be the name of the [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) to use as `string`.
+
+### <a id='84f644e53ba025cd63dd1d40c7dedee2'/>setMultiSeriesResultSet
+Sets up a [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) as source of multiple data series.
+
+Definition: `public function setMultiSeriesResultSet($rs, $xAxisCol, $newColSpecifier, $newColValue, $newcolformat)`
+
+Returns: `$this`
+
+Parameters:
+
+ * `ResultSet $rs` The resultset containing the series data
+
+ * `string $xAxisCol` Name of column containing the xAxis data
+
+ * `string $newColSpecifier` Name of column containing the series identifiers
+
+ * `string $newColValue` Name of column containing the real series data
+
+ * `string $newcolformat` Optional format of the data values
 
 ### <a id='523c5f89e563273cfbcc86fcb1a3b2ec'/>setResultSet
 Adds a [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) as data for this visualization.	

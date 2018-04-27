@@ -5,6 +5,8 @@ Allows to easily integrate database tables into UI.
 
 **Namespace**: [ScavixWDF\Controls\Table](namespacetree#wiki-2f2870a08f5e5a9621415c3c41112991)
 
+**Implements**: [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
+
 **Extends**: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 **Subclasses**: [uiDatabaseTable](classes_lib_jquery-ui_uidatabasetable.class#wiki-4dff77ecae50099f45517454c4450d54)
@@ -81,6 +83,24 @@ Parameters:
 ### <a id='52600e5be768512cc215866649a5eee8'/>GetData
 **INTERNAL** Builds the SQL query and executed it	
 
+
+### <a id='77f76b64b1c4a5cc339f806eff8c0322'/>GetSQL
+Returns the SQL statement used in this table.
+
+Definition: `public final function GetSQL()`
+
+Returns: `string` The SQL statement
+
+### <a id='4c4fe83394d9fbfddc9006ebb8716f2d'/>LogIfSlow
+Write a log information if querying was slow.
+
+Definition: `public function LogIfSlow($min_ms)`
+
+Returns: `$this`
+
+Parameters:
+
+ * `int $min_ms` Minimum milliseconds that must be reached to really write info to log
 
 ### <a id='02756e57041e41de2f173046c0b95c45'/>OverrideExecuteSql
 Allows to override the default execute method	

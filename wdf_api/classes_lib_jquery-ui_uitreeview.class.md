@@ -27,7 +27,7 @@ Parameters:
  * `type $class` Optional css class
 
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
-**OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
+**OVERRIDE** [uiControl::PreRender](classes_lib_jquery-ui_uicontrol.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
 
 
 ### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize

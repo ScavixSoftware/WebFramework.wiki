@@ -1,8 +1,8 @@
 # Classes in file lib/google/gvpiechart.class.php
 
 ##  class <a id='a9dd5a7c9c5893bbac294cf74f78ce34'/>gvPieChart
-A gauge	
-See https://google-developers.appspot.com/chart/interactive/docs/gallery/gauge
+A Pie chart	
+See https://google-developers.appspot.com/chart/interactive/docs/gallery/piechart
 
 **Namespace**: [ScavixWDF\Google](namespacetree#wiki-16b8a3fc30ccafe840ac79ecaa37d393)
 

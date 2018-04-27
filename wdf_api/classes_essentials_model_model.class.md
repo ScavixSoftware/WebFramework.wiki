@@ -13,7 +13,7 @@ foreach( $some_does as $sd ) echo $sd;
 
 **Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
 
-**Implements**: [Iterator](http://www.php.net/manual/en/class.iterator.php) [Countable](http://www.php.net/manual/en/class.countable.php) [ArrayAccess](http://www.php.net/manual/en/class.arrayaccess.php)
+**Implements**: <Iterator> <Countable> <ArrayAccess>
 
 **Subclasses**: [CommonModel](classes_essentials_model_commonmodel.class#wiki-3542c90e3927dc9b058df8d8543eeea4)
 
@@ -80,13 +80,17 @@ $entry = $ds->Query('my_table')->eq('id',1)->current(); // $entry is instance of
 $entry = MyTableModel::CastFrom($entry);                // now it is type of MyTableModel	
 ```
 
-Definition: `public static function CastFrom($model)`
+Definition: `public static function CastFrom($model, $allFields=false, $className=false)`
 
 Returns: `subclass_of_Model` The typed object
 
 Parameters:
 
  * `Model $model` Object of (sub-)type [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+
+ * `bool $allFields` If true, all data is taken to the result, not only that one that are present in the columns of the type
+
+ * `bool $className` Optional classname to allow anonymous calls like [Model::MakeFromData](classes_essentials_model_model.class#wiki-5bc03fd3f9f178853fb4efc8013d5d1e)
 
 ### <a id='e2942a04780e223b215eb8b663cf5353'/>count
 Returns the amount of results in the current query.
@@ -96,7 +100,7 @@ Definition: `public function count()`
 Returns: `int` Amount of results
 
 ### <a id='43b5c9175984c071f30b873fdce0a000'/>current
-**IMPLEMENTS** [Iterator::current](http://www.php.net/manual/en/iterator.current.php)	
+**IMPLEMENTS** Iterator	
 
 
 ### <a id='c969dccc1cbdb1ebc000398977e492aa'/>DataSourceName
@@ -137,7 +141,7 @@ Parameters:
 
  * `string $property_or_fieldname` Property-/Fieldname
 
- * `bool $distinct` If true will [array_unique](http://www.php.net/manual/en/function.array-unique.php) the results.
+ * `bool $distinct` If true will <array_unique> the results.
 
 ### <a id='df22f17124884fc51f1ac69d610096ac'/>eq
 **SHORTCUT** [Model::equal](classes_essentials_model_model.class#wiki-465289687a70db7aa7217cc240c29f0f)($property,$value,$value_is_sql)	
@@ -156,7 +160,7 @@ Parameters:
 
  * `mixed $value` Value to check for
 
- * `bool $value_is_sql` if true, $value is treaded as SQL keyword/function/... and will fremain unescaped (sample: now())
+ * `bool $value_is_sql` if true, $value is treaded as SQL keyword/function/... and will remain unescaped (sample: now())
 
 ### <a id='4eccbfd47cd6e7d85be49f3d3c88c22b'/>FieldValues
 Returns all column values.
@@ -189,6 +193,15 @@ Returns: `string` FQ fieldname
 Parameters:
 
  * `string $name` Name to FQ
+
+### <a id='ea066d858befb34c704f33ca29ce1f8e'/>GetChanges
+Returns an array of changes.	
+The result is an array with column names as keys and each element	
+an array of the old an the new value.
+
+Definition: `public function GetChanges()`
+
+Returns: `array` Array containing all changes
 
 ### <a id='3a97b6e8cfae9d3e9eea1a2893f9094a'/>GetColumnNames
 Returns a list of column names.	
@@ -223,7 +236,7 @@ Returns: `string` Table name
 ### <a id='6d86bbcbc6646e952e3b0b2829ad6a23'/>greaterThan
 Check if a fields value is greater than something.
 
-Definition: `public function greaterThan($property, $value)`
+Definition: `public function greaterThan($property, $value, $value_is_sql=false)`
 
 Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
 
@@ -232,6 +245,8 @@ Parameters:
  * `string $property` Property-/Fieldname
 
  * `mixed $value` Value to check against
+
+ * `bool $value_is_sql` if true, $value is treaded as SQL keyword/function/... and will fremain unescaped (sample: now())
 
 ### <a id='93dc9056aef86f3c7039d0ba4974abc9'/>greaterThanOrEqualTo
 Check if a fields value is greater than or equal to something.
@@ -264,6 +279,17 @@ Parameters:
 ### <a id='b37b2584364bc47a5fcadf2da504e0d3'/>gte
 **SHORTCUT** [Model::greaterThanOrEqualTo](classes_essentials_model_model.class#wiki-93dc9056aef86f3c7039d0ba4974abc9)($property, $value)	
 
+
+### <a id='f11e4adeb2fa476f8a3f0f16e3e6f6b3'/>HasChanged
+Checks if a column has changed.
+
+Definition: `public function HasChanged($col)`
+
+Returns: `boolean` true if changed, else false
+
+Parameters:
+
+ * `string $col` Name of the column to check
 
 ### <a id='8c8a967d48820852e5baf0bfe77ebf12'/>HasColumn
 Checks if this [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) has a column $name.
@@ -299,6 +325,25 @@ Parameters:
  * `string $property` Property-/Fieldname
 
  * `array $values` Array of values to check against
+
+### <a id='fe751f91653488b32d2d76eb8c538f76'/>isDateInRange
+Filters by "the given date is between start & end".
+
+Definition: `public function isDateInRange($startfieldname, $endfieldname, $date=false)`
+
+Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) $this
+
+Parameters:
+
+ * `string $startfieldname` Name of the column containing the start date(-time)
+
+ * `string $endfieldname` Name of the column containing the end date(-time)
+
+ * `mixed $date` The date value to be chacked against
+
+### <a id='b8542c20f1de8c05e30d8f35d6d6bcd2'/>isFuture
+**SHORTCUT** [Model::newerThan](classes_essentials_model_model.class#wiki-f86822cce4f087054b9778044aee4742)($property,0,'second')	
+Filters by date values in the future
 
 ### <a id='771318a7d90a3f8a1d88be5db9ce456c'/>isNull
 Checks if a fields value is NULL.
@@ -343,7 +388,7 @@ Parameters:
  * `Model $model` An instance of a Model subclass.
 
 ### <a id='3c6e0b8a9c15224a8228b9a98ca1531d'/>key
-**IMPLEMENTS** [Iterator::key](http://www.php.net/manual/en/iterator.key.php)	
+**IMPLEMENTS** Iterator	
 
 
 ### <a id='be1ab1632e4285edc3733b142935c60b'/>like
@@ -449,7 +494,7 @@ ContactModel::MakeFromData($data)->Save();
 }	
 ```
 
-Definition: `public static function MakeFromData($data, $datasource=null)`
+Definition: `public static function MakeFromData($data, $datasource=null, $allFields=false, $className=false)`
 
 Returns: `subclass_of_Model` The newly created typed [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
 
@@ -458,6 +503,10 @@ Parameters:
  * `array $data` Associative array with data
 
  * `DataSource $datasource` Optional datasource to assign to the created [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+
+ * `bool $allFields` If true, all data is taken to the result, not only that one that are present in the columns of the type
+
+ * `bool $className` Optional classname to allow anonymous calls like [Model::MakeFromData](classes_essentials_model_model.class#wiki-5bc03fd3f9f178853fb4efc8013d5d1e)
 
 ### <a id='bc68613fd1fb63c55cd63311464adfbf'/>neq
 **SHORTCUT** [Model::notEqual](classes_essentials_model_model.class#wiki-80bfff5241ffe1f0c9eb31d4e01a3581)($property,$value)	
@@ -480,7 +529,7 @@ Parameters:
  * `string $interval` Unit
 
 ### <a id='d0cab90d8d20d57e2f2b9be52f7dd25d'/>next
-**IMPLEMENTS** [Iterator::next](http://www.php.net/manual/en/iterator.next.php)	
+**IMPLEMENTS** Iterator	
 
 
 ### <a id='5483bf26dec486ec0175e2a3ca816a0a'/>noop
@@ -534,19 +583,19 @@ Parameters:
  * `string $property` Property-/Fieldname
 
 ### <a id='f35e4ea2b27bed80c675b685f609bd49'/>offsetExists
-**IMPLEMENTS** [ArrayAccess::offsetExists](http://www.php.net/manual/en/arrayaccess.offsetexists.php)	
+**IMPLEMENTS** ArrayAccess	
 
 
 ### <a id='8be5df56c5973c592537c8cbad88dbd1'/>offsetGet
-**IMPLEMENTS** [ArrayAccess::offsetGet](http://www.php.net/manual/en/arrayaccess.offsetget.php)	
+**IMPLEMENTS** ArrayAccess	
 
 
 ### <a id='375852330937ef864eb9094b035cc38d'/>offsetSet
-**IMPLEMENTS** [ArrayAccess::offsetSet](http://www.php.net/manual/en/arrayaccess.offsetset.php)	
+**IMPLEMENTS** ArrayAccess	
 
 
 ### <a id='953a5899650dbe1ec17e60caea723dd8'/>offsetUnset
-**IMPLEMENTS** [ArrayAccess::offsetUnset](http://www.php.net/manual/en/arrayaccess.offsetunset.php)	
+**IMPLEMENTS** ArrayAccess	
 
 
 ### <a id='b9c6d0b90a05f2cd7e36ec3d38916441'/>olderThan
@@ -578,7 +627,7 @@ Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086
 ### <a id='4294376261299ba2cafafdb77ca4deeb'/>orderBy
 Adds a orderBy statement to the query.
 
-Definition: `public function orderBy($property, $direction)`
+Definition: `public function orderBy($property, $direction, $checkfieldname=true)`
 
 Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
 
@@ -587,6 +636,8 @@ Parameters:
  * `string $property` Property-/Fieldname to order by
 
  * `string $direction` 'ASC' or 'DESC'
+
+ * `bool $checkfieldname` Check the fieldname or not (true|false)
 
 ### <a id='e4ddf076a3d98a94972283ce0a52faac'/>orX
 Marks that the next X conditions will be `OR` combined.	
@@ -652,14 +703,14 @@ Parameters:
 ### <a id='53e61336bb49ec978968786b07dea50b'/>results
 Returns an array containing all results.	
 In fact you may use the [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) itself in foreach loops or stuff, but sometimes	
-it is better to get a plain array. For example if you need to test with [is_array](http://www.php.net/manual/en/function.is-array.php).
+it is better to get a plain array. For example if you need to test with `is_array`.
 
 Definition: `public function results()`
 
 Returns: `array` Array of results (may be empty)
 
 ### <a id='1015307c21fadb78521ae845ea7074f7'/>rewind
-**IMPLEMENTS** [Iterator::rewind](http://www.php.net/manual/en/iterator.rewind.php)	
+**IMPLEMENTS** Iterator	
 
 
 ### <a id='6257a56b75834838bd31114166828edb'/>rlike
@@ -757,7 +808,7 @@ Definition: `public function Update()`
 Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
 
 ### <a id='9f7d0ee82b6a6ca7ddeae841f3253059'/>valid
-**IMPLEMENTS** [Iterator::valid](http://www.php.net/manual/en/iterator.valid.php)	
+**IMPLEMENTS** Iterator	
 
 
 ### <a id='e2d4b33fb502e06299390d8146558d7f'/>youngerThan

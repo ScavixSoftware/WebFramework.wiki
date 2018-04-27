@@ -32,7 +32,7 @@ Parameters:
  * `string $func` Name of translation function
 
 ## <a id='ff8dc8c1ce98de4b0935df03cbf2dfba'/>__translate_callback
-**INTERNAL** [preg_replace_callback](http://www.php.net/manual/en/function.preg-replace-callback.php) handler	
+**INTERNAL** <preg_replace_callback> handler	
 
 
 ## <a id='1c7eb6d35908ca447fb8cb54c07431d8'/>translation_add_unknown_strings

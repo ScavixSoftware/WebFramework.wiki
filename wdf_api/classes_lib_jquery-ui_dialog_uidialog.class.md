@@ -37,7 +37,7 @@ Parameters:
  * `string $action` Action to be performed on click, defaults to the standard close action
 
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
-**OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
+**OVERRIDE** [uiControl::PreRender](classes_lib_jquery-ui_uicontrol.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
 
 
 ### <a id='94c4a1050920e676e13299adc8bce529'/>SetButton

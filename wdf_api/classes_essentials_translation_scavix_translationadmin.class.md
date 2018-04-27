@@ -16,6 +16,10 @@
 
 
 ### <a id='72d6d7a1885885bb55a565fd1070581a'/>Import
+**INTERNAL** Fetch action handler	
+
+
+### <a id='d19ae35612eae97f1c6d937721f8e471'/>ImportJSON
 **INTERNAL** 	
 Imports a file with translations into the translation system.	
 File must contain vaid JSON data with key-value pairs of strings in an array.	

@@ -63,6 +63,17 @@ Definition: `public function clearContent()`
 
 Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
 
+### <a id='95eb60add4a468892d9be1ba83b2c946'/>closest
+Returns the next Control of a given type when stepping up the object tree.
+
+Definition: `public function closest($classname)`
+
+Returns: `mixed` The closest object or false if not found
+
+Parameters:
+
+ * `string $classname` Class to search for
+
 ### <a id='9a0364b9e99bb480dd25e1f0284c8555'/>content
 Adds content to the Renderable.	
 Note that this will not return `$this` but the $content.	
@@ -83,7 +94,7 @@ Parameters:
 
 ### <a id='8b04d5e3775d298e78455efc5ca404d5'/>first
 Returns the first content.	
-Note that this does not behave like [Renderable::get](classes_base_renderable.class#wiki-b5eda0a74558a342cf659187f06f746f)(0) because it wont throw an [Exception](http://www.php.net/manual/en/class.exception.php)	
+Note that this does not behave like [Renderable::get](classes_base_renderable.class#wiki-b5eda0a74558a342cf659187f06f746f)(0) because it wont throw an <Exception>	
 when there's no content, but return a new empty [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) object.
 
 Definition: `public function first()`
@@ -141,7 +152,7 @@ Parameters:
 
 ### <a id='98bd1c45684cf587ac2347a92dd7bb51'/>last
 Returns the last content.	
-Note that this does not behave like [Renderable::get](classes_base_renderable.class#wiki-b5eda0a74558a342cf659187f06f746f)(&lt;last_index&gt;) because it wont throw an [Exception](http://www.php.net/manual/en/class.exception.php)	
+Note that this does not behave like [Renderable::get](classes_base_renderable.class#wiki-b5eda0a74558a342cf659187f06f746f)(&lt;last_index&gt;) because it wont throw an <Exception>	
 when there's no content at last_index, but return a new empty [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) object.
 
 Definition: `public function last()`
@@ -158,7 +169,7 @@ Returns: `int` Length of the contents array
 ### <a id='d0cab90d8d20d57e2f2b9be52f7dd25d'/>next
 Return `$this` objects direct successor.	
 Checks the parents content for `$this` and returns the object that was inserted directly after `$this`.	
-Note that this method may throw an [Exception](http://www.php.net/manual/en/class.exception.php) when there's no parent or if `$this` is the last child.
+Note that this method may throw an <Exception> when there's no parent or if `$this` is the last child.
 
 Definition: `public function next()`
 
@@ -166,7 +177,7 @@ Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f
 
 ### <a id='d018268506e2868537a478629b59e7c1'/>par
 Returns this Renderables parent object.	
-Note that this will throw an [Exception](http://www.php.net/manual/en/class.exception.php) when `$this` has not (yet) been added to another [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde).
+Note that this will throw an <Exception> when `$this` has not (yet) been added to another [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde).
 
 Definition: `public function par()`
 
@@ -183,14 +194,40 @@ Parameters:
 
  * `mixed $content` Content to be prepended
 
+### <a id='486aa00400c94ac2210aff8a12b97bb9'/>prependTo
+Prepends this Renderable to another Renderable.
+
+Definition: `public function prependTo($target)`
+
+Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+
+Parameters:
+
+ * `mixed $target` Object of type [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
+**INTERNAL** Dummy. Can be used in subclasses by overriding.	
+
+
 ### <a id='fcb08b164ac83e09964deb24f2d2e80b'/>prev
 Return `$this` objects direct predecessor.	
 Checks the parents content for `$this` and returns the object that was inserted directly before `$this`.	
-Note that this method may throw an [Exception](http://www.php.net/manual/en/class.exception.php) when there's no parent or if `$this` is the first child.
+Note that this method may throw an <Exception> when there's no parent or if `$this` is the first child.
 
 Definition: `public function prev()`
 
 Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) This objects predecessor in it's parent's content
+
+### <a id='3205c0ded576131ea255ad2bd38b0fb2'/>script
+Adds JavaScript-Code to the [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) object.
+
+Definition: `public function script($scriptCode)`
+
+Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+
+Parameters:
+
+ * `array|string $scriptCode` JS code to be added
 
 ### <a id='2c457306ffece3e9320051be76a1b4d5'/>WdfRender
 Renders this Renderable.	
@@ -207,6 +244,13 @@ Extending classes must implement this ([Control](classes_base_control.class#wiki
 Definition: `public abstract function WdfRenderAsRoot()`
 
 Returns: `string` The rendered object
+
+### <a id='6b5717d6b82f85ff02a54a187c8eb8ca'/>WdfRenderInline
+Renders this instance without dependencies direcly.
+
+Definition: `public function WdfRenderInline()`
+
+Returns: `string` Rendered HTML content
 
 ### <a id='ccfc59a528a109fa4204e8ea06e8b68b'/>wrap
 Wraps this Renderable into another one.	

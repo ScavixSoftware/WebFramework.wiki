@@ -12,13 +12,15 @@ See https://developers.google.com/maps/documentation/javascript/tutorial
 Adds an address to the map.	
 Will use googles geolocation to resolve the address to a marker.
 
-Definition: `public function AddAddress($address)`
+Definition: `public function AddAddress($address, $title=false)`
 
 Returns: [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575) `$this`
 
 Parameters:
 
  * `string $address` The address as string
+
+ * `string $title` An optional title
 
 ### <a id='a986597b4a2b6265ca5c6b7f1e183995'/>AddMarker
 Adds a marker to the map.

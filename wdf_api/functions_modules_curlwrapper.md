@@ -1,5 +1,27 @@
 # Functions in file modules/curlwrapper.php
 
+## <a id='6f3f11d419cb96213153413a13b4eee2'/>setDownloadProxy
+Sets a proxy for all subsequent downloads.
+
+Definition: `public function setDownloadProxy($ip, $port, $type=CURLPROXY_SOCKS5)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $ip` Hostname/IP Address
+
+ * `int|string $port` Port
+
+ * `int $type` CURLPROXY_HTTP or CURLPROXY_SOCKS5
+
+## <a id='36b019bb3c47475c0570a0fd18781e33'/>releaseDownloadProxy
+Removes the Proxy specification set with [setDownloadProxy](functions_modules_curlwrapper#wiki-6f3f11d419cb96213153413a13b4eee2)
+
+Definition: `public function releaseDownloadProxy()`
+
+Returns: `void`
+
 ## <a id='965303f2b5d28e5cc7ce7b5c1b702b81'/>sendHTTPRequest
 **SHORTCUT** [downloadData](functions_modules_curlwrapper#wiki-35d8ac73370165e4aebb234249c44828)($url,$postdata,$request_header,$cacheTTLsec,$request_timeout,$response_header,$cookie_file)	
 
@@ -15,7 +37,7 @@ Parameters:
 
  * `string $url` URL to download
 
- * `array|string $postdata` Data to POST, associative array or string from [http_build_query](http://www.php.net/manual/en/function.http-build-query.php)
+ * `array|string $postdata` Data to POST, associative array or string from <http_build_query>
 
  * `array $request_header` Headers to send along with the request (one entry per header)
 
@@ -23,7 +45,7 @@ Parameters:
 
  * `int $request_timeout` Timeout in seconds
 
- * `array $response_header` <b>OUT</b> Will contain the reponse headers
+ * `array $response_header` <b>OUT</b> Will contain the response headers
 
  * `string $cookie_file` Name of the cookie file to use
 

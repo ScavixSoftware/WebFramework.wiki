@@ -86,7 +86,7 @@ Parameters:
 
  * `string $severity` Severity to use
 
- * `bool $log_trace` Append a trace (see [debug_backtrace](http://www.php.net/manual/en/function.debug-backtrace.php))
+ * `bool $log_trace` Append a trace (see <debug_backtrace>)
 
 ### <a id='04a75036e9d520bb983c5ed03b8d0182'/>trace
 **SHORTCUT** Logs to severity TRACE	
@@ -107,7 +107,7 @@ Parameters:
 
  * `string $severity` Severity
 
- * `bool $log_trace` If true appends a trace (see [debug_backtrace](http://www.php.net/manual/en/function.debug-backtrace.php)).
+ * `bool $log_trace` If true appends a trace (see <debug_backtrace>).
 
  * `mixed $a1` Data to be logged
 

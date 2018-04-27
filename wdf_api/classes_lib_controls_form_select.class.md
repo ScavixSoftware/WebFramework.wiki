@@ -39,6 +39,21 @@ Parameters:
 
  * `Control $opt_group` If given the option will be added to this optgroup element. Create one via [Select::CreateGroup](classes_lib_controls_form_select.class#wiki-db27061d418632341d465f9dcb240a2b).
 
+### <a id='686e697538050e4664636337cc3b834f'/>Create
+Created and return a [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) control.
+
+Definition: `public static function Create($options, $name=false, $selected=false)`
+
+Returns: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) The created Select control
+
+Parameters:
+
+ * `array $options` Options
+
+ * `string $name` Optional name attribute
+
+ * `string $selected` Selected value
+
 ### <a id='db27061d418632341d465f9dcb240a2b'/>CreateGroup
 Creates an optgroup element and returns it.	
 Same as [Select::AddGroup](classes_lib_controls_form_select.class#wiki-8d74cb3cc688c778dcb6bda878aec846), but return the OptGroup [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) instead to `$this`.
@@ -52,6 +67,36 @@ Parameters:
  * `string $label` The label text
 
  * `bool $disabled` True if disabled
+
+### <a id='7ce58342490f2719632c99a1a5e38d1b'/>CreateLabel
+Creates a label element for this select.	
+Note that this only ensures that the label is correctly assigned to this select.	
+It will not add it somewhere!
+
+Definition: `public function CreateLabel($text)`
+
+Returns: [Label](classes_lib_controls_form_label.class#wiki-b021df6aac4654c454f46c77646e745f) The created label element
+
+Parameters:
+
+ * `string $text` Text for the label
+
+### <a id='3617d3be14c98354ba72c51d1b12d323'/>CreateOption
+Creates an option and returns it.
+
+Definition: `public function CreateOption($value, $label, $selected=false, $opt_group=false)`
+
+Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) The created option
+
+Parameters:
+
+ * `mixed $value` The value
+
+ * `mixed $label` An optional label
+
+ * `bool $selected` True if selected (hint: use [Select::SetCurrentValue](classes_lib_controls_form_select.class#wiki-9876521369855fc342384f7cb1e2e6a7) instead of evaluating selected state for each option)
+
+ * `Control $opt_group` If given the option will be added to this optgroup element. Create one via [Select::CreateGroup](classes_lib_controls_form_select.class#wiki-db27061d418632341d465f9dcb240a2b).
 
 ### <a id='9876521369855fc342384f7cb1e2e6a7'/>SetCurrentValue
 Sets the current value.
@@ -74,6 +119,19 @@ Returns: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee319
 Parameters:
 
  * `string $name` The type
+
+### <a id='9b2a20eea4c2ee70e9feed8382965a76'/>_setval
+Set the option(s) as selected after the options have been added
+
+Definition: `private function _setval($children, $val)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `$children` NOT DOCUMENTED
+
+ * `$val` NOT DOCUMENTED
 
 ### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
 This is WDF constructor equivalent

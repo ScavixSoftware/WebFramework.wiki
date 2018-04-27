@@ -40,5 +40,18 @@ Parameters:
 
  * `array $languages` Array of language codes to be fetched
 
+### <a id='72d6d7a1885885bb55a565fd1070581a'/>Import
+Import strings from the XX.inc.php translation system into the database
+
+Definition: `public abstract function Import($languages=false, $clearbeforeimport=false)`
+
+Returns: `void`
+
+Parameters:
+
+ * `array $languages` Array of language codes to be fetched
+
+ * `bool $clearbeforeimport` If true, clears all strings before importing new ones
+
 ### <a id='d521df8412fcc8e4eaf270b4c990b511'/>NewStrings
 **INTERNAL** New string page	

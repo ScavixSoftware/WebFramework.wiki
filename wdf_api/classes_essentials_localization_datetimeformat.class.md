@@ -14,7 +14,7 @@ Returns: `string` Formatted string
 
 Parameters:
 
- * `int $date` Time value (see [time](http://www.php.net/manual/en/function.time.php))
+ * `int $date` Time value (see <time>)
 
  * `int $format_id` Format identifier (one of the DateTimeFormta::DT_* constants)
 

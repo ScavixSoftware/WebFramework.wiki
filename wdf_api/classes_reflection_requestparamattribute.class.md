@@ -23,7 +23,7 @@ Checks a given array for data for this and updates another array accordingly
 This is kind of internal, so will not be documented further. Only that it ensures typed data in the $args argument	
 from the $data argument. We will most likely clean this procedure up in the future.
 
-Definition: `public function UpdateArgs($data, $args)`
+Definition: `public function UpdateArgs($data, $args, $is_last=false)`
 
 Returns: `boolean|string` true if everything went fine, an error string if not
 
@@ -32,3 +32,5 @@ Parameters:
  * `array $data` Combined request data
 
  * `array $args` resulting typed values
+
+ * `bool $is_last` TRUE if this is the last arguement (used for nameless argument passing)

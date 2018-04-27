@@ -19,7 +19,7 @@ try{ $i=42/0; }catch(Exception $ex){ WdfException::Raise('That was stupid!',$ex)
 
 **Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
 
-**Extends**: [Exception](http://www.php.net/manual/en/class.exception.php)
+**Extends**: Exception
 
 **Subclasses**: [ToDoException](classes_system_objects#wiki-74a9769eab2d7ac9e892bc7df6529d2e), [WdfDbException](classes_system_objects#wiki-5354ab88b2a6ad50e58a6379a25ca1c8)
 
@@ -95,7 +95,7 @@ We use this like this: `ToDoException::Raise('Not yet implemented')`
 
 **Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
 
-**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; [Exception](http://www.php.net/manual/en/class.exception.php)
+**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; Exception
 
 ##  class <a id='5354ab88b2a6ad50e58a6379a25ca1c8'/>WdfDbException
 Thrown from all database related system parts	
@@ -104,4 +104,35 @@ Just to have everyting nicely wrapped.
 
 **Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
 
-**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; [Exception](http://www.php.net/manual/en/class.exception.php)
+**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; Exception
+
+### <a id='55f4a41444827a7505e42832e8d45659'/>getArguments
+Returns the arguments used
+
+Definition: `public function getArguments()`
+
+Returns: `array` The arguments
+
+### <a id='bbae20ba2cb988bd362cf5e9ed396a77'/>getErrorInfo
+Returns a string merged from the SQL statement and the arguments
+
+Definition: `public function getErrorInfo()`
+
+Returns: `string` Merged SQL statement
+
+### <a id='e569e022ea2edd6aaa80532beb939979'/>getMergedSql
+Returns a string merged from the SQL statement and the arguments
+
+Definition: `public function getMergedSql()`
+
+Returns: `string` Merged SQL statement
+
+### <a id='3123fd1539f08fa570ab9f5d92be0f11'/>getSql
+Returns the SQL string used
+
+Definition: `public function getSql()`
+
+Returns: `string` SQL
+
+### <a id='a5dee92b516bcba368533147544ec474'/>RaiseStatement
+**INTERNAL** Raises an Exception for a failed DB Statement.	

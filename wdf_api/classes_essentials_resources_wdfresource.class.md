@@ -10,8 +10,16 @@ without having to create a domain for that. Natually doing that would be better 
 
 **Implements**: [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
 
+### <a id='d6cd47e7ca6f8707e94fd35ae4209a8c'/>CompileLess
+**INTERNAL** Compiles a LESS file to CSS and delivers that to the browser	
+
+
 ### <a id='32981a13284db7a021131df49e6cd203'/>js
 **INTERNAL** Returns a JS resource	
+
+
+### <a id='9b207167e5381c47682c6b4f58a623fb'/>res
+**INTERNAL** Returns a resource	
 
 
 ### <a id='37c24a3158dc6f1aab7f6398e8cf5f70'/>skin

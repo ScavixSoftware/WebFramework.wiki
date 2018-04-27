@@ -59,6 +59,10 @@ Parameters:
 **SHORTCUT** [Form::AddInput](classes_lib_controls_form_form.class#wiki-07622e7dca9f7f3ef2549e33dc4620d8)('text',$name,$value)	
 
 
+### <a id='931fe2f69286572965105bf3397a3462'/>AddTextArea
+**SHORTCUT** [Form::AddInput](classes_lib_controls_form_form.class#wiki-07622e7dca9f7f3ef2549e33dc4620d8)('textarea',$name,$value)	
+
+
 ### <a id='73817ea1b43c35d6fb86115db1c8f5c6'/>AjaxSubmitTo
 Creates a standard AJAX submit action	
 Will create everything needed to post this form via AJAX to a PHP-side handler.

@@ -18,13 +18,29 @@ Ensures all libraries are loaded correctly and stuff.
 **OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
 
 
+### <a id='ca8f3ae138d388b70e6631bf95509908'/>setCulture
+Assigns a culture to this control.	
+This will be used for value formatting.
+
+Definition: `public function setCulture(CultureInfo $ci)`
+
+Returns: [GoogleControl](classes_lib_google_googlecontrol.class#wiki-fb737e17205e2271e777caea0f597892) `$this`
+
+Parameters:
+
+ * `CultureInfo $ci` The culture object
+
 ### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
 This is WDF constructor equivalent
 
-Definition: `public function __initialize($tag)`
+Definition: `public function __initialize($tag, $frozen=true, $gchartsversion)`
 
 Returns: NOT DOCUMENTED
 
 Parameters:
 
  * `string $tag` Allows to specify another tag for the wrapper control, default for google controls is &lt;span&gt;
+
+ * `$frozen [default: true]` NOT DOCUMENTED
+
+ * `$gchartsversion` NOT DOCUMENTED

@@ -62,7 +62,7 @@ $tpl = Template::Make('my');
 $tpl->set('myvar','I am just layout');	
 ```
 
-Definition: `public static function Make($template_basename)`
+Definition: `public static function Make($template_basename=false)`
 
 Returns: [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) The created template
 
@@ -74,17 +74,6 @@ Parameters:
 **INTERNAL** 	
 Will be executed on HOOK_PRE_RENDER.	
 Prepares the template for output.
-
-### <a id='3205c0ded576131ea255ad2bd38b0fb2'/>script
-Adds JavaScript-Code to the template.
-
-Definition: `public function script($scriptCode)`
-
-Returns: [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) `$this`
-
-Parameters:
-
- * `string $scriptCode` JS code to be added
 
 ### <a id='cdaeeeba9b4a4c5ebf042c0215a7bb0e'/>set
 Set a variable for use in template file.

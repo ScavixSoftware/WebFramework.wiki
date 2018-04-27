@@ -6,14 +6,14 @@ We need some more functionalities, so extending PDO and using this when connecti
 
 **Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
 
-**Extends**: [PDO](http://www.php.net/manual/en/class.pdo.php)
+**Extends**: PDO
 
 ### <a id='0ee63ccea22773b7b711a299adc32792'/>prepare
 Overrides parent to perform preparations	
 For historical reasons we had some weird argument placeholders in various SQL queries.	
 This is central point to replace them. Additionally polls drivers PreprocessSql method before	
 passing flow to parents method.	
-See [PDO::prepare](http://www.php.net/manual/en/pdo.prepare.php)
+See PDO
 
 Definition: `public function prepare($statement, $driver_options=null)`
 

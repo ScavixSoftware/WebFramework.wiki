@@ -66,3 +66,25 @@ Parameters:
  * `string $password` The DB password
 
  * `string $database` The database name
+
+## <a id='79c12b6a4cf68be77776c46f9987b6aa'/>model_update_db
+Updates the given datasource to a given version.	
+To use the DB versioning you must:	
+1. Create a folder containing SQL scripts '<dbversion>.sql', <dbversion> must be 0-padded to a length of 4 chars ('0001.sql')	
+2. Call this function like this model_update_db('system',1,'/path/to/sql/scripts');	
+	
+SQL scripts can contain line-comments, that may start with '#' or '--' but must not contain leading white-spaces.	
+Script files will be executed directly, so each statement must be terminated with semi-colon (;).	
+Scripts my inlcude other files (like view create/update statements) like this:
+
+Definition: `public function model_update_db($datasource, $version, $script_folder)`
+
+Returns: `array` Array of results
+
+Parameters:
+
+ * `mixed $datasource` The datasource to be used
+
+ * `int|string $version` Target version
+
+ * `string $script_folder` Folder with the SQL update scripts

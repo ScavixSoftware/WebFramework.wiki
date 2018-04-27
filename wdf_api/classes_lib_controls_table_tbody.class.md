@@ -69,6 +69,17 @@ Definition: `public function Rows()`
 
 Returns: `array` List of [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7) objects
 
+### <a id='43ad04e3390b4469e8e3e0d4ef838844'/>SetAlignment
+Sets the alignment for all rows.
+
+Definition: `public function SetAlignment($alignment)`
+
+Returns: `$this`
+
+Parameters:
+
+ * `array $alignment` Array of alignments for each column l(eft)|r(ight)|c(enter)
+
 ### <a id='2c457306ffece3e9320051be76a1b4d5'/>WdfRender
 **OVERRIDE** [Control::WdfRender](classes_base_control.class#wiki-2c457306ffece3e9320051be76a1b4d5)	
 

@@ -20,6 +20,17 @@ Parameters:
 
  * `string $align` Alignment
 
+### <a id='43ad04e3390b4469e8e3e0d4ef838844'/>SetAlignment
+Sets the alignment.
+
+Definition: `public function SetAlignment($alignment)`
+
+Returns: `$this`
+
+Parameters:
+
+ * `array $alignment` Array of alignments for each column l(eft)|r(ight)|c(enter)
+
 ### <a id='6509868c7f1159cce1ef4a452538b22e'/>SetCol
 Sets properties of a specified col element.
 

@@ -41,10 +41,6 @@ Parameters:
 
  * `mixed $content` The conten to be added
 
-### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
-**OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
-
-
 ### <a id='ed29ac17b6f75bc3e7daa287404a35c9'/>SetSelected
 Sets the tab to be selected initially.
 

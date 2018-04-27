@@ -65,7 +65,7 @@ Parameters:
 
 
 ### <a id='d39687beb038bf339f4cd7ea2e2cdcc4'/>FormatPercent
-**SHORTCUT** <PercentFormat::Format($number)	
+**SHORTCUT** <PercentFormat::Format($number, $decimals)	
 
 
 ### <a id='5c5aa3b4c6ce2108e0ad4495577e93db'/>FormatTime
@@ -92,7 +92,7 @@ Returns: `int` Converted time
 
 Parameters:
 
- * `mixed $date` Date as string, integer or [DateTime](http://www.php.net/manual/en/class.datetime.php)
+ * `mixed $date` Date as string, integer or <DateTime>
 
 ### <a id='02bfcaea031dda8e5a7b9bf106623e5f'/>GetTimezoneDate
 Converts a datetime value to this objects timezone
@@ -103,7 +103,7 @@ Returns: `int` Converted time
 
 Parameters:
 
- * `mixed $date` Date as string, integer or [DateTime](http://www.php.net/manual/en/class.datetime.php)
+ * `mixed $date` Date as string, integer or <DateTime>
 
 ### <a id='21530f73c517076112a9a5eec9fee641'/>IsChildOf
 Checks if this is representation of a language.	

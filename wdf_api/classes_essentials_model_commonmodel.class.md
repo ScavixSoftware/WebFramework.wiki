@@ -14,6 +14,18 @@ Will create a CommonModel and let you perform all chaining methods on it as if i
 
 **Extends**: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
 
+### <a id='920f4a0c5c8b9a0747380cf7c7f0b3c5'/>Convert
+Converts this instance to another Type.	
+Can be called for single objects or for complete resultsets.
+
+Definition: `public function Convert($className)`
+
+Returns: `Model|array` The converted object/result array
+
+Parameters:
+
+ * `string $className` Name of class to be used
+
 ### <a id='75123a1cfa4419846e9ee39334411ab9'/>GetTableName
 Returns the table name	
 In CommonModel this is what you wanted to query.

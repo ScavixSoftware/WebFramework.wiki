@@ -22,7 +22,7 @@ Parameters:
  * `string $class` CSS class(es)
 
 ### <a id='a225983979de43f8beec8814ec49a883'/>addDocReady
-**SHORTCUT** [Control::script](classes_base_control.class#wiki-3205c0ded576131ea255ad2bd38b0fb2)	
+**SHORTCUT** [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1)	
 
 
 ### <a id='815be97df65d6c4b510cd07189c5347a'/>attr
@@ -131,20 +131,6 @@ Parameters:
 
  * `string $name` Data name
 
-### <a id='3205c0ded576131ea255ad2bd38b0fb2'/>script
-Adds JavaScript-Code to the control.	
-Code will be echoed out with the control.	
-You may specify dependencies in the form of JS files that must be loaded to	
-make the control work.
-
-Definition: `public function script($scriptCode)`
-
-Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) `$this`
-
-Parameters:
-
- * `array|string $scriptCode` The JavaScript code
-
 ### <a id='8feaa50ca223fd78d6e50b2649d94ddc'/>setData
 Set a valud to a data-$name attribute.	
 Those can be accessed in JS easily using jQuery.data method
@@ -158,6 +144,17 @@ Parameters:
  * `string $name` Data name
 
  * `mixed $value` Data value ([system_to_json](functions_system#wiki-d7ba3a6941f9c0899f30117d23628005) will be used for arrays and objects)
+
+### <a id='51e19f59e833beaf5a38207229f438f7'/>setTitle
+Sets the title attribute.
+
+Definition: `public function setTitle($title)`
+
+Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) $this
+
+Parameters:
+
+ * `string $title` Value for the title-atribute
 
 ### <a id='2c457306ffece3e9320051be76a1b4d5'/>WdfRender
 **OVERRIDE** [Renderable::WdfRender](classes_base_renderable.class#wiki-2c457306ffece3e9320051be76a1b4d5)	

@@ -165,6 +165,70 @@ Definition: `public function cfg_check()`
 
 Returns: `void`
 
+## <a id='ef6949c3edf59328b4ffebbebd4495d6'/>add_resource_dir
+Adds a resource dir
+
+Definition: `public function add_resource_dir($path, $url, $append_nc=true, $ext=false)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $path` Path in local filesystem
+
+ * `string $url` Relative URL how this can be reached
+
+ * `string $append_nc` Use nocache handling true|false
+
+ * `string $ext` Pipe (|) separated list of filename extensions
+
+## <a id='16ef34e734df183b14a3fb48495f79dd'/>prepend_resource_dir
+Prepends a resource dir
+
+Definition: `public function prepend_resource_dir($path, $url, $append_nc=true, $ext=false)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $path` Path in local filesystem
+
+ * `string $url` Relative URL how this can be reached
+
+ * `string $append_nc` Use nocache handling true|false
+
+ * `string $ext` Pipe (|) separated list of filename extensions
+
+## <a id='ba818134b3430fe106a74db20c5fee30'/>add_wdfresource_dir
+Adds a WdfResource controlled resource dir
+
+Definition: `public function add_wdfresource_dir($path, $append_nc=true, $ext=false)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $path` Path in local filesystem
+
+ * `string $append_nc` Use nocache handling true|false
+
+ * `string $ext` Pipe (|) separated list of filename extensions
+
+## <a id='134fa633533c38ccefb9cd7a50a149ec'/>prepend_wdfresource_dir
+Prepends a WdfResource controlled resource dir
+
+Definition: `public function prepend_wdfresource_dir($path, $append_nc=true, $ext=false)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $path` Path in local filesystem
+
+ * `string $append_nc` Use nocache handling true|false
+
+ * `string $ext` Pipe (|) separated list of filename extensions
+
 ## <a id='13a11e6967ef07eee3e1db7077f4e6ed'/>setAppVersion
 Sets the application version.	
 Use this when you update your app to a new version. It will create a new	
@@ -250,6 +314,10 @@ Parameters:
 
  * `string $start` The start to be checked
 
+## <a id='a5d2ef5b78c2abe19a5189f91eb9655e'/>starts_iwith
+**SHORTCUT** [starts_with](functions_system_functions#wiki-76f7d12d470b32eb5e97964dedb0b407)() but ignoring the case	
+
+
 ## <a id='6ed8b7b43ec4674c0ef761589e1581d4'/>ends_with
 Checks if a string ends with another one.	
 Shortcut for the lazy ones: `return substr($string,strlen($string)-strlen($end)) == $end`	
@@ -290,8 +358,16 @@ Definition: `public function is_in()`
 Returns: `bool` true or false
 
 ## <a id='857af22f119fefbfa24769ed2ad6d5e7'/>contains
-Tests if the first given argument is an array and contains one of the others	
-Use like this: `contains(array('Hello','nice','World'),'some','other','nice','words')`
+Tests if the first given argument contains one of the others.	
+First argument may be an array or a string.	
+If array, all entries will be checked for equality with at least one of the other given arguments.	
+If string, [contains](functions_system_functions#wiki-857af22f119fefbfa24769ed2ad6d5e7) performs a <stripos> check with each other given argument and returns true if at least one matched.	
+Use like this:	
+```php	
+contains(array('Hello','nice','World'),'some','other','nice','words'); // true	
+contains('Hello nice World','some','other','nice','words'); // true	
+contains('Hello nice World','some','other','words'); // false	
+```
 
 Definition: `public function contains()`
 
@@ -428,7 +504,7 @@ Parameters:
 ## <a id='027dbd52a478a18bb3db0433b4d39f51'/>system_glob
 Find pathnames matching a pattern.	
 glob() cant be used directly in foreach when [open_basedir](http://www.php.net/manual/en/ini.core.php#ini.open-basedir) is set.	
-See https://bugs.php.net/bug.php?id=47358 and [glob](http://www.php.net/manual/en/function.glob.php)
+See https://bugs.php.net/bug.php?id=47358 and <glob>
 
 Definition: `public function system_glob($pattern, $flags)`
 
@@ -438,7 +514,7 @@ Parameters:
 
  * `string $pattern` The pattern. No tilde expansion or parameter substitution is done.
 
- * `int $flags` Valid flags: see [glob](http://www.php.net/manual/en/function.glob.php)
+ * `int $flags` Valid flags: see <glob>
 
 ## <a id='3296f1e8f9ad18481b6c15dc1df23196'/>system_glob_rec
 Lists all files of a directory recursively.	
@@ -592,7 +668,7 @@ Returns true if an object's/array's property/key is set.
 [avail](functions_system_functions#wiki-2a63117de6700b21651ea40db979a948) is a shorthand function to recursively check if an object property or array key is present and set.	
 It needs at least two arguments: The object/array to check and a property/key to check. If you want to check	
 more deeply just add more arguments.	
-In fact using avail is equivalent to using [isset](/manual/en/function.isset.php) and `== true`.	
+In fact using avail is equivalent to using <isset> and `== true`.	
 See this sample and you will understand:	
 ```php	
 $o = new stdClass();	
@@ -613,3 +689,42 @@ log_debug("SysData",$a['system']['data']);
 Definition: `public function avail()`
 
 Returns: `boolean` True if the requested data is available, else false
+
+## <a id='1a8686091133e72ae6bfdc7284ac4e74'/>ifavail
+Returns the first property of an object that is available.	
+See [ifnull](functions_system_functions#wiki-d630b26d96d94df85186b21e7c619dd9) for a detailed description as this works the same way.	
+Difference is that this only checks against null but also if a value is set (weak comparison against false).
+
+Definition: `public function ifavail()`
+
+Returns: `mixed` The first set value or null of none found
+
+## <a id='633cf90ffa77933eef6470f95d3b69bc'/>array_values_rec
+**SHORTCUT** <array_values> on a multidimentional array	
+
+
+## <a id='671195479231d617a0c1dbf7add5ca45'/>idn_to_utf8
+**INTERNAL** Use own implementation if missing	
+
+
+## <a id='d73c23b88a5684a83b4d67b0357213c8'/>array_first
+Returns the first element of a given array.
+
+Definition: `public function array_first($array)`
+
+Returns: `mixed` The first element
+
+Parameters:
+
+ * `array $array` The array
+
+## <a id='ed8e9befb452295a003bf4c6f3860748'/>array_last
+Returns the last element of a given array.
+
+Definition: `public function array_last($array)`
+
+Returns: `mixed` The last element
+
+Parameters:
+
+ * `array $array` The array
