@@ -1,4 +1,4 @@
-# Classes in file lib/controls/contextmenu.class.php
+# Classes in file lib\/controls\/contextmenu.class.php
 
 ##  class <a id='765b5c592d27653eb7102ee719640108'/>ContextMenu
 Wraps a context menu.

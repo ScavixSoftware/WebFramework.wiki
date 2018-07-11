@@ -1,4 +1,4 @@
-# Classes in file modules/payment/gate2shop.class.php
+# Classes in file modules\/payment\/gate2shop.class.php
 
 ##  class <a id='9108b16eb29d91556814735f87bd5dc5'/>Gate2Shop
 Gate2Shop payment provider.

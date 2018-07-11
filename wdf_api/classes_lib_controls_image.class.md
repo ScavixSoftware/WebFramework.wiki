@@ -1,4 +1,4 @@
-# Classes in file lib/controls/image.class.php
+# Classes in file lib\/controls\/image.class.php
 
 ##  class <a id='be53a0541a6d36f6ecb879fa2c584b08'/>Image
 &lt;img&gt; element.

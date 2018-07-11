@@ -1,4 +1,4 @@
-# Classes in file reflection/phpdoccomment.class.php
+# Classes in file reflection\/phpdoccomment.class.php
 
 ##  class <a id='06804e334eb25ba1e0d3ff0a6ca1df0d'/>PhpDocComment
 Represents a PHP DocComment as described in http://en.wikipedia.org/wiki/PHPDoc	

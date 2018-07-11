@@ -1,4 +1,4 @@
-# Classes in file lib/controls/table/tfoot.class.php
+# Classes in file lib\/controls\/table\/tfoot.class.php
 
 ##  class <a id='6f152e7113f861c34f8554568769c37b'/>TFoot
 A tfoot element in div annotation.

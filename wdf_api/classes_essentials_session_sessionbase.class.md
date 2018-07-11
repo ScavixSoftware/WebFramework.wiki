@@ -1,4 +1,4 @@
-# Classes in file essentials/session/sessionbase.class.php
+# Classes in file essentials\/session\/sessionbase.class.php
 
 ## abstract class <a id='f6f19dd0d8cd59b8979c57fd2020e8b6'/>SessionBase
 Base class for SessionHandlers.	
@@ -125,11 +125,11 @@ Parameters:
 
  * `object $obj` Object to be stored
 
- * `string $id` Key to store object under (use [create_storage_id](functions_essentials_session#wiki-c9c85650843366ace3051d93cd596c52) if not given)
+ * `string $id` Key to store object under (use <create_storage_id> if not given)
 
 ### <a id='06933067aafd48425d67bcb01bba5cb6'/>Update
 Ensures object validity	
-Calls [store_object](functions_essentials_session#wiki-2bcb5b3e5dce680ae57c3aae822b0fb2) for every [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) object in the object store to ensure that the stored	
+Calls <store_object> for every [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) object in the object store to ensure that the stored	
 objects really match the serialized ones. This is needed because fields/properties can change after	
 the initial save and our caching will hide that from system.	
 	

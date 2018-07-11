@@ -1,4 +1,4 @@
-# Classes in file essentials/translation/scavix/translationadmin.class.php
+# Classes in file essentials\/translation\/scavix\/translationadmin.class.php
 
 ##  class <a id='1c9350b228bf83f557a036b40603e330'/>TranslationAdmin
 [SysAdmin](classes_essentials_admin_sysadmin.class#wiki-a0a02c22a8a05cda7b40dce67cd6e622) handler for translations.
@@ -50,3 +50,7 @@ Notes:
 
 ### <a id='deccbe4e9083c3b5f7cd2632722765bb'/>Translate
 **INTERNAL** Entry point for translation admin.	
+
+
+### <a id='ec9c5a506dcfc43fcc01916c5c9e3bf5'/>TranslateOne
+**INTERNAL** Allow to translate a term in all languages	

@@ -1,4 +1,4 @@
-# Classes in file essentials/translation/poeditor/translationadmin.class.php
+# Classes in file essentials\/translation\/poeditor\/translationadmin.class.php
 
 ##  class <a id='1c9350b228bf83f557a036b40603e330'/>TranslationAdmin
 [SysAdmin](classes_essentials_admin_sysadmin.class#wiki-a0a02c22a8a05cda7b40dce67cd6e622) handler for translations.

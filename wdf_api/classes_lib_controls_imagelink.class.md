@@ -1,4 +1,4 @@
-# Classes in file lib/controls/imagelink.class.php
+# Classes in file lib\/controls\/imagelink.class.php
 
 ##  class <a id='c40f926ec9d29fb3e38f11c21602aea6'/>ImageLink
 &lt;a&gt; element containing an &lt;img&gt;

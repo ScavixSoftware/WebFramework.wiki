@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvtable.class.php
+# Classes in file lib\/google\/gvtable.class.php
 
 ##  class <a id='6d17a3c60aba3ff427eb1a1fb8f2b5bf'/>gvTable
 A data table	

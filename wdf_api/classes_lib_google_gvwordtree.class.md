@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvwordtree.class.php
+# Classes in file lib\/google\/gvwordtree.class.php
 
 ##  class <a id='2ca265b52df1d05b4046e93117b06dea'/>gvWordTree
 An Org/Tree chart	

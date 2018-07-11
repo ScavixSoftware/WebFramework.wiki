@@ -1,4 +1,4 @@
-# Classes in file lib/controls/table/databasetable.class.php
+# Classes in file lib\/controls\/table\/databasetable.class.php
 
 ##  class <a id='adfab757d8335e0aaa13ea2730b3e8e8'/>DatabaseTable
 Allows to easily integrate database tables into UI.
@@ -10,6 +10,19 @@ Allows to easily integrate database tables into UI.
 **Extends**: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 **Subclasses**: [uiDatabaseTable](classes_lib_jquery-ui_uidatabasetable.class#wiki-4dff77ecae50099f45517454c4450d54)
+
+### <a id='2c2d7b52994075393477f0bbcae0597d'/>AddFooter
+Default AddFooter method	
+Creates a table footer with the given keys as text.	
+Uses [Table::Footer](classes_lib_controls_table_table.class#wiki-ded40f2a77c30efc6062db0cbd857746)() internally
+
+Definition: `public function AddFooter($keys)`
+
+Returns: `void`
+
+Parameters:
+
+ * `array $keys` Array of columns this [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) contains
 
 ### <a id='9302928fb093d24ef798b299825e5025'/>AddHeader
 Default AddHeader method	
@@ -41,6 +54,21 @@ Returns: `void`
 Parameters:
 
  * `array $data` Row as assaciative array
+
+### <a id='ecdc2cc2c5e49f2b18fa008b5c9b7463'/>AssignOnAddFooter
+Allows to assign your own handler to the AddFooter function	
+Sometimes you do not want to inherit from this, but create a table and assign the handlers	
+to another object.
+
+Definition: `public function AssignOnAddFooter($handler, $function)`
+
+Returns: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) `$this`
+
+Parameters:
+
+ * `object $handler` Object containing the handler method
+
+ * `string $function` Name of the handler method
 
 ### <a id='ab15e3dc8ede1afb90d00f8655592c93'/>AssignOnAddHeader
 Allows to assign your own handler to the AddHeader function	

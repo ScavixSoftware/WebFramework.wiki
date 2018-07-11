@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvgeochart.class.php
+# Classes in file lib\/google\/gvgeochart.class.php
 
 ##  class <a id='7adf4d433c738d256b8a17a2b993edcd'/>gvGeoChart
 A geo chart.	

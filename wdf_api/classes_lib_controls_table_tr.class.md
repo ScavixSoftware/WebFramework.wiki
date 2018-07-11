@@ -1,4 +1,4 @@
-# Classes in file lib/controls/table/tr.class.php
+# Classes in file lib\/controls\/table\/tr.class.php
 
 ##  class <a id='94059bb88074d280b6902283edb526c7'/>Tr
 A table row written as div.

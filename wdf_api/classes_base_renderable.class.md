@@ -1,4 +1,4 @@
-# Classes in file base/renderable.class.php
+# Classes in file base\/renderable.class.php
 
 ## abstract class <a id='f77c38be501be6af485917f8d6525bde'/>Renderable
 Base class for all HTML related stuff.
@@ -112,10 +112,21 @@ Parameters:
 
  * `int $index` Zero based index of content to get
 
+### <a id='800ed34aa3fde2a081676bbe4c6bf0b1'/>hasContentOfInstance
+Returns if there is an element in the content with the given instance type
+
+Definition: `public function hasContentOfInstance($type)`
+
+Returns: `bool` True if an element of given instance was found
+
+Parameters:
+
+ * `mixed $type` Instance type to search for (via InstanceOf)
+
 ### <a id='9f2f07693bd0041b7e3b3277b9c85edb'/>indexOf
 Returns the zero based index of `$content`.	
 Checks the content array for the given `$content` and returns it's index of found.	
-Returns -1 of not found.
+Returns -1 if not found.
 
 Definition: `public function indexOf($content)`
 

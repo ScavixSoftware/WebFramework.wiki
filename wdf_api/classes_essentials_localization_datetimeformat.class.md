@@ -1,4 +1,4 @@
-# Classes in file essentials/localization/datetimeformat.class.php
+# Classes in file essentials\/localization\/datetimeformat.class.php
 
 ##  class <a id='24e21e29541fd2a7d5455b7bc444f6df'/>DateTimeFormat
 Helper class to deal with datetime values.

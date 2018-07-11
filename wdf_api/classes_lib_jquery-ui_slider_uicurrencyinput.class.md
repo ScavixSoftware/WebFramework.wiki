@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/slider/uicurrencyinput.class.php
+# Classes in file lib\/jquery-ui\/slider\/uicurrencyinput.class.php
 
 ##  class <a id='296a2b5a495aa468d0b13c0931b1e082'/>uiCurrencyInput
 Double slider input control allowing you to input currency values.

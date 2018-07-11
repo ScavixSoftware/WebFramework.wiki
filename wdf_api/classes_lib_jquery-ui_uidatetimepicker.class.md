@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uidatetimepicker.class.php
+# Classes in file lib\/jquery-ui\/uidatetimepicker.class.php
 
 ##  class <a id='571f22afdcad7b7e2c48900b22b56311'/>uiDateTimePicker
 A jQueryUI date and time picker control.	

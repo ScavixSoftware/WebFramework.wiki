@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/slider/uipercentageinput.class.php
+# Classes in file lib\/jquery-ui\/slider\/uipercentageinput.class.php
 
 ##  class <a id='0056cb4fd0547260c763225183f245b7'/>uiPercentageInput
 Double slider input control allowing you to input percent values.

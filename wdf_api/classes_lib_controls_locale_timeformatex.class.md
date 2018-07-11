@@ -1,4 +1,4 @@
-# Classes in file lib/controls/locale/timeformatex.class.php
+# Classes in file lib\/controls\/locale\/timeformatex.class.php
 
 ##  class <a id='3a7c9195fec04ae1196d007e7cd32560'/>TimeFormatEx
 This is a checkbox allowing to choose if timezone information shall be added to date/time formats.	

@@ -1,4 +1,4 @@
-# Classes in file essentials/model/commonmodel.class.php
+# Classes in file essentials\/model\/commonmodel.class.php
 
 ##  class <a id='3542c90e3927dc9b058df8d8543eeea4'/>CommonModel
 Wrapper for anonymous chained database queries	

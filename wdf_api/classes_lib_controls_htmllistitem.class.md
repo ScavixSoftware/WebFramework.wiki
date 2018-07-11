@@ -1,4 +1,4 @@
-# Classes in file lib/controls/htmllistitem.class.php
+# Classes in file lib\/controls\/htmllistitem.class.php
 
 ##  class <a id='eea26cdf854c66227292ada8c942673e'/>HtmlListItem
 &lt;li&gt; element

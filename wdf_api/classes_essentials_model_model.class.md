@@ -1,4 +1,4 @@
-# Classes in file essentials/model/model.class.php
+# Classes in file essentials\/model\/model.class.php
 
 ## abstract class <a id='a559b87068921eec05086ce5485e9784'/>Model
 This is base class for data objects.	
@@ -133,7 +133,7 @@ Enumerates all values from a column of the current result.
 $emails = MyModel::Make()->lt('id',1000)->enumerate('email',true);	
 ```
 
-Definition: `public function enumerate($property_or_fieldname, $distinct=true)`
+Definition: `public function enumerate($property_or_fieldname, $distinct=true, $key_column_name=false)`
 
 Returns: `array` Array of values
 
@@ -142,6 +142,8 @@ Parameters:
  * `string $property_or_fieldname` Property-/Fieldname
 
  * `bool $distinct` If true will <array_unique> the results.
+
+ * `string $key_column_name` If given uses this column as key for an associative resulting array
 
 ### <a id='df22f17124884fc51f1ac69d610096ac'/>eq
 **SHORTCUT** [Model::equal](classes_essentials_model_model.class#wiki-465289687a70db7aa7217cc240c29f0f)($property,$value,$value_is_sql)	

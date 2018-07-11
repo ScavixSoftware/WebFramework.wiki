@@ -1,4 +1,4 @@
-# Classes in file essentials/session/phpsession.class.php
+# Classes in file essentials\/session\/phpsession.class.php
 
 ##  class <a id='c55db4f4ff8315b49a522fd7b312bd9c'/>PhpSession
 PHP session handling.	

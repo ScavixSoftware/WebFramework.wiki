@@ -1,4 +1,4 @@
-# Classes in file essentials/logging/logreport.class.php
+# Classes in file essentials\/logging\/logreport.class.php
 
 ##  class <a id='f8562026fc97b7195f05dd2ce07284c3'/>LogReport
 Wrapper class to generate a report in the logs.	
@@ -47,7 +47,7 @@ Parameters:
 
 ### <a id='9e5f0bb330344d580b9e30d338d6ab6d'/>render
 Renders a report to a logfile.	
-Do not call directly but use a combination of [log_start_report](functions_essentials_logging#wiki-6d911062c88457fcbded181a7c376132) and [log_report](functions_essentials_logging#wiki-6ce2bb339a69602f3f9ed20b3abb94b7) instead.
+Do not call directly but use a combination of <log_start_report> and <log_report> instead.
 
 Definition: `public function render()`
 

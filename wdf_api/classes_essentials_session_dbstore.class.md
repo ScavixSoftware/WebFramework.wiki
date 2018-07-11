@@ -1,4 +1,4 @@
-# Classes in file essentials/session/dbstore.class.php
+# Classes in file essentials\/session\/dbstore.class.php
 
 ##  class <a id='aa463889315d37e5426871792a69aac4'/>DbStore
 Stores Objects in a MySQL Database.	

@@ -1,4 +1,4 @@
-# Classes in file essentials/logging/tracelogger.class.php
+# Classes in file essentials\/logging\/tracelogger.class.php
 
 ##  class <a id='e77314c1d95bdf526e2c1ae097b13620'/>TraceLogger
 Generates a machine readable log.	

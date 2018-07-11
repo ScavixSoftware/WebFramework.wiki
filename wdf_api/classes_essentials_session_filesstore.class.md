@@ -1,4 +1,4 @@
-# Classes in file essentials/session/filesstore.class.php
+# Classes in file essentials\/session\/filesstore.class.php
 
 ##  class <a id='0ec23b428592f32af64973d061f83a78'/>FilesStore
 Stores objects in the filesystem.	

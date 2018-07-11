@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uibutton.class.php
+# Classes in file lib\/jquery-ui\/uibutton.class.php
 
 ##  class <a id='5e904064988fda78cbf907dbf1dc9293'/>uiButton
 Wrapper around jQueryUI Butto	

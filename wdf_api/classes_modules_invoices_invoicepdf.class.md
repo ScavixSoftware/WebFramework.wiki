@@ -1,4 +1,4 @@
-# Classes in file modules/invoices/invoicepdf.class.php
+# Classes in file modules\/invoices\/invoicepdf.class.php
 
 ##  class <a id='85e9351d4f95619a38bf60c8ec41304b'/>InvoicePdf
 This is a PDF document with some invoice specific features.
@@ -36,7 +36,7 @@ Returns: `void`
 
 ### <a id='d7a1edd5cc53302c6278f2c36c436b8e'/>RenderPDF
 Renders the PDF.	
-Does not write the file! Call [writePdfToFile](functions_modules_invoices#wiki-6bb10f71c5f3fbf554204117cf8b9b75) afterwards to write the pdf file
+Does not write the file! Call <writePdfToFile> afterwards to write the pdf file
 
 Definition: `private function RenderPDF($add_taxes, $rev_charge_hint)`
 

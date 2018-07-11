@@ -1,4 +1,4 @@
-# Classes in file essentials/model/driver/idatabasedriver.class.php
+# Classes in file essentials\/model\/driver\/idatabasedriver.class.php
 
 ##  interface <a id='83dc15b791033247d2ca63dda2028449'/>IDatabaseDriver
 Interface for database drivers.	

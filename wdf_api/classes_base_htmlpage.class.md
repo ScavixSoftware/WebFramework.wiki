@@ -1,4 +1,4 @@
-# Classes in file base/htmlpage.class.php
+# Classes in file base\/htmlpage.class.php
 
 ##  class <a id='eccd73a7ec388a7226a94ca9311e8fef'/>HtmlPage
 Base class for all Html pages.	
@@ -16,13 +16,15 @@ Will perform all rendering and collect js, css, meta and more.
 Adds a link tag (type=css) to the page	
 Like this: &lt;link rel='stylesheet' type='text/css' href='$src'/&gt;
 
-Definition: `public function addCss($src)`
+Definition: `public function addCss($src, $key)`
 
 Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
 
 Parameters:
 
  * `string $src` The src attribute
+
+ * `string $key` Optional data-key attribute for the link tag
 
 ### <a id='a225983979de43f8beec8814ec49a883'/>addDocReady
 Adds code to the document ready event.
@@ -72,13 +74,15 @@ Parameters:
 Adds a script tag to the page	
 Like this: &lt;script type='text/javascript' src='$src'&gt;&lt;/script&gt;
 
-Definition: `public function addJs($src)`
+Definition: `public function addJs($src, $key)`
 
 Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
 
 Parameters:
 
  * `string $src` The src attribute
+
+ * `string $key` Optional data-key attribute for the script tag
 
 ### <a id='0d1a7db3358cda90ba29cd86161c36b5'/>addLink
 Adds a link tag to the page	

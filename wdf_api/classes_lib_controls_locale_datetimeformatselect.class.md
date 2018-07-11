@@ -1,4 +1,4 @@
-# Classes in file lib/controls/locale/datetimeformatselect.class.php
+# Classes in file lib\/controls\/locale\/datetimeformatselect.class.php
 
 ##  class <a id='1f2e427f261322c48aca7e8d93d72026'/>DateTimeFormatSelect
 Selector for datetime formats.

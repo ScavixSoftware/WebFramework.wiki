@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvsteppedareachart.class.php
+# Classes in file lib\/google\/gvsteppedareachart.class.php
 
 ##  class <a id='5301acf6b1b56c4dd50de85c54886352'/>gvSteppedAreaChart
 An area chart.	

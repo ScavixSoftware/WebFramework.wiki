@@ -1,4 +1,4 @@
-# Classes in file lib/controls/locale/languageselect.class.php
+# Classes in file lib\/controls\/locale\/languageselect.class.php
 
 ##  class <a id='024efd5411a9a2884209f4046fc29276'/>LanguageSelect
 Language selector.

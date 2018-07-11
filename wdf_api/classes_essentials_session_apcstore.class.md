@@ -1,4 +1,4 @@
-# Classes in file essentials/session/apcstore.class.php
+# Classes in file essentials\/session\/apcstore.class.php
 
 ##  class <a id='d1c527887b14bcbb6b3d7e6ef7e19dce'/>APCStore
 Implements [ObjectStore](classes_essentials_session_objectstore.class#wiki-4ba74563164839d0b8410b3f864f8e58) for use with APC.

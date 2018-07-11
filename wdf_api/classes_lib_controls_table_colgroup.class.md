@@ -1,4 +1,4 @@
-# Classes in file lib/controls/table/colgroup.class.php
+# Classes in file lib\/controls\/table\/colgroup.class.php
 
 ##  class <a id='8a52afac54d5704a4730e32189314fcf'/>ColGroup
 Represents a colgroup element but in div annotation.

@@ -1,4 +1,4 @@
-# Classes in file lib/controls/table/table.class.php
+# Classes in file lib\/controls\/table\/table.class.php
 
 ##  class <a id='51c45b795d5d18a3e4e0c37e8b20a141'/>Table
 An HTML table in DIV notation.

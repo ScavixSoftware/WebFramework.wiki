@@ -1,4 +1,4 @@
-# Classes in file reflection/externalresourceattribute.class.php
+# Classes in file reflection\/externalresourceattribute.class.php
 
 ##  class <a id='9c68ca134c75696770a5746136b31e98'/>ExternalResourceAttribute
 Specifies an external resource like JS APIs from google or stuff	

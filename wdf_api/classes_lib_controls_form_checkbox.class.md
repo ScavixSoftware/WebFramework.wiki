@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/checkbox.class.php
+# Classes in file lib\/controls\/form\/checkbox.class.php
 
 ##  class <a id='7ea0f1332ade5b23b34502a3bfe715a2'/>CheckBox
 Represents a checkbox.

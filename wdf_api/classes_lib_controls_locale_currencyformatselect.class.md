@@ -1,4 +1,4 @@
-# Classes in file lib/controls/locale/currencyformatselect.class.php
+# Classes in file lib\/controls\/locale\/currencyformatselect.class.php
 
 ##  class <a id='896b77430c88bb30f6e13243b2ab777e'/>CurrencyFormatSelect
 Selector for currency formats.

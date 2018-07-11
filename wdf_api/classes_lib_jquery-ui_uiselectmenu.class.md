@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uiselectmenu.class.php
+# Classes in file lib\/jquery-ui\/uiselectmenu.class.php
 
 ##  class <a id='c23e14433cdb97aa2da8a6f1f959ede2'/>uiSelectMenu
 This is a custom select.	

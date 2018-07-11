@@ -1,4 +1,4 @@
-# Classes in file lib/google/googlevisualization.class.php
+# Classes in file lib\/google\/googlevisualization.class.php
 
 ## abstract class <a id='8e0b76eaf181bf93240896711abf859b'/>GoogleVisualization
 Base class for google visualization controls.
@@ -262,4 +262,4 @@ Parameters:
 
  * `string $query` A valid google query string. See [queryobjects](https://developers.google.com/chart/interactive/docs/reference#queryobjects)
 
- * `DataSource $ds` DataSource to use, will fall back to GoogleVisualization::$DefaultDatasource or (if that is not set) to [model_datasource](functions_essentials_model#wiki-e8e93e7b3748e2b795ecccac10801221)('internal')
+ * `DataSource $ds` DataSource to use, will fall back to GoogleVisualization::$DefaultDatasource or (if that is not set) to <model_datasource>('internal')

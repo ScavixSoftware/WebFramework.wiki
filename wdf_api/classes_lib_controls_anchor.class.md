@@ -1,4 +1,4 @@
-# Classes in file lib/controls/anchor.class.php
+# Classes in file lib\/controls\/anchor.class.php
 
 ##  class <a id='a34285645af2703a9501db6fc881e5df'/>Anchor
 HTML anchor element	

@@ -1,4 +1,4 @@
-# Classes in file lib/controls/locale/regionselect.class.php
+# Classes in file lib\/controls\/locale\/regionselect.class.php
 
 ##  class <a id='24821a092b746a0ecdbf5d259251bf56'/>RegionSelect
 Region selector.

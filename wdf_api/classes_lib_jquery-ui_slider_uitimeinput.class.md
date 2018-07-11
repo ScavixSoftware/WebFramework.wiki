@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/slider/uitimeinput.class.php
+# Classes in file lib\/jquery-ui\/slider\/uitimeinput.class.php
 
 ##  class <a id='264dd5c70ae4e5079563967fc36eb18a'/>uiTimeInput
 Double slider input control allowing you to input time values.

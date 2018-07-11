@@ -1,4 +1,4 @@
-# Classes in file essentials/logging/logger.class.php
+# Classes in file essentials\/logging\/logger.class.php
 
 ##  class <a id='959112efd77bcbe18a8c9e70e3274220'/>Logger
 Base class for logging.	
@@ -74,7 +74,7 @@ Parameters:
 
 ### <a id='e98d2f001da5678b39482efbdf5770dc'/>report
 Writes a [LogReport](classes_essentials_logging_logreport.class#wiki-f8562026fc97b7195f05dd2ce07284c3) to the log.	
-See [LogReport](classes_essentials_logging_logreport.class#wiki-f8562026fc97b7195f05dd2ce07284c3) class and [log_start_report](functions_essentials_logging#wiki-6d911062c88457fcbded181a7c376132)/[log_report](functions_essentials_logging#wiki-6ce2bb339a69602f3f9ed20b3abb94b7) for details.
+See [LogReport](classes_essentials_logging_logreport.class#wiki-f8562026fc97b7195f05dd2ce07284c3) class and <log_start_report>/<log_report> for details.
 
 Definition: `public function report(LogReport $report, $severity, $log_trace=true)`
 

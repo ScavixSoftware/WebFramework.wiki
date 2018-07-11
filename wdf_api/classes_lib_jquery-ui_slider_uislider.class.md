@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/slider/uislider.class.php
+# Classes in file lib\/jquery-ui\/slider\/uislider.class.php
 
 ##  class <a id='9dc0a2e82605ed5137a281d3e3ec7466'/>uiSlider
 Wrapper around jQueryUI Slider	

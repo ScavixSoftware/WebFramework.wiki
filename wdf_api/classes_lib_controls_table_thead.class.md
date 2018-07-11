@@ -1,4 +1,4 @@
-# Classes in file lib/controls/table/thead.class.php
+# Classes in file lib\/controls\/table\/thead.class.php
 
 ##  class <a id='dcca76c14c5d7102df5bff480a155221'/>THead
 A thead element in div annotation.

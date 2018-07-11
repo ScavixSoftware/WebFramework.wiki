@@ -1,4 +1,4 @@
-# Classes in file lib/controls/imagebutton.class.php
+# Classes in file lib\/controls\/imagebutton.class.php
 
 ##  class <a id='093cf7039fabbbd9a9506dc26395c739'/>ImageButton
 &lt;button&gt; element containing an &lt;img&gt; element

@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvbarchart.class.php
+# Classes in file lib\/google\/gvbarchart.class.php
 
 ##  class <a id='b629ed600e75d858273484427434a00b'/>gvBarChart
 A bar chart	

@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/submitbutton.class.php
+# Classes in file lib\/controls\/form\/submitbutton.class.php
 
 ##  class <a id='103a6245152f9c38b7a8a7129cea7b70'/>SubmitButton
 This is a &lt;input type='submit'/&gt;.

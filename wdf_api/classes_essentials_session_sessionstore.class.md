@@ -1,4 +1,4 @@
-# Classes in file essentials/session/sessionstore.class.php
+# Classes in file essentials\/session\/sessionstore.class.php
 
 ##  class <a id='8b5a7fde5a1d4c5ceeaae9793ec90dc0'/>SessionStore
 Stores objects in the SESSION.	

@@ -1,4 +1,4 @@
-# Classes in file essentials/session/dbsession.class.php
+# Classes in file essentials\/session\/dbsession.class.php
 
 ##  class <a id='89dda6cfbd96fe0b6fe06681ba13e9a8'/>DbSession
 A DB Session handler.	

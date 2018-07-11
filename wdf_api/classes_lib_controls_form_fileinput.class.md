@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/fileinput.class.php
+# Classes in file lib\/controls\/form\/fileinput.class.php
 
 ##  class <a id='3a4c1f3462559faed0b00ac313fe02b6'/>FileInput
 This is an &lt;input type=file/&gt;.

@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uiautocomplete.class.php
+# Classes in file lib\/jquery-ui\/uiautocomplete.class.php
 
 ##  class <a id='5878a43709b204174d673cba2c89aa0e'/>uiAutocomplete
 Wraps a jQueryUI Autocomplete	

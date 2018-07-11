@@ -1,4 +1,4 @@
-# Classes in file essentials/localization/percentformat.class.php
+# Classes in file essentials\/localization\/percentformat.class.php
 
 ##  class <a id='deacf2ce984a090d1c25ab6169fa54a9'/>PercentFormat
 Helper class to deal with percent values.

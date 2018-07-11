@@ -1,4 +1,4 @@
-# Classes in file base/template.class.php
+# Classes in file base\/template.class.php
 
 ##  class <a id='278c491bdd8a53618c149c4ac790da34'/>Template
 Building blocks of web pages.	

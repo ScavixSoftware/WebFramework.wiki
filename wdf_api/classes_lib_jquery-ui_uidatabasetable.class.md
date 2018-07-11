@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uidatabasetable.class.php
+# Classes in file lib\/jquery-ui\/uidatabasetable.class.php
 
 ##  class <a id='4dff77ecae50099f45517454c4450d54'/>uiDatabaseTable
 Wrapper class to ensure jQueryUI is loaded.

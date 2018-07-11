@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvpiechart.class.php
+# Classes in file lib\/google\/gvpiechart.class.php
 
 ##  class <a id='a9dd5a7c9c5893bbac294cf74f78ce34'/>gvPieChart
 A Pie chart	

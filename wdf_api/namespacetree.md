@@ -7,6 +7,7 @@
 	* [WdfResource](classes_essentials_resources_wdfresource.class#wiki-9bf47540f44ad4d0a9606152573e3329)
 	* <a id='a1d47e6657e1eec82482da314ef23eb1'/>**ScavixWDF\Admin**
 		* [SysAdmin](classes_essentials_admin_sysadmin.class#wiki-a0a02c22a8a05cda7b40dce67cd6e622)
+		* [MinifyAdmin](classes_modules_minify_minifyadmin.class#wiki-895a5fdb935e7379399c6503f95a935c)
 	* <a id='eade4e71dc4bedea01b1cce359c166d0'/>**ScavixWDF\Base**
 		* [AjaxAction](classes_base_ajaxaction.class#wiki-a84e70a2312c5c70650d9c364e5c527f)
 		* [AjaxResponse](classes_base_ajaxresponse.class#wiki-c68b74b93436d41649e5ba0b88fa3b3e)
@@ -147,6 +148,7 @@
 		* [ShopOrderAddress](classes_modules_payment_shoporderaddress.class#wiki-064d187135f42d9d24f043d594a29c6c)
 		* [TestingPaymentProvider](classes_modules_payment_testingpaymentprovider.class#wiki-93310ce0fb01fda9c188427a37e08702)
 	* <a id='0cc74f45eaaba24870476bffe5696082'/>**ScavixWDF\Reflection**
+		* [NoMinifyAttribute](classes_modules_minify_nominifyattribute.class#wiki-4dcd593e09193b41b9b6583cbc181206)
 		* [ExternalResourceAttribute](classes_reflection_externalresourceattribute.class#wiki-9c68ca134c75696770a5746136b31e98)
 		* [PhpDocComment](classes_reflection_phpdoccomment.class#wiki-06804e334eb25ba1e0d3ff0a6ca1df0d)
 		* [PublicAttribute](classes_reflection_publicattribute.class#wiki-c18d5cded690ce3dc18a5d231052e216)

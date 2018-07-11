@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvorgchart.class.php
+# Classes in file lib\/google\/gvorgchart.class.php
 
 ##  class <a id='54f51050e80f6f33884274a19771fa39'/>gvOrgChart
 An Org/Tree chart	

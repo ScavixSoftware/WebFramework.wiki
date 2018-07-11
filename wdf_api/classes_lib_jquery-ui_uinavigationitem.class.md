@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uinavigationitem.class.php
+# Classes in file lib\/jquery-ui\/uinavigationitem.class.php
 
 ##  class <a id='83a5cb2672e5c6ec7aa8cdc043ffc1c3'/>uiNavigationItem
 **INTERNAL** Item for the [uiNavigation](classes_lib_jquery-ui_uinavigation.class#wiki-4c07ec3f37605cba60bb88fd88f3fb85) control	

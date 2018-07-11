@@ -1,4 +1,4 @@
-# Classes in file essentials/session/serializer.class.php
+# Classes in file essentials\/session\/serializer.class.php
 
 ##  class <a id='a6503f935101663a5fc196e528a78907'/>Serializer
 Serializer/Unserializer	

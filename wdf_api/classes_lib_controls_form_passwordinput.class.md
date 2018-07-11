@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/passwordinput.class.php
+# Classes in file lib\/controls\/form\/passwordinput.class.php
 
 ##  class <a id='9ddb6c49bc47d6412aed87762fecaf16'/>PasswordInput
 This is a &lt;input type='password'/&gt;.

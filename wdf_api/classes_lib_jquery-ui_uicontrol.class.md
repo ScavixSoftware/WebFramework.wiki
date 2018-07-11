@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uicontrol.class.php
+# Classes in file lib\/jquery-ui\/uicontrol.class.php
 
 ##  class <a id='b2e070f8556fc98ac81af849577ef3ce'/>uiControl
 Base class for all jQueryUI controls	

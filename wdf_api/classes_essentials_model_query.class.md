@@ -1,4 +1,4 @@
-# Classes in file essentials/model/query.class.php
+# Classes in file essentials\/model\/query.class.php
 
 ##  class <a id='66c1b4c7f3dc385b68a9fa903ccd016d'/>Query
 **INTERNAL** SQL common query builder	

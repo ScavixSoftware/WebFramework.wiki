@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uibuttonset.class.php
+# Classes in file lib\/jquery-ui\/uibuttonset.class.php
 
 ##  class <a id='18d517626b83f4dbf0146d1a9ed3d168'/>uiButtonSet
 Wraps a button set.	

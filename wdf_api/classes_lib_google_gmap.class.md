@@ -1,4 +1,4 @@
-# Classes in file lib/google/gmap.class.php
+# Classes in file lib\/google\/gmap.class.php
 
 ##  class <a id='c143d7fa9e220fbee6919ae7892e2575'/>gMap
 This is a google map.	

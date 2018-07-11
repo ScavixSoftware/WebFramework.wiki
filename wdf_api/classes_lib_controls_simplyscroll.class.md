@@ -1,4 +1,4 @@
-# Classes in file lib/controls/simplyscroll.class.php
+# Classes in file lib\/controls\/simplyscroll.class.php
 
 ##  class <a id='e53be9bc166f3e98964efe323006b283'/>SimplyScroll
 Wraps a simplyscroll object	

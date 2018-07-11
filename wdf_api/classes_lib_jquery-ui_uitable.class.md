@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uitable.class.php
+# Classes in file lib\/jquery-ui\/uitable.class.php
 
 ##  class <a id='7cf644a4b4e4185638c87fcac9d15ee1'/>uiTable
 Wrapper class to ensure jQueryUI is loaded.

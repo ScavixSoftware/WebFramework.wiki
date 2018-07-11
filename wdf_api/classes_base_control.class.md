@@ -1,4 +1,4 @@
-# Classes in file base/control.class.php
+# Classes in file base\/control.class.php
 
 ##  class <a id='a1595abbb4c3a326636dd178757cd6c1'/>Control
 Base class for interactive webpage content like AJAX TextInputs.

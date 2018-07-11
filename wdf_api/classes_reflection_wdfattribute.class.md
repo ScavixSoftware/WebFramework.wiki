@@ -1,4 +1,4 @@
-# Classes in file reflection/wdfattribute.class.php
+# Classes in file reflection\/wdfattribute.class.php
 
 ##  class <a id='050fd79d90004f09bc5ad9caaf0a93da'/>WdfAttribute
 Base class for ScavixWDF annotation implementation.	
@@ -16,4 +16,4 @@ Some more samples can be found at [WdfReflector::GetClassAttributes](classes_ref
 
 **Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
 
-**Subclasses**: [PublicAttribute](classes_reflection_publicattribute.class#wiki-c18d5cded690ce3dc18a5d231052e216), [RequestParamAttribute](classes_reflection_requestparamattribute.class#wiki-3b979a957f9e8a5e775eab3d032c3a5d), [ResourceAttribute](classes_reflection_resourceattribute.class#wiki-dd7bc5b5307b8c55cf6110310bc47628)
+**Subclasses**: [NoMinifyAttribute](classes_modules_minify_nominifyattribute.class#wiki-4dcd593e09193b41b9b6583cbc181206), [PublicAttribute](classes_reflection_publicattribute.class#wiki-c18d5cded690ce3dc18a5d231052e216), [RequestParamAttribute](classes_reflection_requestparamattribute.class#wiki-3b979a957f9e8a5e775eab3d032c3a5d), [ResourceAttribute](classes_reflection_resourceattribute.class#wiki-dd7bc5b5307b8c55cf6110310bc47628)

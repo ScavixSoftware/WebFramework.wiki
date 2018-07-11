@@ -1,4 +1,4 @@
-# Classes in file essentials/model/resultset.class.php
+# Classes in file essentials\/model\/resultset.class.php
 
 ##  class <a id='753634afefcc71d8909e469be3d9661c'/>ResultSet
 This is our own Statement class	

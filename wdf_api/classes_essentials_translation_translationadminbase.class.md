@@ -1,4 +1,4 @@
-# Classes in file essentials/translation/translationadminbase.class.php
+# Classes in file essentials\/translation\/translationadminbase.class.php
 
 ## abstract class <a id='fe90201953bfdbb9e433e2b6f88ac100'/>TranslationAdminBase
 Base class for translation handlers.
@@ -26,6 +26,10 @@ Parameters:
 
 ### <a id='b325ae2b77e4577fa4aeefdc7a48d4c3'/>DeleteString
 **INTERNAL** Delete a string	
+
+
+### <a id='801ab24683a4a8c433c6eb40c48bcd9d'/>Download
+**INTERNAL** Download all the translation files in a ZIP archive	
 
 
 ### <a id='4ea7755f84f02d23876d90be2f9765cf'/>Fetch

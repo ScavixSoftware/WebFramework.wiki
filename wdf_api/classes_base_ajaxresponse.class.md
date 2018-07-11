@@ -1,4 +1,4 @@
-# Classes in file base/ajaxresponse.class.php
+# Classes in file base\/ajaxresponse.class.php
 
 ##  class <a id='c68b74b93436d41649e5ba0b88fa3b3e'/>AjaxResponse
 Helper class to easily create standard AJAX responses.

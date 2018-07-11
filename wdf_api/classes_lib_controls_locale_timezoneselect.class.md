@@ -1,4 +1,4 @@
-# Classes in file lib/controls/locale/timezoneselect.class.php
+# Classes in file lib\/controls\/locale\/timezoneselect.class.php
 
 ##  class <a id='26759f91f29a14a03e0041a43a237d4a'/>TimezoneSelect
 Timezone selector.

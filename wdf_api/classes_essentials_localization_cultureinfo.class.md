@@ -1,4 +1,4 @@
-# Classes in file essentials/localization/cultureinfo.class.php
+# Classes in file essentials\/localization\/cultureinfo.class.php
 
 ##  class <a id='b2020762724d7d4d7bb3dae9f7319534'/>CultureInfo
 Represents culture information.	
@@ -6,6 +6,8 @@ See http://msdn.microsoft.com/en-us/library/system.globalization.cultureinfo%28v
 for some theory
 
 **Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
+
+**Subclasses**: [ExcelCulture](classes_modules_phpexcel_excelculture.class#wiki-d02c91a5f0dca5ed53c103c41ee9cabc)
 
 ### <a id='a28ab681a2b25cddb7c94338767aa3c2'/>DefaultRegion
 Gets the default region.	

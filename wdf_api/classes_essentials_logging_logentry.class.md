@@ -1,4 +1,4 @@
-# Classes in file essentials/logging/logentry.class.php
+# Classes in file essentials\/logging\/logentry.class.php
 
 ##  class <a id='c824eb6c6ab575c0af9d67fb1d9671fe'/>LogEntry
 Represents a logfile entry.	

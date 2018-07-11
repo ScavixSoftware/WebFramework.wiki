@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvlinechart.class.php
+# Classes in file lib\/google\/gvlinechart.class.php
 
 ##  class <a id='9ac521df18260e485e791f76c3749fec'/>gvLineChart
 An area chart.	

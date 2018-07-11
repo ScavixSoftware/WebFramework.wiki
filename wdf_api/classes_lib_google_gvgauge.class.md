@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvgauge.class.php
+# Classes in file lib\/google\/gvgauge.class.php
 
 ##  class <a id='cd80209d385802a868ca18eb11765df4'/>gvGauge
 A pie chart	

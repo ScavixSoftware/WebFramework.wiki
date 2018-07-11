@@ -1,4 +1,4 @@
-# Classes in file modules/payment/paypal.class.php
+# Classes in file modules\/payment\/paypal.class.php
 
 ##  class <a id='ad69e733ebae8d264bccaa38d68830e8'/>PayPal
 PayPal payment provider.

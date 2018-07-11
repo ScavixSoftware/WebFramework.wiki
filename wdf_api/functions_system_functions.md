@@ -728,3 +728,15 @@ Returns: `mixed` The last element
 Parameters:
 
  * `array $array` The array
+
+## <a id='8173ec90acce4a4a81a1fde86f76556e'/>get_requested_file
+Returns the last requested file from a given URL.	
+Can handle "?wdf_route=" requests too, so is used in resource-collecting.
+
+Definition: `public function get_requested_file($url)`
+
+Returns: `string` The file path
+
+Parameters:
+
+ * `string $url` The URL to parse

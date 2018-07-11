@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/textinput.class.php
+# Classes in file lib\/controls\/form\/textinput.class.php
 
 ##  class <a id='c852755f85e80bfa21ab754f8dde93dc'/>TextInput
 This is a &lt;input type='text'/&gt;.

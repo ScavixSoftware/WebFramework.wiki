@@ -1,4 +1,4 @@
-# Classes in file lib/controls/superfishmenu.class.php
+# Classes in file lib\/controls\/superfishmenu.class.php
 
 ##  class <a id='bf1666fd6bab3dc5d79c02d4225e8398'/>SuperfishMenu
 Wraps a superfish menu control	

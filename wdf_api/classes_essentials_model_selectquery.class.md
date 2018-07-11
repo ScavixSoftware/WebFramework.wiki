@@ -1,4 +1,4 @@
-# Classes in file essentials/model/selectquery.class.php
+# Classes in file essentials\/model\/selectquery.class.php
 
 ##  class <a id='9e18b615a0b4c55cde1b831716ea4d85'/>SelectQuery
 **INTERNAL** SQL SELECT query builder	

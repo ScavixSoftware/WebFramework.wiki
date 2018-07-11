@@ -1,4 +1,4 @@
-# Classes in file modules/payment/testingpaymentprovider.class.php
+# Classes in file modules\/payment\/testingpaymentprovider.class.php
 
 ##  class <a id='93310ce0fb01fda9c188427a37e08702'/>TestingPaymentProvider
 Payment provider for testing.

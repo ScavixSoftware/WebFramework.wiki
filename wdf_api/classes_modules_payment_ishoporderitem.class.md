@@ -1,4 +1,4 @@
-# Classes in file modules/payment/ishoporderitem.class.php
+# Classes in file modules\/payment\/ishoporderitem.class.php
 
 ##  interface <a id='97745ff2e14aebb2225c7647a8a059bc'/>IShopOrderItem
 Order items [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)s must implement this.

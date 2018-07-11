@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uistarselect.class.php
+# Classes in file lib\/jquery-ui\/uistarselect.class.php
 
 ##  class <a id='36bc24afae1dffe2d7ef76a1aabd33ad'/>uiStarSelect
 Wraps a jQueryUI 'Star-Rating' control.	

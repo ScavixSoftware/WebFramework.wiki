@@ -1,4 +1,4 @@
-# Classes in file modules/payment/shoporderaddress.class.php
+# Classes in file modules\/payment\/shoporderaddress.class.php
 
 ##  class <a id='064d187135f42d9d24f043d594a29c6c'/>ShopOrderAddress
 Prototype of an Address Model.	

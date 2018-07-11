@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/select.class.php
+# Classes in file lib\/controls\/form\/select.class.php
 
 ##  class <a id='e0626222614bdee31951d84c64e5e9ff'/>Select
 Represents a select element.

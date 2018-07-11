@@ -1,4 +1,4 @@
-# Classes in file lib/controls/htmllist.class.php
+# Classes in file lib\/controls\/htmllist.class.php
 
 ##  class <a id='cb19244647ef7f3a4ed7126fb13976dd'/>HtmlList
 Represents an (un-)ordered list in HTML (ul/ol)	

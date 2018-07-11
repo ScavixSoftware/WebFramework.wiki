@@ -1,4 +1,4 @@
-# Classes in file lib/google/gvcolumnchart.class.php
+# Classes in file lib\/google\/gvcolumnchart.class.php
 
 ##  class <a id='bdce5979d2eb9a129131167b512cf97a'/>gvColumnChart
 A column chart	

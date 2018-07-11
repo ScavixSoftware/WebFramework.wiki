@@ -1,4 +1,4 @@
-# Classes in file essentials/session/objectstore.class.php
+# Classes in file essentials\/session\/objectstore.class.php
 
 ## abstract class <a id='4ba74563164839d0b8410b3f864f8e58'/>ObjectStore
 ObjectStore class is used to store objects without blowing up the PHP session.	

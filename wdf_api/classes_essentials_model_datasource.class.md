@@ -1,4 +1,4 @@
-# Classes in file essentials/model/datasource.class.php
+# Classes in file essentials\/model\/datasource.class.php
 
 ##  class <a id='54deb50017902b27c72b4f5361249106'/>DataSource
 Provides access to a database.	

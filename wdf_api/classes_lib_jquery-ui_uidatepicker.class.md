@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uidatepicker.class.php
+# Classes in file lib\/jquery-ui\/uidatepicker.class.php
 
 ##  class <a id='6d37b080f8a224acfbb4314cea184b80'/>uiDatePicker
 Wraps a jQueryUI DatePicker	

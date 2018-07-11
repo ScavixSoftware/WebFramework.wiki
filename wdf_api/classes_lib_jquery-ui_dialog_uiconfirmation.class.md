@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/dialog/uiconfirmation.class.php
+# Classes in file lib\/jquery-ui\/dialog\/uiconfirmation.class.php
 
 ##  class <a id='a02e0b0dde7d80937c36d0957fe18ccb'/>uiConfirmation
 Displays a confirmation dialog.	

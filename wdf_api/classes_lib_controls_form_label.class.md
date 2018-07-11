@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/label.class.php
+# Classes in file lib\/controls\/form\/label.class.php
 
 ##  class <a id='b021df6aac4654c454f46c77646e745f'/>Label
 This represents a label element.

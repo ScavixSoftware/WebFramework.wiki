@@ -1,4 +1,4 @@
-# Classes in file base/datetimeex.class.php
+# Classes in file base\/datetimeex.class.php
 
 ##  class <a id='db78c362b1a080c25a40fccf6816153d'/>DateTimeEx
 Extends <DateTime> with sime useful methods.

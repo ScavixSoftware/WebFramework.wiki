@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/hiddeninput.class.php
+# Classes in file lib\/controls\/form\/hiddeninput.class.php
 
 ##  class <a id='d4a193db772b38106b87b0887113b9b2'/>HiddenInput
 This is a &lt;input type='hidden'/&gt;.

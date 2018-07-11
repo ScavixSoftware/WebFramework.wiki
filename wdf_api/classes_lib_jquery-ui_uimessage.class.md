@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uimessage.class.php
+# Classes in file lib\/jquery-ui\/uimessage.class.php
 
 ##  class <a id='873291e6817e3557d273bfb3454715cc'/>uiMessage
 This is an inline message.	

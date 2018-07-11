@@ -1,4 +1,4 @@
-# Classes in file lib/controls/table/cellformat.class.php
+# Classes in file lib\/controls\/table\/cellformat.class.php
 
 ##  class <a id='04d2866056c84b2899a936a29913cd97'/>CellFormat
 Handles cell formatting in a [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141).	

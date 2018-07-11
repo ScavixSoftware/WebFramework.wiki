@@ -1,4 +1,4 @@
-# Classes in file essentials/localization/currencyformat.class.php
+# Classes in file essentials\/localization\/currencyformat.class.php
 
 ##  class <a id='4db0b453d80c8fe4b4f0b3ff914bd718'/>CurrencyFormat
 Helper class for currency formatting.

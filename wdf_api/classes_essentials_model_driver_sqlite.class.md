@@ -1,4 +1,4 @@
-# Classes in file essentials/model/driver/sqlite.class.php
+# Classes in file essentials\/model\/driver\/sqlite.class.php
 
 ##  class <a id='52feb04d6bf96476e94996c1df0b2b10'/>SqLite
 SqLite database driver.

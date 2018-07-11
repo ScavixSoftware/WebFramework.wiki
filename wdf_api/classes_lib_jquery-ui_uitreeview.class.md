@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uitreeview.class.php
+# Classes in file lib\/jquery-ui\/uitreeview.class.php
 
 ##  class <a id='6866d79c9c16f07e6f78610966129cd7'/>uiTreeView
 A TreeView control.	

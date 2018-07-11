@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uicontainer.class.php
+# Classes in file lib\/jquery-ui\/uicontainer.class.php
 
 ##  class <a id='6ac97d2f6ea159e00070ecb6d3dd5800'/>uiContainer
 This is a container for UI elements.	

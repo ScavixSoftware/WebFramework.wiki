@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uinavigation.class.php
+# Classes in file lib\/jquery-ui\/uinavigation.class.php
 
 ##  class <a id='4c07ec3f37605cba60bb88fd88f3fb85'/>uiNavigation
 This is a MenuBar like control.	

@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/input.class.php
+# Classes in file lib\/controls\/form\/input.class.php
 
 ##  class <a id='324118a6721dd6b8a9b9f4e327df2bf5'/>Input
 This is a basic &lt;input/&gt;.	

@@ -1,4 +1,4 @@
-# Classes in file essentials/session/redisstore.class.php
+# Classes in file essentials\/session\/redisstore.class.php
 
 ##  class <a id='8c3d0f327d19934814a9070874765c2b'/>RedisStore
 Stores objects in a central REDIS server.	

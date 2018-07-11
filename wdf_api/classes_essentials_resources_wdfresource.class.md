@@ -1,4 +1,4 @@
-# Classes in file essentials/resources/wdfresource.class.php
+# Classes in file essentials\/resources\/wdfresource.class.php
 
 ##  class <a id='9bf47540f44ad4d0a9606152573e3329'/>WdfResource
 This is a wrapper/router for system (ScavixWDF) resources.	

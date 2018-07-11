@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/dialog/uimessagebox.class.php
+# Classes in file lib\/jquery-ui\/dialog\/uimessagebox.class.php
 
 ##  class <a id='2d3a18da87922404ba6d094c4734a90b'/>uiMessageBox
 Displays a uiDialog with an OK button.

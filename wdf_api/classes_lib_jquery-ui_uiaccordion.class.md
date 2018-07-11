@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uiaccordion.class.php
+# Classes in file lib\/jquery-ui\/uiaccordion.class.php
 
 ##  class <a id='0bd1d95265ae5f81a147e3cf3d2cd1b9'/>uiAccordion
 Wrapper around jQueryUI Accordion	

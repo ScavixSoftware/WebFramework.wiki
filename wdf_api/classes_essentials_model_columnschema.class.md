@@ -1,4 +1,4 @@
-# Classes in file essentials/model/columnschema.class.php
+# Classes in file essentials\/model\/columnschema.class.php
 
 ##  class <a id='7c26ea75dadefe80bd3e32016891bd62'/>ColumnSchema
 Schema of a database column	

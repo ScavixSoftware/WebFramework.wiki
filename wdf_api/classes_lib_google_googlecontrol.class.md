@@ -1,4 +1,4 @@
-# Classes in file lib/google/googlecontrol.class.php
+# Classes in file lib\/google\/googlecontrol.class.php
 
 ##  class <a id='fb737e17205e2271e777caea0f597892'/>GoogleControl
 Base class for all google controls.	

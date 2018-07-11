@@ -1,4 +1,4 @@
-# Classes in file lib/widgets/googleanalytics.class.php
+# Classes in file lib\/widgets\/googleanalytics.class.php
 
 ##  class <a id='49c1f6ba43ca57e6df16f92e17e5052c'/>GoogleAnalytics
 Provides automatic GA tracking.

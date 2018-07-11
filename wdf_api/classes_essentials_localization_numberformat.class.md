@@ -1,4 +1,4 @@
-# Classes in file essentials/localization/numberformat.class.php
+# Classes in file essentials\/localization\/numberformat.class.php
 
 ##  class <a id='62d4b3db70594c739410d8c9f7c19565'/>NumberFormat
 Helper class to deal with numbers.

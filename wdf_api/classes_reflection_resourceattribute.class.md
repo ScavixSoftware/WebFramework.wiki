@@ -1,4 +1,4 @@
-# Classes in file reflection/resourceattribute.class.php
+# Classes in file reflection\/resourceattribute.class.php
 
 ##  class <a id='dd7bc5b5307b8c55cf6110310bc47628'/>ResourceAttribute
 Specifies that a resource file is needed.	
@@ -28,7 +28,7 @@ Parameters:
 
 ### <a id='05d26e7d7c53744b903ae1f6f8a8c7ed'/>Resolve
 Resolves this resource to a URL	
-Will call [resFile](functions_essentials_resources#wiki-25aefc4ba6a55c229631b15209094dd9)() to do so, so result will be callable from the current location.
+Will call <resFile>() to do so, so result will be callable from the current location.
 
 Definition: `public function Resolve()`
 

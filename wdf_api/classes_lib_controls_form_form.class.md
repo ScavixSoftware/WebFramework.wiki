@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/form.class.php
+# Classes in file lib\/controls\/form\/form.class.php
 
 ##  class <a id='d359c6df99b25183d81f7d728b71de0e'/>Form
 Wraps an HTML &ltform&gt; element.

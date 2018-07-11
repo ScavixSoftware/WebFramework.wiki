@@ -1,4 +1,4 @@
-# Classes in file lib/controls/form/button.class.php
+# Classes in file lib\/controls\/form\/button.class.php
 
 ##  class <a id='87b7760f14fbff78d8819291f36ab9a0'/>Button
 This is an &lt;input type=button/&gt;.

@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/dialog/uidialog.class.php
+# Classes in file lib\/jquery-ui\/dialog\/uidialog.class.php
 
 ##  class <a id='afe7677de4b2801983c9b4f86648fd1a'/>uiDialog
 Wraps a jQueryUI Dialog	

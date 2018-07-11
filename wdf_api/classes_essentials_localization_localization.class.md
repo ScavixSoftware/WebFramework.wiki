@@ -1,4 +1,4 @@
-# Classes in file essentials/localization/localization.class.php
+# Classes in file essentials\/localization\/localization.class.php
 
 ##  class <a id='369686331c93d55e587441143ccdf427'/>Localization
 Helper class to wrap some tool functions.
@@ -130,6 +130,17 @@ Returns: `array` Associative array of countrycode=>countryname pairs
 Parameters:
 
  * `mixed $culture_filter` [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) or code specifying a culture that must be present in a country
+
+### <a id='48586ee32911ef37c1f6914981b0dffa'/>get_country_region
+Gets the [RegionInfo](classes_essentials_localization_regioninfo.class#wiki-38a9a4294bbcafd6f7fe1dc36372170c) for a country.
+
+Definition: `public static function get_country_region($country_code)`
+
+Returns: [RegionInfo](classes_essentials_localization_regioninfo.class#wiki-38a9a4294bbcafd6f7fe1dc36372170c) The region info or false on error
+
+Parameters:
+
+ * `string $country_code` Country code
 
 ### <a id='24412eb373a6cf49c50ae531d6b4b5b1'/>get_country_states
 Returns an array of states for a country (USA only ATM).

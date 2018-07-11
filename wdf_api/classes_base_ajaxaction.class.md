@@ -1,4 +1,4 @@
-# Classes in file base/ajaxaction.class.php
+# Classes in file base\/ajaxaction.class.php
 
 ##  class <a id='a84e70a2312c5c70650d9c364e5c527f'/>AjaxAction
 Helper class to build common JavaScript codes for usage in AJAX aware controls.

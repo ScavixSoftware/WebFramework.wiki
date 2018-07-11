@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/dialog/uitablelayoutdialog.class.php
+# Classes in file lib\/jquery-ui\/dialog\/uitablelayoutdialog.class.php
 
 ##  class <a id='926c8fbadc1c4337ab790453530f2d3b'/>uiTableLayoutDialog
 Dialog that displayd data in two columns.	

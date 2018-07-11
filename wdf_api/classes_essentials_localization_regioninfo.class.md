@@ -1,4 +1,4 @@
-# Classes in file essentials/localization/regioninfo.class.php
+# Classes in file essentials\/localization\/regioninfo.class.php
 
 ##  class <a id='38a9a4294bbcafd6f7fe1dc36372170c'/>RegionInfo
 This represents a region in a culture.	

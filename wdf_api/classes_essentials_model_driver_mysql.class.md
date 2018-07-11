@@ -1,4 +1,4 @@
-# Classes in file essentials/model/driver/mysql.class.php
+# Classes in file essentials\/model\/driver\/mysql.class.php
 
 ##  class <a id='9df306f03daedccf83f5e2983dbb5422'/>MySql
 MySQL database driver.

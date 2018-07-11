@@ -1,4 +1,4 @@
-# Classes in file lib/widgets/socialbookmarks.class.php
+# Classes in file lib\/widgets\/socialbookmarks.class.php
 
 ##  class <a id='36eb590bf4a8fe6abf999cb5bf3bb315'/>SocialBookmarks
 Links to some social networks for sharing the current uri.

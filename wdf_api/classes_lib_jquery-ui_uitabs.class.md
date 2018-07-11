@@ -1,4 +1,4 @@
-# Classes in file lib/jquery-ui/uitabs.class.php
+# Classes in file lib\/jquery-ui\/uitabs.class.php
 
 ##  class <a id='822db4d3e2b540d2f72d6a9ac8032520'/>uiTabs
 Wraps jQueryUI Tabs	

@@ -1,4 +1,4 @@
-# Classes in file lib/fusioncharts/fusionchart.class.php
+# Classes in file lib\/fusioncharts\/fusionchart.class.php
 
 ##  class <a id='38048f8d20313b5f295c13de2467d16b'/>FusionChart
 **DEPRECATED** You will need to buy a license frm them, s please use [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) instead	

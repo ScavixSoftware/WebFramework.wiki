@@ -1,4 +1,4 @@
-# Classes in file modules/payment/paymentprovider.class.php
+# Classes in file modules\/payment\/paymentprovider.class.php
 
 ## abstract class <a id='0b0338e43c86ba9ae611bca2aea03774'/>PaymentProvider
 Payment providers must extend this class.
