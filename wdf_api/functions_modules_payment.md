@@ -1,4 +1,4 @@
-# Functions in file modules/payment.php
+# Functions in file modules\/payment.php
 
 ## <a id='1c11fd1b6c734495cc51e412807f5d1b'/>payment_init
 Initializes the payment module.

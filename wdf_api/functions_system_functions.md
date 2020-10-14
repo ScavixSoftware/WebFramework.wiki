@@ -361,7 +361,7 @@ Returns: `bool` true or false
 Tests if the first given argument contains one of the others.	
 First argument may be an array or a string.	
 If array, all entries will be checked for equality with at least one of the other given arguments.	
-If string, [contains](functions_system_functions#wiki-857af22f119fefbfa24769ed2ad6d5e7) performs a <stripos> check with each other given argument and returns true if at least one matched.	
+If string, [contains](functions_system_functions#wiki-857af22f119fefbfa24769ed2ad6d5e7) performs a [stripos](https://www.php.net/manual/en/function.stripos.php) check with each other given argument and returns true if at least one matched.	
 Use like this:	
 ```php	
 contains(array('Hello','nice','World'),'some','other','nice','words'); // true	
@@ -504,7 +504,7 @@ Parameters:
 ## <a id='027dbd52a478a18bb3db0433b4d39f51'/>system_glob
 Find pathnames matching a pattern.	
 glob() cant be used directly in foreach when [open_basedir](http://www.php.net/manual/en/ini.core.php#ini.open-basedir) is set.	
-See https://bugs.php.net/bug.php?id=47358 and <glob>
+See https://bugs.php.net/bug.php?id=47358 and [glob](https://www.php.net/manual/en/function.glob.php)
 
 Definition: `public function system_glob($pattern, $flags)`
 
@@ -514,7 +514,7 @@ Parameters:
 
  * `string $pattern` The pattern. No tilde expansion or parameter substitution is done.
 
- * `int $flags` Valid flags: see <glob>
+ * `int $flags` Valid flags: see [glob](https://www.php.net/manual/en/function.glob.php)
 
 ## <a id='3296f1e8f9ad18481b6c15dc1df23196'/>system_glob_rec
 Lists all files of a directory recursively.	
@@ -700,7 +700,7 @@ Definition: `public function ifavail()`
 Returns: `mixed` The first set value or null of none found
 
 ## <a id='633cf90ffa77933eef6470f95d3b69bc'/>array_values_rec
-**SHORTCUT** <array_values> on a multidimentional array	
+**SHORTCUT** [array_values](https://www.php.net/manual/en/function.array-values.php) on a multidimentional array	
 
 
 ## <a id='671195479231d617a0c1dbf7add5ca45'/>idn_to_utf8
@@ -729,6 +729,19 @@ Parameters:
 
  * `array $array` The array
 
+## <a id='570482a2ce1102bf209b23740f2abb14'/>sub_array
+Returns part of an array.
+
+Definition: `public function sub_array($array, $keys)`
+
+Returns: `mixed` Array of keys to return values for
+
+Parameters:
+
+ * `array $array` The array
+
+ * `array $keys` Array of keys you want to get
+
 ## <a id='8173ec90acce4a4a81a1fde86f76556e'/>get_requested_file
 Returns the last requested file from a given URL.	
 Can handle "?wdf_route=" requests too, so is used in resource-collecting.
@@ -740,3 +753,31 @@ Returns: `string` The file path
 Parameters:
 
  * `string $url` The URL to parse
+
+## <a id='482bb137c6ee3233864e9cf3fb44a28b'/>getallheaders
+**INTERNAL** Polyfill for https://www.php.net/manual/de/function.getallheaders.php	
+
+
+## <a id='e831cfe65358ae17fc730114a297b66f'/>system_app_temp_dir
+Returns the app-specific temp folder. Creates it with 777 if it doesn't exist
+
+Definition: `public function system_app_temp_dir($subfolder, $appendnc=true)`
+
+Returns: `string` The full path to the (sub-)folder
+
+Parameters:
+
+ * `string $subfolder` Subfolder under the temp folder
+
+ * `bool $appendnc` Append the current nc to the folder so that data is gone when nc changes
+
+## <a id='11d673dc74c89150adce64f7b63e3d2d'/>system_mime_to_extension
+Return file extension based on mimetype.
+
+Definition: `public function system_mime_to_extension($mime)`
+
+Returns: `string|bool` extendion or false
+
+Parameters:
+
+ * `string $mime` Given mime type

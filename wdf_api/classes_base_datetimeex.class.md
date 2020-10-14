@@ -1,11 +1,11 @@
 # Classes in file base\/datetimeex.class.php
 
 ##  class <a id='db78c362b1a080c25a40fccf6816153d'/>DateTimeEx
-Extends <DateTime> with sime useful methods.
+Extends [DateTime](https://www.php.net/manual/en/class.datetime.php) with sime useful methods.
 
 **Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
 
-**Extends**: DateTime
+**Extends**: [DateTime](https://www.php.net/manual/en/class.datetime.php)
 
 ### <a id='9d8d2d5ab12b515182a505f54db7f538'/>Age
 Calculates the age in x	
@@ -61,6 +61,21 @@ Parameters:
 
  * `mixed $date` Starting point for the calculation
 
+### <a id='cccf8e22ca0b883dbc5b8efd393e7631'/>FromOtherTZ
+Returns a new DateTimeEx from datamatching another Timzone.
+
+Definition: `public static function FromOtherTZ($source, $other_timezone, $format=false)`
+
+Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d)
+
+Parameters:
+
+ * `mixed $source` [DateTimeEx::Make](classes_base_datetimeex.class#wiki-529a05ca6c1263aab080ec4f20754411) compatible creation data
+
+ * `string $other_timezone` The timezone $source is from
+
+ * `string $format` Optional Format, see [DateTimeEx::Make](classes_base_datetimeex.class#wiki-529a05ca6c1263aab080ec4f20754411)
+
 ### <a id='049acce86eda81acfc89151ebf3133a5'/>is_future_date
 Checks if this represents a date/time in the future.	
 That sounds mystic, in fact just `return $this > self::Now();`
@@ -86,7 +101,7 @@ Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fcc
 
 Parameters:
 
- * `mixed $source` [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d), <DateTime> or anything <DateTime> accepts in it's constructor
+ * `mixed $source` [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d), [DateTime](https://www.php.net/manual/en/class.datetime.php) or anything [DateTime](https://www.php.net/manual/en/class.datetime.php) accepts in it's constructor
 
  * `string $format` Optional format to use when parsing $source
 
@@ -119,9 +134,9 @@ Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fcc
 
 Parameters:
 
- * `string $value` See DateInterval
+ * `string $value` See [DateInterval::createFromDateString](https://www.php.net/manual/en/dateinterval.createfromdatestring.php)
 
- * `string $interval` See DateInterval
+ * `string $interval` See [DateInterval::createFromDateString](https://www.php.net/manual/en/dateinterval.createfromdatestring.php)
 
 ### <a id='b9c6d0b90a05f2cd7e36ec3d38916441'/>olderThan
 Checks if this object is older than x	
@@ -160,6 +175,17 @@ Returns a new DateTimeEx object representing the current day at midnight.
 Definition: `public static function Today()`
 
 Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d) The created instance
+
+### <a id='6a0f4f3b7fb04fbba3d443087885a4bc'/>ToOtherTZ
+Returns this as seem in another timezone.
+
+Definition: `public function ToOtherTZ($other_timezone)`
+
+Returns: [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d)
+
+Parameters:
+
+ * `string $other_timezone` Target timzone
 
 ### <a id='e2d4b33fb502e06299390d8146558d7f'/>youngerThan
 Checks if this object is younger than x	

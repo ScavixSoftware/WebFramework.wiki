@@ -1,4 +1,4 @@
-# Functions in file modules/browser.php
+# Functions in file modules\/browser.php
 
 ## <a id='19dec163628d272eba439e6a6f634c17'/>browser_is
 Checks the remote browser.	

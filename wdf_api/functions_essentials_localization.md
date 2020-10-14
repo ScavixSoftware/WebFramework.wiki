@@ -1,4 +1,4 @@
-# Functions in file essentials/localization.php
+# Functions in file essentials\/localization.php
 
 ## <a id='a0dba1b11d887764420f3f0cc34f4321'/>localization_init
 Initializes the localization essential.

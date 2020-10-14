@@ -1,4 +1,4 @@
-# Functions in file modules/zend.php
+# Functions in file modules\/zend.php
 
 ## <a id='f4d8b25e25360cbeee5fa0dd156e6f21'/>zend_init
 Initializes the zend module	

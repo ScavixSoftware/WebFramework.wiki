@@ -1,4 +1,4 @@
-# Functions in file essentials/admin.php
+# Functions in file essentials\/admin.php
 
 ## <a id='1f2cfbe802be4fd67603c846649b417e'/>admin_init
 Initializes the admin essential.

@@ -1,4 +1,4 @@
-# Functions in file modules/creditcard.php
+# Functions in file modules\/creditcard.php
 
 ## <a id='edf8cdd30b41546bbc2225ea96ac97bd'/>creditcard_getnames
 Returns a list of supported credit cards.

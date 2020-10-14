@@ -1,4 +1,8 @@
-# Functions in file modules/curlwrapper.php
+# Functions in file modules\/curlwrapper.php
+
+## <a id='c5519dbf47a2a149dbebec65dfa050ce'/>curlwrapper_init
+**INTERNAL** Just init	
+
 
 ## <a id='6f3f11d419cb96213153413a13b4eee2'/>setDownloadProxy
 Sets a proxy for all subsequent downloads.
@@ -37,7 +41,7 @@ Parameters:
 
  * `string $url` URL to download
 
- * `array|string $postdata` Data to POST, associative array or string from <http_build_query>
+ * `array|string $postdata` Data to POST, associative array or string from [http_build_query](https://www.php.net/manual/en/function.http-build-query.php)
 
  * `array $request_header` Headers to send along with the request (one entry per header)
 

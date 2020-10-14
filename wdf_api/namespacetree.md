@@ -1,5 +1,7 @@
 # Namespace tree:
 * <a id='a485e7f70fe92ce26805c2fdae381231'/>**ScavixWDF**
+	* [Wdf](classes_system_objects#wiki-4fb6c8561dffb353a80dc3c11930c7e1)
+	* [WdfBuffer](classes_system_objects#wiki-eb3b02d56cd8f668958c8860f6e9386a)
 	* [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
 	* [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07)
 	* [ToDoException](classes_system_objects#wiki-74a9769eab2d7ac9e892bc7df6529d2e)
@@ -7,24 +9,33 @@
 	* [WdfResource](classes_essentials_resources_wdfresource.class#wiki-9bf47540f44ad4d0a9606152573e3329)
 	* <a id='a1d47e6657e1eec82482da314ef23eb1'/>**ScavixWDF\Admin**
 		* [SysAdmin](classes_essentials_admin_sysadmin.class#wiki-a0a02c22a8a05cda7b40dce67cd6e622)
-		* [MinifyAdmin](classes_modules_minify_minifyadmin.class#wiki-895a5fdb935e7379399c6503f95a935c)
+		* [SysAdminUser](classes_essentials_admin_sysadminuser.class#wiki-de6d64ba7af9d2d71fedf85d522e3181)
 	* <a id='eade4e71dc4bedea01b1cce359c166d0'/>**ScavixWDF\Base**
 		* [AjaxAction](classes_base_ajaxaction.class#wiki-a84e70a2312c5c70650d9c364e5c527f)
 		* [AjaxResponse](classes_base_ajaxresponse.class#wiki-c68b74b93436d41649e5ba0b88fa3b3e)
 		* [Args](classes_base_args.class#wiki-942fc2710fabf2420410841b11be2c0a)
+		* [Color](classes_base_color.class#wiki-cb5feb1b7314637725a2e73bdc9f7295)
 		* [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1)
 		* [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d)
 		* [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef)
 		* [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 		* [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34)
+		* <a id='973b564ae6822cace0010397a858ee75'/>**ScavixWDF\Base\Color**
+			* [ColorRange](classes_base_color.class#wiki-c1373e6c3abababd7635ddd76be0db2c)
+	* <a id='c1547979cafba387b8d944c1de0193dc'/>**ScavixWDF\CLI**
+		* [CliLogger](classes_modules_cli_clilogger.class#wiki-525c498bf7d7de14e8998904a8f2df6f)
 	* <a id='afbdd231deebc87eb0f6baa6e7bb6d72'/>**ScavixWDF\Controls**
 		* [Anchor](classes_lib_controls_anchor.class#wiki-a34285645af2703a9501db6fc881e5df)
+		* [CanvasGauge](classes_lib_controls_canvasgauge.class#wiki-9d5505a1dda1013cc593556176e8b8ac)
+		* [ChartJS](classes_lib_controls_chartjs.class#wiki-be29b916d2f72262a795269b03b3476d)
 		* [ContextMenu](classes_lib_controls_contextmenu.class#wiki-765b5c592d27653eb7102ee719640108)
+		* [Datamap](classes_lib_controls_datamap.class#wiki-4a8000fe260ebee35587382b33433852)
 		* [HtmlList](classes_lib_controls_htmllist.class#wiki-cb19244647ef7f3a4ed7126fb13976dd)
 		* [HtmlListItem](classes_lib_controls_htmllistitem.class#wiki-eea26cdf854c66227292ada8c942673e)
 		* [Image](classes_lib_controls_image.class#wiki-be53a0541a6d36f6ecb879fa2c584b08)
 		* [ImageButton](classes_lib_controls_imagebutton.class#wiki-093cf7039fabbbd9a9506dc26395c739)
 		* [ImageLink](classes_lib_controls_imagelink.class#wiki-c40f926ec9d29fb3e38f11c21602aea6)
+		* [LeafLet](classes_lib_controls_leaflet.class#wiki-2e28bd90d2723f1554bf19d42895119c)
 		* [SimplyScroll](classes_lib_controls_simplyscroll.class#wiki-e53be9bc166f3e98964efe323006b283)
 		* [SuperfishMenu](classes_lib_controls_superfishmenu.class#wiki-bf1666fd6bab3dc5d79c02d4225e8398)
 		* [SuperfishMenuItem](classes_lib_controls_superfishmenu.class#wiki-6af246f911fb2235db0552e75b1451ff)
@@ -60,11 +71,6 @@
 			* [TFoot](classes_lib_controls_table_tfoot.class#wiki-6f152e7113f861c34f8554568769c37b)
 			* [THead](classes_lib_controls_table_thead.class#wiki-dcca76c14c5d7102df5bff480a155221)
 			* [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7)
-	* <a id='06cc45d95bb02cd669438d71817dd387'/>**ScavixWDF\FusionCharts**
-		* [FusionChart](classes_lib_fusioncharts_fusionchart.class#wiki-38048f8d20313b5f295c13de2467d16b)
-		* [Plot](classes_lib_fusioncharts_plot.class#wiki-36be98b843e778a6e7350354b6937cfe)
-		* [PlotValue](classes_lib_fusioncharts_plotvalue.class#wiki-45f30aa9d0dbc3a48300578dfa5f07a9)
-		* [Trendline](classes_lib_fusioncharts_trendline.class#wiki-95c88d69cb248dae432d70452874b22d)
 	* <a id='16b8a3fc30ccafe840ac79ecaa37d393'/>**ScavixWDF\Google**
 		* [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575)
 		* [GoogleControl](classes_lib_google_googlecontrol.class#wiki-fb737e17205e2271e777caea0f597892)
@@ -102,6 +108,7 @@
 		* <a id='5e51f823587592e9fb5c90a4bcbe462f'/>**ScavixWDF\JQueryUI\Dialog**
 			* [uiConfirmation](classes_lib_jquery-ui_dialog_uiconfirmation.class#wiki-a02e0b0dde7d80937c36d0957fe18ccb)
 			* [uiDialog](classes_lib_jquery-ui_dialog_uidialog.class#wiki-afe7677de4b2801983c9b4f86648fd1a)
+			* [uiFormDialog](classes_lib_jquery-ui_dialog_uiformdialog.class#wiki-ed5129175a821bdcc382728f5c7afe1e)
 			* [uiMessageBox](classes_lib_jquery-ui_dialog_uimessagebox.class#wiki-2d3a18da87922404ba6d094c4734a90b)
 			* [uiTableLayoutDialog](classes_lib_jquery-ui_dialog_uitablelayoutdialog.class#wiki-926c8fbadc1c4337ab790453530f2d3b)
 		* <a id='f286233805e7d0f994c92e93fb8e89f1'/>**ScavixWDF\JQueryUI\Slider**
@@ -121,6 +128,7 @@
 		* [LogEntry](classes_essentials_logging_logentry.class#wiki-c824eb6c6ab575c0af9d67fb1d9671fe)
 		* [Logger](classes_essentials_logging_logger.class#wiki-959112efd77bcbe18a8c9e70e3274220)
 		* [LogReport](classes_essentials_logging_logreport.class#wiki-f8562026fc97b7195f05dd2ce07284c3)
+		* [RequestLogEntry](classes_essentials_logging_requestlogentry.class#wiki-d7c18a95478187fe07ed502f952ae9e2)
 		* [TraceLogger](classes_essentials_logging_tracelogger.class#wiki-e77314c1d95bdf526e2c1ae097b13620)
 	* <a id='94cebf04e02aa08c1ab26d403426b59d'/>**ScavixWDF\Model**
 		* [ColumnSchema](classes_essentials_model_columnschema.class#wiki-7c26ea75dadefe80bd3e32016891bd62)
@@ -148,7 +156,6 @@
 		* [ShopOrderAddress](classes_modules_payment_shoporderaddress.class#wiki-064d187135f42d9d24f043d594a29c6c)
 		* [TestingPaymentProvider](classes_modules_payment_testingpaymentprovider.class#wiki-93310ce0fb01fda9c188427a37e08702)
 	* <a id='0cc74f45eaaba24870476bffe5696082'/>**ScavixWDF\Reflection**
-		* [NoMinifyAttribute](classes_modules_minify_nominifyattribute.class#wiki-4dcd593e09193b41b9b6583cbc181206)
 		* [ExternalResourceAttribute](classes_reflection_externalresourceattribute.class#wiki-9c68ca134c75696770a5746136b31e98)
 		* [PhpDocComment](classes_reflection_phpdoccomment.class#wiki-06804e334eb25ba1e0d3ff0a6ca1df0d)
 		* [PublicAttribute](classes_reflection_publicattribute.class#wiki-c18d5cded690ce3dc18a5d231052e216)
@@ -168,6 +175,13 @@
 		* [Serializer](classes_essentials_session_serializer.class#wiki-a6503f935101663a5fc196e528a78907)
 		* [SessionBase](classes_essentials_session_sessionbase.class#wiki-f6f19dd0d8cd59b8979c57fd2020e8b6)
 		* [SessionStore](classes_essentials_session_sessionstore.class#wiki-8b5a7fde5a1d4c5ceeaae9793ec90dc0)
+	* <a id='967d955779ce51d51c6a8845713605db'/>**ScavixWDF\Tasks**
+		* [WebRequest](classes_modules_curlwrapper_webrequest.class#wiki-34e0aa17801748720591aab9d3cb05ad)
+		* [CheckTask](classes_tasks_checktask.class#wiki-335a4910470724f22ce78b607eb3def6)
+		* [ClearTask](classes_tasks_cleartask.class#wiki-14d78d7d68506007b79b95ed04179b1d)
+		* [DbTask](classes_tasks_dbtask.class#wiki-4c8249d414aaa7948dac662c07046a84)
+		* [Task](classes_tasks_task.class#wiki-eaeb30f9f18e0c50b178676f3eaef45f)
+		* [WdfTaskModel](classes_tasks_wdftaskmodel.class#wiki-98c9fd5f80f7e61f4293046ae1a7747d)
 	* <a id='23864d18a844126874bd23d175c73801'/>**ScavixWDF\Translation**
 		* [TranslationAdminBase](classes_essentials_translation_translationadminbase.class#wiki-fe90201953bfdbb9e433e2b6f88ac100)
 		* [TranslationAdmin](classes_essentials_translation_scavix_translationadmin.class#wiki-1c9350b228bf83f557a036b40603e330)

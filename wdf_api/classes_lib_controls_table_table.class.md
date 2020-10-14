@@ -44,7 +44,7 @@ Adds a Pager to the table
 Will be displayed in the tables footer. See [Table::SetDataCallback](classes_lib_controls_table_table.class#wiki-8a0bd951431f8b1f28e36721f012fd44) for details how to	
 add data to a paged table.
 
-Definition: `public function AddPager($total_items, $items_per_page, $current_page, $max_pages_to_show)`
+Definition: `public function AddPager($total_items, $items_per_page, $current_page=false, $max_pages_to_show)`
 
 Returns: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) `$this`
 
@@ -195,13 +195,15 @@ Parameters:
 ### <a id='5a7dacb6e9b5ba37e22f825429355174'/>Persist
 Store this tables current page in the Session.
 
-Definition: `public function Persist($name)`
+Definition: `public function Persist($name, WdfBuffer $storage=null)`
 
-Returns: `$this`
+Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) $this
 
 Parameters:
 
  * `string $name` A (session-)unique name for the table
+
+ * `WdfBuffer $storage` Optional external Buffer to use a storage container
 
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
 **OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
@@ -301,6 +303,17 @@ Takes all arguments given and uses each as row-title.
 Definition: `public function SetHeader()`
 
 Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+
+### <a id='1dc818833cef0a48a9954eb4e830b9e9'/>SetStorage
+Sets the storage container.
+
+Definition: `public function SetStorage(WdfBuffer $storage)`
+
+Returns: `void`
+
+Parameters:
+
+ * `WdfBuffer $storage` Buffer to be used as storage
 
 ### <a id='73c130f2bcae405bc5d5cf58bb857991'/>Sortable
 Sets a sort handler for this table	

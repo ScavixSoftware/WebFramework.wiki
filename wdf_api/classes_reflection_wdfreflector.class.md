@@ -7,7 +7,7 @@ There's also intensive caching active to improve speed.
 
 **Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
 
-**Extends**: ReflectionClass
+**Extends**: [ReflectionClass](https://www.php.net/manual/en/class.reflectionclass.php)
 
 ### <a id='d5d8806d52fc3409d16d807ef56e7aec'/>CreateObject
 Creates a new object of the reflected type	
@@ -87,7 +87,7 @@ Parameters:
  * `object|string $classname` Classname or object to be reflected
 
 ### <a id='db37f91f128a82062af0f39f649ea122'/>getMethod
-Overrides ReflectionClass to enable [WdfReflectionMethod](classes_reflection_wdfreflectionmethod.class#wiki-e774e750a52cc541605f2aec50ead477) handling.
+Overrides [ReflectionClass::getMethod](https://www.php.net/manual/en/reflectionclass.getmethod.php) to enable [WdfReflectionMethod](classes_reflection_wdfreflectionmethod.class#wiki-e774e750a52cc541605f2aec50ead477) handling.
 
 Definition: `public function getMethod($name)`
 

@@ -7,13 +7,13 @@ So we cannot simply inherit from there, but must wrap it.
 
 **Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
 
-**Implements**: <Iterator> <ArrayAccess> <Serializable>
+**Implements**: [Iterator](https://www.php.net/manual/en/class.iterator.php) [ArrayAccess](https://www.php.net/manual/en/class.arrayaccess.php) [Serializable](https://www.php.net/manual/en/class.serializable.php)
 
 ### <a id='558b85e80332fbf11c050345f0bb9f8e'/>bindValue
 Overrides parent to capture arguments	
 We want to know which arguments are used, so we need to capture theme here	
 before passing control to parents method.	
-See PDOStatement
+See [PDOStatement::bindvalue](https://www.php.net/manual/en/pdostatement.bindvalue.php)
 
 Definition: `public function bindValue($parameter, $value, $data_type=null)`
 
@@ -27,6 +27,10 @@ Parameters:
 
  * `int $data_type` Explicit data type for the parameter using the PDO::PARAM_* constants
 
+### <a id='6e51814c2de74a5a27b33dca31d37740'/>closeCursor
+**INTERNAL** Closes the inner statements cursor if present	
+
+
 ### <a id='e93f994f01c537c4e2f7d8528c3eb5e9'/>Count
 Returns the number of affected rows.
 
@@ -35,7 +39,7 @@ Definition: `public function Count()`
 Returns: `int` Number of affected rows
 
 ### <a id='43b5c9175984c071f30b873fdce0a000'/>current
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::current](https://www.php.net/manual/en/iterator.current.php)	
 
 
 ### <a id='81999728593fbd0249e73b02f3d7ad74'/>Enumerate
@@ -77,7 +81,7 @@ Returns: `string` SQL[newline]ErrorInfo
 Overrides parent to capture query and arguments	
 We want to know which query and arguments are used, so we need to capture theme here	
 before passing control to parents method.	
-See PDOStatement
+See [PDOStatement::execute](https://www.php.net/manual/en/pdostatement.execute.php)
 
 Definition: `public function execute($input_parameters=null)`
 
@@ -89,7 +93,7 @@ Parameters:
 
 ### <a id='5374034a40c8d6800cb4f449c2ea00a0'/>fetch
 Overrides parent for buffering	
-See PDOStatement
+See [PDOStatement::fetch](https://www.php.net/manual/en/pdostatement.fetch.php)
 
 Definition: `public function fetch($fetch_style=null, $cursor_orientation=null, $cursor_offset=null)`
 
@@ -105,7 +109,7 @@ Parameters:
 
 ### <a id='b52e4f8aa7bf7a6b27166b881c34d9ad'/>fetchAll
 Overrides parent for buffering	
-See PDOStatement
+See [PDOStatement::fetchall](https://www.php.net/manual/en/pdostatement.fetchall.php)
 
 Definition: `public function fetchAll($fetch_style=null, $column_index=null, $ctor_args=null)`
 
@@ -188,7 +192,7 @@ Definition: `public function HadError()`
 Returns: `int` The error code
 
 ### <a id='3c6e0b8a9c15224a8228b9a98ca1531d'/>key
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::key](https://www.php.net/manual/en/iterator.key.php)	
 
 
 ### <a id='214c4405f21e8ee843d5c79c77ae4e7d'/>LogDebug
@@ -221,23 +225,23 @@ Parameters:
  * `array $arguments` Array of arguments
 
 ### <a id='d0cab90d8d20d57e2f2b9be52f7dd25d'/>next
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::next](https://www.php.net/manual/en/iterator.next.php)	
 
 
 ### <a id='f35e4ea2b27bed80c675b685f609bd49'/>offsetExists
-**IMPLEMENTS** ArrayAccess	
+**IMPLEMENTS** [ArrayAccess::offsetExists](https://www.php.net/manual/en/arrayaccess.offsetexists.php)	
 
 
 ### <a id='8be5df56c5973c592537c8cbad88dbd1'/>offsetGet
-**IMPLEMENTS** ArrayAccess	
+**IMPLEMENTS** [ArrayAccess::offsetGet](https://www.php.net/manual/en/arrayaccess.offsetget.php)	
 
 
 ### <a id='375852330937ef864eb9094b035cc38d'/>offsetSet
-**IMPLEMENTS** ArrayAccess	
+**IMPLEMENTS** [ArrayAccess::offsetSet](https://www.php.net/manual/en/arrayaccess.offsetset.php)	
 
 
 ### <a id='953a5899650dbe1ec17e60caea723dd8'/>offsetUnset
-**IMPLEMENTS** ArrayAccess	
+**IMPLEMENTS** [ArrayAccess::offsetUnset](https://www.php.net/manual/en/arrayaccess.offsetunset.php)	
 
 
 ### <a id='b6ec7abeb6ae29cc35a4b47475e12afe'/>Process
@@ -270,7 +274,7 @@ Parameters:
 
 
 ### <a id='1015307c21fadb78521ae845ea7074f7'/>rewind
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::rewind](https://www.php.net/manual/en/iterator.rewind.php)	
 
 
 ### <a id='2262f69c6a73b803935283ad598f5007'/>rowCount
@@ -298,7 +302,7 @@ Parameters:
  * `string $data` Serialized data, see result of [ResultSet::serialize](classes_essentials_model_resultset.class#wiki-235cdd01b87af1e1de37f4746a88d82c)
 
 ### <a id='9f7d0ee82b6a6ca7ddeae841f3253059'/>valid
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::valid](https://www.php.net/manual/en/iterator.valid.php)	
 
 
 ##  class <a id='0cc94d8bea5461afa3dd837ce14c6626'/>WdfPdoStatement
@@ -307,4 +311,4 @@ Parameters:
 
 **Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
 
-**Extends**: PDOStatement
+**Extends**: [PDOStatement](https://www.php.net/manual/en/class.pdostatement.php)

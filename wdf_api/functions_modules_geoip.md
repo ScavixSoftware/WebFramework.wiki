@@ -1,4 +1,4 @@
-# Functions in file modules/geoip.php
+# Functions in file modules\/geoip.php
 
 ## <a id='5fe481fc464e6484dc8418534e928f27'/>geoip_init
 Modul to localize ip-adresses.	
@@ -14,7 +14,7 @@ Resolves an IP address to a location.
 
 Definition: `public function get_geo_location_by_ip($ip_address=null)`
 
-Returns: `stdClass` Object containing location information
+Returns: [stdClass](https://www.php.net/manual/en/class.stdclass.php) Object containing location information
 
 Parameters:
 

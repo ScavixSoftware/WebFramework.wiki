@@ -1,5 +1,124 @@
 # Classes in file system_objects.php
 
+##  class <a id='4fb6c8561dffb353a80dc3c11930c7e1'/>Wdf
+WDF internal replacement for $GLOBALS usage.
+
+**Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
+
+### <a id='5f28e6725dbf9c9cbdb6ce7e842ad644'/>GetBuffer
+Creates a buffer that can be used instead of $GLOBALS variable.
+Optionally, buffers can be mapped to a SESSION variable.
+
+Definition: `public static function GetBuffer($name, $initial_data)`
+
+Returns: `ScavixWDF\WdfBuffer`
+
+Parameters:
+
+ * `string $name` Buffer identifier
+
+ * `array|callable $initial_data` Array with initial data or callback returning this initial data
+
+### <a id='8b7f3fc0814ff37e6fb9434bd95b1af7'/>HasBuffer
+Checks if there's a buffer present.
+
+Definition: `public static function HasBuffer($name)`
+
+Returns: `bool` True if present, else false
+
+Parameters:
+
+ * `string $name` Buffer identifier
+
+##  class <a id='eb3b02d56cd8f668958c8860f6e9386a'/>WdfBuffer
+Implements buffering methods.
+
+**Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
+
+### <a id='d2bcc286168bf8e040885c5cb7b6df13'/>del
+Removes data from the buffer.
+
+Definition: `public function del($name)`
+
+Returns: `mixed` The removed value if present, else null
+
+Parameters:
+
+ * `string $name` The key for the data
+
+### <a id='b9ef165b255673dde47bff07f4390fb1'/>dump
+Returns all data as assiciative array.
+
+Definition: `public function dump()`
+
+Returns: `array`
+
+### <a id='b5eda0a74558a342cf659187f06f746f'/>get
+Returns data from the buffer.
+
+Definition: `public function get($name, $default=null)`
+
+Returns: `mixed` The removed value if present, else null
+
+Parameters:
+
+ * `string $name` The key for the data
+
+ * `mixed $default` A default value, can be a callable too that will get the name and must return the value;
+
+### <a id='3309a7a7941818e131b4dfb9a6349914'/>has
+Returns true, if there's data stored with the given name.
+
+Definition: `public function has($name)`
+
+Returns: `bool`
+
+Parameters:
+
+ * `string $name` The key for the data
+
+### <a id='21cab31ed1c00ef7c2c7fb43f381ddfb'/>hasChanged
+Returns true if some data has been changed.	
+This is true, if [WdfBuffer::set](classes_system_objects#wiki-cdaeeeba9b4a4c5ebf042c0215a7bb0e) or [WdfBuffer::set](classes_system_objects#wiki-cdaeeeba9b4a4c5ebf042c0215a7bb0e) have been used	
+and if they effectively did something.
+
+Definition: `public function hasChanged()`
+
+Returns: `bool`
+
+### <a id='14f802e1fba977727845e8872c1743a7'/>keys
+Returns an array of data keys.
+
+Definition: `public function keys()`
+
+Returns: `array`
+
+### <a id='66a792e6e5e7a567fefe248ebf7bde7c'/>mapToSession
+Maps this buffer to a $_SESSION variable.	
+Mapping to the session means that from now on all data will be stored	
+into $_SESSION[$name] and that getting data will transparently use that variable too.
+
+Definition: `public function mapToSession($name=false)`
+
+Returns: `ScavixWDF\WdfBuffer`
+
+Parameters:
+
+ * `string $name` Name of session variable
+
+### <a id='cdaeeeba9b4a4c5ebf042c0215a7bb0e'/>set
+Stores data in the buffer.
+
+Definition: `public function set($name, $value)`
+
+Returns: `mixed` The value given
+
+Parameters:
+
+ * `string $name` The key for the data
+
+ * `mixed $value` The data to store
+
 ##  interface <a id='a59c0e8d365935597ef13eb1938e05e6'/>ICallable
 We use this to test access to controllers.
 All controllers must implement this interface
@@ -19,7 +138,7 @@ try{ $i=42/0; }catch(Exception $ex){ WdfException::Raise('That was stupid!',$ex)
 
 **Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
 
-**Extends**: Exception
+**Extends**: [Exception](https://www.php.net/manual/en/class.exception.php)
 
 **Subclasses**: [ToDoException](classes_system_objects#wiki-74a9769eab2d7ac9e892bc7df6529d2e), [WdfDbException](classes_system_objects#wiki-5354ab88b2a6ad50e58a6379a25ca1c8)
 
@@ -95,7 +214,7 @@ We use this like this: `ToDoException::Raise('Not yet implemented')`
 
 **Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
 
-**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; Exception
+**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; [Exception](https://www.php.net/manual/en/class.exception.php)
 
 ##  class <a id='5354ab88b2a6ad50e58a6379a25ca1c8'/>WdfDbException
 Thrown from all database related system parts	
@@ -104,7 +223,7 @@ Just to have everyting nicely wrapped.
 
 **Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
 
-**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; Exception
+**Extends**: [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07) &raquo; [Exception](https://www.php.net/manual/en/class.exception.php)
 
 ### <a id='55f4a41444827a7505e42832e8d45659'/>getArguments
 Returns the arguments used

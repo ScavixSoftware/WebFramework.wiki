@@ -1,4 +1,4 @@
-# Functions in file modules/textdata.php
+# Functions in file modules\/textdata.php
 
 ## <a id='13ce5342b92d28773074d4a858bf8399'/>textdata_init
 Initializes the textdata module	
@@ -12,7 +12,7 @@ Returns: `void`
 Parses CSV data into an array.	
 See http://www.php.net/manual/de/function.str-getcsv.php#95132
 
-Definition: `public function csv_to_array($csv, $delimiter=false, $enclosure, $escape)`
+Definition: `public function csv_to_array($csv, $delimiter=false, $enclosure, $escape, $callback=false)`
 
 Returns: `array` An array with one entry per line, each beeing an array of fields
 
@@ -25,6 +25,8 @@ Parameters:
  * `string $enclosure` CSV enclosure string
 
  * `string $escape` CSV escape string
+
+ * `string $callback` Function to be called for each detected row
 
 ## <a id='822bbe34acbb3434f534718801be608a'/>csv_header
 Extracts the header from a CSV data string	

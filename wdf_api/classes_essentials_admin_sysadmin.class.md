@@ -9,7 +9,7 @@ For example you can create strings, manage the cache and check the PHP configura
 
 **Extends**: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) &raquo; [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
-**Subclasses**: [MinifyAdmin](classes_modules_minify_minifyadmin.class#wiki-895a5fdb935e7379399c6503f95a935c), [TranslationAdminBase](classes_essentials_translation_translationadminbase.class#wiki-fe90201953bfdbb9e433e2b6f88ac100)
+**Subclasses**: [TranslationAdminBase](classes_essentials_translation_translationadminbase.class#wiki-fe90201953bfdbb9e433e2b6f88ac100)
 
 ### <a id='ab0cf104f39708eabd07b8cb67e149ba'/>Cache
 **INTERNAL** SysAdmin cache manager.	
@@ -27,8 +27,12 @@ For example you can create strings, manage the cache and check the PHP configura
 **INTERNAL** SysAdmin cache manager: delete many event.	
 
 
-### <a id='9a0364b9e99bb480dd25e1f0284c8555'/>content
-**OVERRIDE** Redirects contents to inner content div	
+### <a id='e307db07b3975fef922a80d07455ee5e'/>Database
+**INTERNAL** SysAdmin database info.	
+
+
+### <a id='722969577a96ca3953e84e3d949dee81'/>Forbidden
+**INTERNAL** SysAdmin forbidden page.	
 
 
 ### <a id='88fa71f0a6e0dfedbb46d91cc0b37a50'/>Index
@@ -47,5 +51,9 @@ For example you can create strings, manage the cache and check the PHP configura
 **INTERNAL** SysAdmin phpinfo.	
 
 
-### <a id='fa6a5a3224d7da66d9e0bdec25f62cf0'/>Testing
-**INTERNAL** This is just an entry point for testing.	
+### <a id='a4ac36415c30568636a21df00ead3980'/>subnav
+**OVERRIDE** Redirects contents to inner content div	
+
+
+### <a id='f4632616d3132c6b9ef0acb0bca2c4e5'/>ToggleSqlMode
+**INTERNAL** SysAdmin toggle database info mode.	

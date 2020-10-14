@@ -19,6 +19,17 @@ Wraps an HTML &ltform&gt; element.
 **SHORTCUT** [Form::AddInput](classes_lib_controls_form_form.class#wiki-07622e7dca9f7f3ef2549e33dc4620d8)('hidden',$name,$value)	
 
 
+### <a id='6f6c27bf6a1ebeb5eb9a972a24c4b9bd'/>addHiddenData
+Creates a set of hidden inputs from data.
+
+Definition: `public function addHiddenData($data)`
+
+Returns: [Form](classes_lib_controls_form_form.class#wiki-d359c6df99b25183d81f7d728b71de0e) $this
+
+Parameters:
+
+ * `array $data` name-value pairs of data
+
 ### <a id='07622e7dca9f7f3ef2549e33dc4620d8'/>AddInput
 Creates and adds an input control	
 $type may be one of: 'text' 'password' 'hidden' 'file' 'checkbox'	
@@ -76,3 +87,6 @@ Parameters:
  * `object $controller` Handler object
 
  * `string $event` Handler method name
+
+### <a id='3f1bf63277a6ada947a880b51a6454ea'/>setAction
+**SHORTCUT** [Control::attr](classes_base_control.class#wiki-815be97df65d6c4b510cd07189c5347a)	

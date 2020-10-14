@@ -13,9 +13,9 @@ foreach( $some_does as $sd ) echo $sd;
 
 **Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
 
-**Implements**: <Iterator> <Countable> <ArrayAccess>
+**Implements**: [Iterator](https://www.php.net/manual/en/class.iterator.php) [Countable](https://www.php.net/manual/en/class.countable.php) [ArrayAccess](https://www.php.net/manual/en/class.arrayaccess.php)
 
-**Subclasses**: [CommonModel](classes_essentials_model_commonmodel.class#wiki-3542c90e3927dc9b058df8d8543eeea4)
+**Subclasses**: [CommonModel](classes_essentials_model_commonmodel.class#wiki-3542c90e3927dc9b058df8d8543eeea4), [RequestLogEntry](classes_essentials_logging_requestlogentry.class#wiki-d7c18a95478187fe07ed502f952ae9e2), [WdfTaskModel](classes_tasks_wdftaskmodel.class#wiki-98c9fd5f80f7e61f4293046ae1a7747d)
 
 ### <a id='a181a603769c1f98ad927e7367c7aa51'/>all
 Ensures a valid select query.	
@@ -99,8 +99,15 @@ Definition: `public function count()`
 
 Returns: `int` Amount of results
 
+### <a id='1fa24322658be6593b45830a90090633'/>CreateTable
+Derivered classes can override this to create their table.
+
+Definition: `protected function CreateTable()`
+
+Returns: `void`
+
 ### <a id='43b5c9175984c071f30b873fdce0a000'/>current
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::current](https://www.php.net/manual/en/iterator.current.php)	
 
 
 ### <a id='c969dccc1cbdb1ebc000398977e492aa'/>DataSourceName
@@ -141,7 +148,7 @@ Parameters:
 
  * `string $property_or_fieldname` Property-/Fieldname
 
- * `bool $distinct` If true will <array_unique> the results.
+ * `bool $distinct` If true will [array_unique](https://www.php.net/manual/en/function.array-unique.php) the results.
 
  * `string $key_column_name` If given uses this column as key for an associative resulting array
 
@@ -390,7 +397,7 @@ Parameters:
  * `Model $model` An instance of a Model subclass.
 
 ### <a id='3c6e0b8a9c15224a8228b9a98ca1531d'/>key
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::key](https://www.php.net/manual/en/iterator.key.php)	
 
 
 ### <a id='be1ab1632e4285edc3733b142935c60b'/>like
@@ -498,7 +505,7 @@ ContactModel::MakeFromData($data)->Save();
 
 Definition: `public static function MakeFromData($data, $datasource=null, $allFields=false, $className=false)`
 
-Returns: `subclass_of_Model` The newly created typed [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) subclass_of_Model The newly created typed [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
 
 Parameters:
 
@@ -531,7 +538,7 @@ Parameters:
  * `string $interval` Unit
 
 ### <a id='d0cab90d8d20d57e2f2b9be52f7dd25d'/>next
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::next](https://www.php.net/manual/en/iterator.next.php)	
 
 
 ### <a id='5483bf26dec486ec0175e2a3ca816a0a'/>noop
@@ -585,19 +592,19 @@ Parameters:
  * `string $property` Property-/Fieldname
 
 ### <a id='f35e4ea2b27bed80c675b685f609bd49'/>offsetExists
-**IMPLEMENTS** ArrayAccess	
+**IMPLEMENTS** [ArrayAccess::offsetExists](https://www.php.net/manual/en/arrayaccess.offsetexists.php)	
 
 
 ### <a id='8be5df56c5973c592537c8cbad88dbd1'/>offsetGet
-**IMPLEMENTS** ArrayAccess	
+**IMPLEMENTS** [ArrayAccess::offsetGet](https://www.php.net/manual/en/arrayaccess.offsetget.php)	
 
 
 ### <a id='375852330937ef864eb9094b035cc38d'/>offsetSet
-**IMPLEMENTS** ArrayAccess	
+**IMPLEMENTS** [ArrayAccess::offsetSet](https://www.php.net/manual/en/arrayaccess.offsetset.php)	
 
 
 ### <a id='953a5899650dbe1ec17e60caea723dd8'/>offsetUnset
-**IMPLEMENTS** ArrayAccess	
+**IMPLEMENTS** [ArrayAccess::offsetUnset](https://www.php.net/manual/en/arrayaccess.offsetunset.php)	
 
 
 ### <a id='b9c6d0b90a05f2cd7e36ec3d38916441'/>olderThan
@@ -705,14 +712,14 @@ Parameters:
 ### <a id='53e61336bb49ec978968786b07dea50b'/>results
 Returns an array containing all results.	
 In fact you may use the [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) itself in foreach loops or stuff, but sometimes	
-it is better to get a plain array. For example if you need to test with `is_array`.
+it is better to get a plain array. For example if you need to test with [is_array](https://www.php.net/manual/en/function.is-array.php).
 
 Definition: `public function results()`
 
 Returns: `array` Array of results (may be empty)
 
 ### <a id='1015307c21fadb78521ae845ea7074f7'/>rewind
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::rewind](https://www.php.net/manual/en/iterator.rewind.php)	
 
 
 ### <a id='6257a56b75834838bd31114166828edb'/>rlike
@@ -743,13 +750,15 @@ Saves this model to the database.
 New datasets will be inserted, loaded ones will be updated automatically.	
 If $columns_to_update is given only those columns will be stored. This may be useful to avoid DB conflicts in multithread scenarios.
 
-Definition: `public function Save($columns_to_update=false)`
+Definition: `public function Save($columns_to_update=false, $changed=null)`
 
 Returns: `boolean` In fact always true, WdfDbException will be thrown in error case
 
 Parameters:
 
- * `array $columns_to_update` If given only these fields will be updated. If not Model tries to detect changed columns automatically.
+ * `array $columns_to_update` (Optional) If given only these fields will be updated. If not Model tries to detect changed columns automatically.
+
+ * `array $changed` (Optional) Save will fill this array with all changes in the form ['name'=>['old','new'],...]
 
 ### <a id='a27a6549ade38cc036f7b8c58a840510'/>scalar
 Returns a single value from the first result object in the query.	
@@ -810,7 +819,7 @@ Definition: `public function Update()`
 Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
 
 ### <a id='9f7d0ee82b6a6ca7ddeae841f3253059'/>valid
-**IMPLEMENTS** Iterator	
+**IMPLEMENTS** [Iterator::valid](https://www.php.net/manual/en/iterator.valid.php)	
 
 
 ### <a id='e2d4b33fb502e06299390d8146558d7f'/>youngerThan

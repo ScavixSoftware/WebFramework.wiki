@@ -1,4 +1,4 @@
-# Functions in file modules/pear.php
+# Functions in file modules\/pear.php
 
 ## <a id='0844802c199a96439f929a29821324ae'/>pear_init
 Initializes the pear module.	

@@ -1,4 +1,4 @@
-# Functions in file modules/globalcache.php
+# Functions in file modules\/globalcache.php
 
 ## <a id='ab823ad50ef9b4b7f1e325b42dfbd195'/>globalcache_init
 Initializes the globalcache module.

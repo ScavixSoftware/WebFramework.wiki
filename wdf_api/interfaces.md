@@ -9,3 +9,4 @@
 	* [SqLite](classes_essentials_model_driver_sqlite.class#wiki-52feb04d6bf96476e94996c1df0b2b10)
 * [IShopOrder](classes_modules_payment_ishoporder.class#wiki-1c67f96d00c3c22f1ab9002cd0e3acbb)
 * [IShopOrderItem](classes_modules_payment_ishoporderitem.class#wiki-97745ff2e14aebb2225c7647a8a059bc)
+* [ITimeframeDataobject](classes_modules_timeframe#wiki-ad1992e63a37a9f052f7cec547cd2336)

@@ -98,6 +98,18 @@ Parameters:
 
  * `Control $opt_group` If given the option will be added to this optgroup element. Create one via [Select::CreateGroup](classes_lib_controls_form_select.class#wiki-db27061d418632341d465f9dcb240a2b).
 
+### <a id='5f1af27a6013e86407931adc3b4edac7'/>setAutoSubmit
+Enables form auto-submission on value change.	
+This is done by submitting `$(this).closest('form')`
+
+Definition: `public function setAutoSubmit($on=true)`
+
+Returns: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) $this
+
+Parameters:
+
+ * `bool $on` if true, activates, else stops
+
 ### <a id='9876521369855fc342384f7cb1e2e6a7'/>SetCurrentValue
 Sets the current value.
 

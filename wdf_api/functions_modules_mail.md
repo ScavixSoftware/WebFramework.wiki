@@ -1,4 +1,4 @@
-# Functions in file modules/mail.php
+# Functions in file modules\/mail.php
 
 ## <a id='5dcee005d2b9af9b89a3a5e58df08907'/>mail_init
 Initializes the mail module.

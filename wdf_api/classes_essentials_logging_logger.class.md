@@ -8,7 +8,7 @@ Will also take care of rotating the logs and cleaning up old logfiles.
 
 **Namespace**: [ScavixWDF\Logging](namespacetree#wiki-b897984c0d896174d161daf5d576ebde)
 
-**Subclasses**: [TraceLogger](classes_essentials_logging_tracelogger.class#wiki-e77314c1d95bdf526e2c1ae097b13620)
+**Subclasses**: [CliLogger](classes_modules_cli_clilogger.class#wiki-525c498bf7d7de14e8998904a8f2df6f), [TraceLogger](classes_essentials_logging_tracelogger.class#wiki-e77314c1d95bdf526e2c1ae097b13620)
 
 ### <a id='3aea34a0cc77bcae22b69f2e35012688'/>addCategory
 Adds a category
@@ -74,7 +74,7 @@ Parameters:
 
 ### <a id='e98d2f001da5678b39482efbdf5770dc'/>report
 Writes a [LogReport](classes_essentials_logging_logreport.class#wiki-f8562026fc97b7195f05dd2ce07284c3) to the log.	
-See [LogReport](classes_essentials_logging_logreport.class#wiki-f8562026fc97b7195f05dd2ce07284c3) class and <log_start_report>/<log_report> for details.
+See [LogReport](classes_essentials_logging_logreport.class#wiki-f8562026fc97b7195f05dd2ce07284c3) class and [log_start_report](functions_essentials_logging#wiki-6d911062c88457fcbded181a7c376132)/[log_report](functions_essentials_logging#wiki-6ce2bb339a69602f3f9ed20b3abb94b7) for details.
 
 Definition: `public function report(LogReport $report, $severity, $log_trace=true)`
 
@@ -86,7 +86,14 @@ Parameters:
 
  * `string $severity` Severity to use
 
- * `bool $log_trace` Append a trace (see <debug_backtrace>)
+ * `bool $log_trace` Append a trace (see [debug_backtrace](https://www.php.net/manual/en/function.debug-backtrace.php))
+
+### <a id='f00c094c4cd631131b76f5f884377baa'/>RotateNow
+Forces log rotation.
+
+Definition: `public function RotateNow()`
+
+Returns: `void`
 
 ### <a id='04a75036e9d520bb983c5ed03b8d0182'/>trace
 **SHORTCUT** Logs to severity TRACE	
@@ -107,7 +114,7 @@ Parameters:
 
  * `string $severity` Severity
 
- * `bool $log_trace` If true appends a trace (see <debug_backtrace>).
+ * `bool $log_trace` If true appends a trace (see [debug_backtrace](https://www.php.net/manual/en/function.debug-backtrace.php)).
 
  * `mixed $a1` Data to be logged
 

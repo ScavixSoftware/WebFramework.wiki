@@ -1,4 +1,4 @@
-# Functions in file modules/minify.php
+# Functions in file modules\/minify.php
 
 ## <a id='50b6618eb39dc6b72d0469370ec6eb22'/>minify_init
 Initializes the minify module.	

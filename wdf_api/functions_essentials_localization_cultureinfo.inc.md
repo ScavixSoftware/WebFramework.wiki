@@ -1,4 +1,4 @@
-# Functions in file essentials/localization/cultureinfo.inc.php
+# Functions in file essentials\/localization\/cultureinfo.inc.php
 
 ## <a id='45f1b49fa14e6621340f664ef79c374c'/>internal_getCultureInfo
 **INTERNAL** 	

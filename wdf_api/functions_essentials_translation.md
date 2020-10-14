@@ -1,4 +1,4 @@
-# Functions in file essentials/translation.php
+# Functions in file essentials\/translation.php
 
 ## <a id='90c1dfc5c6c5201248a586a7502f41dc'/>translation_init
 Initializes the translation essential.
@@ -32,7 +32,7 @@ Parameters:
  * `string $func` Name of translation function
 
 ## <a id='ff8dc8c1ce98de4b0935df03cbf2dfba'/>__translate_callback
-**INTERNAL** <preg_replace_callback> handler	
+**INTERNAL** [preg_replace_callback](https://www.php.net/manual/en/function.preg-replace-callback.php) handler	
 
 
 ## <a id='1c7eb6d35908ca447fb8cb54c07431d8'/>translation_add_unknown_strings
@@ -167,6 +167,17 @@ Returns: `bool` true or false
 Parameters:
 
  * `string $constant` Constant to check for existance
+
+## <a id='e10f7e99c40513e138ee2f4374687b25'/>translation_is_valid_constant
+Checks if the given text is a valid constant according to the translation regex pattern.
+
+Definition: `public function translation_is_valid_constant($constant)`
+
+Returns: `bool`
+
+Parameters:
+
+ * `string $constant` Text to be tested
 
 ## <a id='149f169c72503ab6507c500f7024f8b8'/>translation_ensure_nt
 **INTERNAL** Ensures that a string will not be translated	

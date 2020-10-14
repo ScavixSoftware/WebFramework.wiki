@@ -1,4 +1,4 @@
-# Functions in file essentials/resources.php
+# Functions in file essentials\/resources.php
 
 ## <a id='3094683c1227ec65d00600293e6f0c5a'/>resources_init
 Initializes the resources essential.

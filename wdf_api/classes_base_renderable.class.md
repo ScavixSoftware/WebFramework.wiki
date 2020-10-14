@@ -5,6 +5,8 @@ Base class for all HTML related stuff.
 
 **Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
 
+**Implements**: [JsonSerializable](https://www.php.net/manual/en/class.jsonserializable.php)
+
 **Subclasses**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1), [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34)
 
 ### <a id='632a2406bbcbcd553eec45ac14b40a0a'/>after
@@ -56,6 +58,10 @@ Parameters:
 
  * `Renderable $variable` Variable to assign `$this` to
 
+### <a id='b62c37b22c00dc55f994ec7f8da938ce'/>CategorizeResources
+**INTERNAL** Prepares given resources to be processed	
+
+
 ### <a id='48f59366053b17a00fc4feaf9a0df38b'/>clearContent
 Clears all contents.
 
@@ -94,7 +100,7 @@ Parameters:
 
 ### <a id='8b04d5e3775d298e78455efc5ca404d5'/>first
 Returns the first content.	
-Note that this does not behave like [Renderable::get](classes_base_renderable.class#wiki-b5eda0a74558a342cf659187f06f746f)(0) because it wont throw an <Exception>	
+Note that this does not behave like [Renderable::get](classes_base_renderable.class#wiki-b5eda0a74558a342cf659187f06f746f)(0) because it wont throw an [Exception](https://www.php.net/manual/en/class.exception.php)	
 when there's no content, but return a new empty [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) object.
 
 Definition: `public function first()`
@@ -112,6 +118,14 @@ Parameters:
 
  * `int $index` Zero based index of content to get
 
+### <a id='8d7d68cce90257374ac2e02c5a690e45'/>GetCurrentRenderer
+**INTERNAL** Returns the current rendering object.	
+
+
+### <a id='87e7cf624390029c609cec633a9fa5e6'/>GetRenderingRoot
+**INTERNAL** Gets the current rendering root object	
+
+
 ### <a id='800ed34aa3fde2a081676bbe4c6bf0b1'/>hasContentOfInstance
 Returns if there is an element in the content with the given instance type
 
@@ -122,6 +136,14 @@ Returns: `bool` True if an element of given instance was found
 Parameters:
 
  * `mixed $type` Instance type to search for (via InstanceOf)
+
+### <a id='ec1417371a72531b5112734934f97d18'/>HasCurrentRenderer
+**INTERNAL** Checks if the rendering stack is empty	
+
+
+### <a id='d01a17ee3fdf72229bfb351a5f80de6c'/>HasRenderingRoot
+**INTERNAL** Checks if there's a current rendering root object	
+
 
 ### <a id='9f2f07693bd0041b7e3b3277b9c85edb'/>indexOf
 Returns the zero based index of `$content`.	
@@ -161,9 +183,17 @@ Parameters:
 
  * `Renderable $target` Object of type [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
+### <a id='0fca5899e83d21ce7af7b697220d4e15'/>jsonSerialize
+Returns all data needed for serializing this object into JSON.	
+Note: This does _not_ return a string, but an object to be serialized.
+
+Definition: `public function jsonSerialize()`
+
+Returns: `object|array` If SlimSerialisation is active, returns an array, else returns $this
+
 ### <a id='98bd1c45684cf587ac2347a92dd7bb51'/>last
 Returns the last content.	
-Note that this does not behave like [Renderable::get](classes_base_renderable.class#wiki-b5eda0a74558a342cf659187f06f746f)(&lt;last_index&gt;) because it wont throw an <Exception>	
+Note that this does not behave like [Renderable::get](classes_base_renderable.class#wiki-b5eda0a74558a342cf659187f06f746f)(&lt;last_index&gt;) because it wont throw an [Exception](https://www.php.net/manual/en/class.exception.php)	
 when there's no content at last_index, but return a new empty [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) object.
 
 Definition: `public function last()`
@@ -180,7 +210,7 @@ Returns: `int` Length of the contents array
 ### <a id='d0cab90d8d20d57e2f2b9be52f7dd25d'/>next
 Return `$this` objects direct successor.	
 Checks the parents content for `$this` and returns the object that was inserted directly after `$this`.	
-Note that this method may throw an <Exception> when there's no parent or if `$this` is the last child.
+Note that this method may throw an [Exception](https://www.php.net/manual/en/class.exception.php) when there's no parent or if `$this` is the last child.
 
 Definition: `public function next()`
 
@@ -188,11 +218,15 @@ Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f
 
 ### <a id='d018268506e2868537a478629b59e7c1'/>par
 Returns this Renderables parent object.	
-Note that this will throw an <Exception> when `$this` has not (yet) been added to another [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde).
+Note that this will throw an [Exception](https://www.php.net/manual/en/class.exception.php) when `$this` has not (yet) been added to another [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde).
 
 Definition: `public function par()`
 
 Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) Parent object
+
+### <a id='ccb49260629def84bc85cf509e4610c7'/>PopRenderer
+**INTERNAL** Removes an object from the rendering stack.	
+
 
 ### <a id='67e583b1e62d699d84ae6db4aa9aa627'/>prepend
 Prepends something to the contents of this Renderable.
@@ -223,11 +257,15 @@ Parameters:
 ### <a id='fcb08b164ac83e09964deb24f2d2e80b'/>prev
 Return `$this` objects direct predecessor.	
 Checks the parents content for `$this` and returns the object that was inserted directly before `$this`.	
-Note that this method may throw an <Exception> when there's no parent or if `$this` is the first child.
+Note that this method may throw an [Exception](https://www.php.net/manual/en/class.exception.php) when there's no parent or if `$this` is the first child.
 
 Definition: `public function prev()`
 
 Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) This objects predecessor in it's parent's content
+
+### <a id='0a86e36a97f8adf744974fbd1a1a50bf'/>PushRenderer
+**INTERNAL** Adds an object to the rendering stack.	
+
 
 ### <a id='3205c0ded576131ea255ad2bd38b0fb2'/>script
 Adds JavaScript-Code to the [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) object.
@@ -239,6 +277,14 @@ Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f
 Parameters:
 
  * `array|string $scriptCode` JS code to be added
+
+### <a id='e80a9c901075c323734c0c17ebb935c8'/>StartSlimSerialize
+**INTERNAL** Starts slim serialization mode (see [Renderable::jsonSerialize](classes_base_renderable.class#wiki-0fca5899e83d21ce7af7b697220d4e15))	
+
+
+### <a id='e1e275dd9d0734f48547ade19bdf3910'/>StopSlimSerialize
+**INTERNAL** Stops slim serialization mode (see [Renderable::jsonSerialize](classes_base_renderable.class#wiki-0fca5899e83d21ce7af7b697220d4e15))	
+
 
 ### <a id='2c457306ffece3e9320051be76a1b4d5'/>WdfRender
 Renders this Renderable.	

@@ -7,6 +7,24 @@ Payment providers must extend this class.
 
 **Subclasses**: [Gate2Shop](classes_modules_payment_gate2shop.class#wiki-9108b16eb29d91556814735f87bd5dc5), [PayPal](classes_modules_payment_paypal.class#wiki-ad69e733ebae8d264bccaa38d68830e8), [TestingPaymentProvider](classes_modules_payment_testingpaymentprovider.class#wiki-93310ce0fb01fda9c188427a37e08702)
 
+### <a id='14a3b3b2230e91cec112141c5eeb578c'/>GetCheckoutInputFields
+Return any fields that need to be shown in the checkout process before the checkout can be used
+
+Definition: `public function GetCheckoutInputFields()`
+
+Returns: `array`
+
+### <a id='c774e63ab988330b9985dadcaa2d2505'/>GetStartCheckoutRenderable
+Return the renderable object that shows any button, form or qr code to start the checkout process
+
+Definition: `public function GetStartCheckoutRenderable(IShopOrder $order)`
+
+Returns: `boolean`
+
+Parameters:
+
+ * `IShopOrder $order` The order to get UI for
+
 ### <a id='fde9022d359fde02e66535805a589923'/>HandleIPN
 Handle the IPN (called DMN at g2s, ...) call from the payment provider
 

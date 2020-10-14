@@ -120,6 +120,19 @@ Parameters:
 
  * `string $type` The meta-tags name ('name','http-equiv',...)
 
+### <a id='ba12deb139f325b2eef42ee4bdf4897e'/>AddPolyfills
+Adds polyfill to the rendered HTML page.	
+This feature uses https://polyfill.io to magically make your	
+website work in nearly every browser.
+
+Definition: `public static function AddPolyfills($pf)`
+
+Returns: `void`
+
+Parameters:
+
+ * `array|string $pf` Requested polyfills
+
 ### <a id='037d52bd3647c64f92e9fe5fd4376b89'/>SetIE9PinningData
 Sets InternetExplorer 'Pinned Site Metadata'	
 See http://msdn.microsoft.com/en-us/library/ie/gg491732%28v=vs.85%29.aspx

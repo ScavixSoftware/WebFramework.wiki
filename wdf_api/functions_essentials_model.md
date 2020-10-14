@@ -1,4 +1,4 @@
-# Functions in file essentials/model.php
+# Functions in file essentials\/model.php
 
 ## <a id='1651127fe84fdc6e765ffa3b3eab45a0'/>model_init
 Initializes the model essential.
@@ -73,11 +73,12 @@ To use the DB versioning you must:
 1. Create a folder containing SQL scripts '<dbversion>.sql', <dbversion> must be 0-padded to a length of 4 chars ('0001.sql')	
 2. Call this function like this model_update_db('system',1,'/path/to/sql/scripts');	
 	
-SQL scripts can contain line-comments, that may start with '#' or '--' but must not contain leading white-spaces.	
-Script files will be executed directly, so each statement must be terminated with semi-colon (;).	
-Scripts my inlcude other files (like view create/update statements) like this:
+SQL scripts are executed using [model_run_script](functions_essentials_model#wiki-b40ed577299a0d3ad7736baf1a4b81f2), please see documentation there for features.	
+	
+Update will stop on error which will be written to the wdf_versions table. You'll then have	
+to correct the script and remove the versions dataset from wdf_versions to let it run again.
 
-Definition: `public function model_update_db($datasource, $version, $script_folder)`
+Definition: `public function model_update_db($datasource, $version, $script_folder, $after_sql_callback=null)`
 
 Returns: `array` Array of results
 
@@ -88,3 +89,23 @@ Parameters:
  * `int|string $version` Target version
 
  * `string $script_folder` Folder with the SQL update scripts
+
+ * `callable $after_sql_callback` Optional callback that get hit after every version step and receives this version as only argument
+
+## <a id='b40ed577299a0d3ad7736baf1a4b81f2'/>model_run_script
+Run an SQL script from a file.	
+SQL scripts can contain line-comments, that may start with '#' or '--' but must not contain leading white-spaces.	
+Script files will be executed directly, so each statement must be terminated with semi-colon (;).	
+Scripts my inlcude other files (like view create/update statements) like this:
+
+Definition: `public function model_run_script($file, $datasource=false, $verbose=false)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $file` Script filename
+
+ * `mixed $datasource` The datasource to be used
+
+ * `bool $verbose` If true writes some information to the log.

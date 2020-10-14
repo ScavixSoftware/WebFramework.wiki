@@ -41,7 +41,7 @@ Parameters:
 
 ## <a id='484787b6bc01d10e350ba132bc9ce3d7'/>system_is_module_loaded
 Checks if a module is already loaded.	
-Looks into `$GLOBALS["loaded_modules"]` if there's a key named `$mod`.
+Looks into `Wdf::$Modules` if there's a key named `$mod`.
 
 Definition: `public function system_is_module_loaded($mod)`
 
@@ -158,7 +158,7 @@ Parameters:
 Registers a function to be executed on a system hook.	
 Note that this registers a function! If you want an objects method to be executed, see `register_hook()`.
 
-Definition: `public function register_hook_function($type, $handler_method)`
+Definition: `public function register_hook_function($type, $handler_method, $prepend=false)`
 
 Returns: `void`
 
@@ -168,11 +168,13 @@ Parameters:
 
  * `string $handler_method` name of function to call
 
+ * `bool $prepend` If true will prepend, else will append
+
 ## <a id='e9e807d6e9719de22b556a94b56d954c'/>register_hook
 Registers a method to be executed on a system hook.	
 Note that this registers an objects method! If you want function to be executed, see `register_hook_function()`.
 
-Definition: `public function register_hook($type, $handler_obj, $handler_method)`
+Definition: `public function register_hook($type, $handler_obj, $handler_method, $prepend=false)`
 
 Returns: `void`
 
@@ -183,6 +185,8 @@ Parameters:
  * `object $handler_obj` The object containig the handler method
 
  * `string $handler_method` name of method to call
+
+ * `bool $prepend` If true will prepend, else will append
 
 ## <a id='f8edc36e339f3b1e4905c42e8b2f8182'/>release_hooks
 Removes previously registered hook handler from all hook types.	
@@ -559,6 +563,13 @@ Definition: `public function current_event()`
 
 Returns: `string` The current event
 
+## <a id='097ccb7369c6fb0b111d18f5674f85f9'/>current_url
+Returns the current url
+
+Definition: `public function current_url()`
+
+Returns: `string` The current url
+
 ## <a id='439224c5fe691cc4c51690bff6f7d763'/>system_current_request
 Returns information about the current request.	
 If the current request is an AJAX request, it returns info about the last 'normal' call.
@@ -630,8 +641,8 @@ Parameters:
 
 ## <a id='7672ca700ae8e7466f027e0b18231ab4'/>system_call_user_func_array_byref
 Calls an objects method with given arguments	
-`call_user_func_array` does not allow byref arguments since 5.3 anymore	
-so we wrap this in our own funtion. This is even faster then `call_user_func_array`.
+[call_user_func_array](https://www.php.net/manual/en/function.call-user-func-array.php) does not allow byref arguments since 5.3 anymore	
+so we wrap this in our own funtion. This is even faster then [call_user_func_array](https://www.php.net/manual/en/function.call-user-func-array.php).
 
 Definition: `public function system_call_user_func_array_byref($object, $funcname, $args)`
 
@@ -713,7 +724,7 @@ Parameters:
 
 ## <a id='1f5d459517a87d8d97595992aa50f869'/>system_process_running
 Checks if a process it still running.	
-Note that this depends on <shell_exec>(), so make sure it not  disabled in `php.ini`.
+Note that this depends on [shell_exec](https://www.php.net/manual/en/function.shell-exec.php)(), so make sure it not  disabled in `php.ini`.
 
 Definition: `public function system_process_running($pid)`
 
@@ -733,7 +744,7 @@ system_get_lock('creating_something');
 system_release_lock('creating_something');	
 ```
 Note that [system_get_lock](functions_system#wiki-e34702ee0d2fb7ae4dbcb483dda83198) will check all existent locks if the processes that created them are still running	
-by using [system_process_running](functions_system#wiki-1f5d459517a87d8d97595992aa50f869)(). That one depends on <shell_exec>() so make sure it is not disabled.	
+by using [system_process_running](functions_system#wiki-1f5d459517a87d8d97595992aa50f869)(). That one depends on [shell_exec](https://www.php.net/manual/en/function.shell-exec.php)() so make sure it is not disabled.	
 Another note to the datasource argument: This defaults to 'internal' and the 'internal' datasource defaults to 'sqlite:memory'.	
 So if you dont change this the locks will have no effect beyond process bounds!
 

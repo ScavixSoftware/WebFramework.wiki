@@ -1,4 +1,4 @@
-# Functions in file essentials/logging.php
+# Functions in file essentials\/logging.php
 
 ## <a id='1197b68f17dd2e361bc045f88f752424'/>logging_init
 Initializes the logging mechanism.	
@@ -24,6 +24,41 @@ Definition: `public function logging_init()`
 
 Returns: `void`
 
+## <a id='6c21c06a08bfbde30cf052b52e5f432a'/>logging_add_logger
+Add a logger.
+
+Definition: `public function logging_add_logger($alias, $conf)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $alias` Name for the logger
+
+ * `array $conf` Configuration as described in <loggin_init>
+
+## <a id='725a144990a6cfe2b71693bdfe1e0a59'/>logging_get_logger
+Returns a logger.
+
+Definition: `public function logging_get_logger($alias)`
+
+Returns: [Logger](classes_essentials_logging_logger.class#wiki-959112efd77bcbe18a8c9e70e3274220)
+
+Parameters:
+
+ * `string $alias` Name of the logger to get
+
+## <a id='41ae25f197bbb94c3ac556ede9986923'/>register_request_logger
+Registers a class to act as request logger.
+
+Definition: `public function register_request_logger($classname)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $classname` Classname of the handler, must be subclass of [RequestLogEntry](classes_essentials_logging_requestlogentry.class#wiki-d7c18a95478187fe07ed502f952ae9e2)
+
 ## <a id='569116819fae5e7c6cc2d615ef12099e'/>logging_mem_ok
 Checks if there's enough memory.
 
@@ -32,11 +67,11 @@ Definition: `public function logging_mem_ok()`
 Returns: `bool` true if ok, else false
 
 ## <a id='fdfdfb42848b63404acbc98cdebfd99f'/>global_error_handler
-**INTERNAL** Global error handler. See <set_error_handler>	
+**INTERNAL** Global error handler. See [set_error_handler](https://www.php.net/manual/en/function.set-error-handler.php)	
 
 
 ## <a id='fb3dced548c13a33749ac33553acf7bd'/>global_exception_handler
-**INTERNAL** Global exception handler. See <set_exception_handler>	
+**INTERNAL** Global exception handler. See [set_exception_handler](https://www.php.net/manual/en/function.set-exception-handler.php)	
 
 
 ## <a id='cc9998ead1a691a3b1f79073acbb1ad6'/>global_fatal_handler

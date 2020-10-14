@@ -5,11 +5,11 @@ Wraps ReflectionMethod class and overrides invokeArgs method to allow control ex
 
 **Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
 
-**Extends**: ReflectionMethod
+**Extends**: [ReflectionMethod](https://www.php.net/manual/en/class.reflectionmethod.php)
 
 ### <a id='013b24df7cf59be25d5d26c18bd29214'/>invokeArgs
 Overrides default invokeArgs method	
-See ReflectionMethod	
+See [ReflectionMethod::invokeArgs](https://www.php.net/manual/en/reflectionmethod.invokeargs.php)	
 Will additionally check all defined extenders and call the method there if present.
 
 Definition: `public function invokeArgs($object, $argsarray)`

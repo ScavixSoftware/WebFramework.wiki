@@ -28,7 +28,7 @@ Parameters:
 
 ### <a id='05d26e7d7c53744b903ae1f6f8a8c7ed'/>Resolve
 Resolves this resource to a URL	
-Will call <resFile>() to do so, so result will be callable from the current location.
+Will call [resFile](functions_essentials_resources#wiki-25aefc4ba6a55c229631b15209094dd9)() to do so, so result will be callable from the current location.
 
 Definition: `public function Resolve()`
 

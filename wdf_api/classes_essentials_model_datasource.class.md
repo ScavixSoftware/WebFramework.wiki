@@ -10,6 +10,20 @@ Use this to execute SQL statements directly when you need to do so.
 **SHORTCUT** [DataSource::getAffectedRowsCount](classes_essentials_model_datasource.class#wiki-a0ae8933a2ed085ed0a76070389e0582)	
 
 
+### <a id='e4892726a48c97cc3820e4a378d154a6'/>BuildInContraint
+Helper to create a valid 'column IN(0,1,2)' sting.	
+If given value is not an array or if it is empty will return '(0=1)' as valid SQL string.
+
+Definition: `public function BuildInContraint($field, $values)`
+
+Returns: `string` Valid constraint string
+
+Parameters:
+
+ * `string $field` Column name
+
+ * `mixed $values` Values or null or false
+
 ### <a id='89e7f9b7714e31867d6d48a8503dd2b6'/>CacheDLookUp
 **SHORTCUT** to [DataSource::DLookUp](classes_essentials_model_datasource.class#wiki-a57ec97d28370e36b576f667fe3db23d) but uses cache	
 
@@ -43,7 +57,14 @@ Parameters:
 
  * `array $prms` Arguments for the query
 
- * `int $lifetime` Lifetime in seconds
+ * `int $lifetime` Optional Lifetime in seconds
+
+### <a id='d3d2e617335f08df83599665eef8a418'/>Close
+Closes this datasource.
+
+Definition: `public function Close()`
+
+Returns: `void`
 
 ### <a id='e307db07b3975fef922a80d07455ee5e'/>Database
 Returns the database name.
@@ -136,6 +157,10 @@ Returns the DSN
 Definition: `public function GetDsn()`
 
 Returns: `string` The Dsn
+
+### <a id='878709c3889d33dcb047cb758bb14178'/>getLock
+**SHORTCUT** [system_get_lock](functions_system#wiki-e34702ee0d2fb7ae4dbcb483dda83198)	
+
 
 ### <a id='3246c0b37b5227af0faeefbb86ab0073'/>GetOne
 **SHORTCUT** [DataSource::ExecuteScalar](classes_essentials_model_datasource.class#wiki-7a955658770c0158c4d80d87ace5d2fb)	
@@ -251,6 +276,10 @@ Returns: `string` The quoted argument
 Parameters:
 
  * `string $value` The argument to quote
+
+### <a id='770686f7df75412d837a856564feea4f'/>releaseLock
+**SHORTCUT** [system_release_lock](functions_system#wiki-a6a02bfca4e5ac88460a9344ca968b86)	
+
 
 ### <a id='34bafac0a152ef37a7f370cf90f1ecc1'/>SetDefault
 Sets the default datasource.	

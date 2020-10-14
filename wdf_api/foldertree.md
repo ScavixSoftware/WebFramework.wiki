@@ -3,6 +3,9 @@
 	* [AjaxAction](classes_base_ajaxaction.class#wiki-a84e70a2312c5c70650d9c364e5c527f)
 	* [AjaxResponse](classes_base_ajaxresponse.class#wiki-c68b74b93436d41649e5ba0b88fa3b3e)
 	* [Args](classes_base_args.class#wiki-942fc2710fabf2420410841b11be2c0a)
+	* **color**
+		* [Color](classes_base_color.class#wiki-cb5feb1b7314637725a2e73bdc9f7295)
+		* [ColorRange](classes_base_color.class#wiki-c1373e6c3abababd7635ddd76be0db2c)
 	* [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1)
 	* [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d)
 	* [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef)
@@ -11,6 +14,7 @@
 * **essentials\**
 	* **admin\**
 		* [SysAdmin](classes_essentials_admin_sysadmin.class#wiki-a0a02c22a8a05cda7b40dce67cd6e622)
+		* [SysAdminUser](classes_essentials_admin_sysadminuser.class#wiki-de6d64ba7af9d2d71fedf85d522e3181)
 	* **localization\**
 		* [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534)
 		* [CurrencyFormat](classes_essentials_localization_currencyformat.class#wiki-4db0b453d80c8fe4b4f0b3ff914bd718)
@@ -23,6 +27,7 @@
 		* [LogEntry](classes_essentials_logging_logentry.class#wiki-c824eb6c6ab575c0af9d67fb1d9671fe)
 		* [Logger](classes_essentials_logging_logger.class#wiki-959112efd77bcbe18a8c9e70e3274220)
 		* [LogReport](classes_essentials_logging_logreport.class#wiki-f8562026fc97b7195f05dd2ce07284c3)
+		* [RequestLogEntry](classes_essentials_logging_requestlogentry.class#wiki-d7c18a95478187fe07ed502f952ae9e2)
 		* [TraceLogger](classes_essentials_logging_tracelogger.class#wiki-e77314c1d95bdf526e2c1ae097b13620)
 	* **model\**
 		* [ColumnSchema](classes_essentials_model_columnschema.class#wiki-7c26ea75dadefe80bd3e32016891bd62)
@@ -65,7 +70,10 @@
 * **lib\**
 	* **controls\**
 		* [Anchor](classes_lib_controls_anchor.class#wiki-a34285645af2703a9501db6fc881e5df)
+		* [CanvasGauge](classes_lib_controls_canvasgauge.class#wiki-9d5505a1dda1013cc593556176e8b8ac)
+		* [ChartJS](classes_lib_controls_chartjs.class#wiki-be29b916d2f72262a795269b03b3476d)
 		* [ContextMenu](classes_lib_controls_contextmenu.class#wiki-765b5c592d27653eb7102ee719640108)
+		* [Datamap](classes_lib_controls_datamap.class#wiki-4a8000fe260ebee35587382b33433852)
 		* **form\**
 			* [Button](classes_lib_controls_form_button.class#wiki-87b7760f14fbff78d8819291f36ab9a0)
 			* [CheckBox](classes_lib_controls_form_checkbox.class#wiki-7ea0f1332ade5b23b34502a3bfe715a2)
@@ -85,6 +93,7 @@
 		* [Image](classes_lib_controls_image.class#wiki-be53a0541a6d36f6ecb879fa2c584b08)
 		* [ImageButton](classes_lib_controls_imagebutton.class#wiki-093cf7039fabbbd9a9506dc26395c739)
 		* [ImageLink](classes_lib_controls_imagelink.class#wiki-c40f926ec9d29fb3e38f11c21602aea6)
+		* [LeafLet](classes_lib_controls_leaflet.class#wiki-2e28bd90d2723f1554bf19d42895119c)
 		* **locale\**
 			* [CurrencyFormatSelect](classes_lib_controls_locale_currencyformatselect.class#wiki-896b77430c88bb30f6e13243b2ab777e)
 			* [CurrencySelect](classes_lib_controls_locale_currencyselect.class#wiki-61082e690caaa824e0a89c2a1e0e7d4d)
@@ -107,11 +116,6 @@
 			* [TFoot](classes_lib_controls_table_tfoot.class#wiki-6f152e7113f861c34f8554568769c37b)
 			* [THead](classes_lib_controls_table_thead.class#wiki-dcca76c14c5d7102df5bff480a155221)
 			* [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7)
-	* **fusioncharts\**
-		* [FusionChart](classes_lib_fusioncharts_fusionchart.class#wiki-38048f8d20313b5f295c13de2467d16b)
-		* [Plot](classes_lib_fusioncharts_plot.class#wiki-36be98b843e778a6e7350354b6937cfe)
-		* [PlotValue](classes_lib_fusioncharts_plotvalue.class#wiki-45f30aa9d0dbc3a48300578dfa5f07a9)
-		* [Trendline](classes_lib_fusioncharts_trendline.class#wiki-95c88d69cb248dae432d70452874b22d)
 	* **google\**
 		* [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575)
 		* [GoogleControl](classes_lib_google_googlecontrol.class#wiki-fb737e17205e2271e777caea0f597892)
@@ -131,6 +135,7 @@
 		* **dialog\**
 			* [uiConfirmation](classes_lib_jquery-ui_dialog_uiconfirmation.class#wiki-a02e0b0dde7d80937c36d0957fe18ccb)
 			* [uiDialog](classes_lib_jquery-ui_dialog_uidialog.class#wiki-afe7677de4b2801983c9b4f86648fd1a)
+			* [uiFormDialog](classes_lib_jquery-ui_dialog_uiformdialog.class#wiki-ed5129175a821bdcc382728f5c7afe1e)
 			* [uiMessageBox](classes_lib_jquery-ui_dialog_uimessagebox.class#wiki-2d3a18da87922404ba6d094c4734a90b)
 			* [uiTableLayoutDialog](classes_lib_jquery-ui_dialog_uitablelayoutdialog.class#wiki-926c8fbadc1c4337ab790453530f2d3b)
 		* **slider\**
@@ -161,18 +166,12 @@
 		* [GoogleAnalytics](classes_lib_widgets_googleanalytics.class#wiki-49c1f6ba43ca57e6df16f92e17e5052c)
 		* [SocialBookmarks](classes_lib_widgets_socialbookmarks.class#wiki-36eb590bf4a8fe6abf999cb5bf3bb315)
 * **modules\**
+	* **cli\**
+		* [CliLogger](classes_modules_cli_clilogger.class#wiki-525c498bf7d7de14e8998904a8f2df6f)
+	* **curlwrapper\**
+		* [WebRequest](classes_modules_curlwrapper_webrequest.class#wiki-34e0aa17801748720591aab9d3cb05ad)
 	* **invoices\**
 		* [InvoicePdf](classes_modules_invoices_invoicepdf.class#wiki-85e9351d4f95619a38bf60c8ec41304b)
-	* **minify\**
-		* [MinifyAdmin](classes_modules_minify_minifyadmin.class#wiki-895a5fdb935e7379399c6503f95a935c)
-		* [NoMinifyAttribute](classes_modules_minify_nominifyattribute.class#wiki-4dcd593e09193b41b9b6583cbc181206)
-	* **oauth_php\**
-		* **session\**
-			* [OAuthSessionAbstract](classes_modules_oauth_php_session_OAuthSessionAbstract.class#wiki-bbcdb63d9f19e38f360bfc1a37b31789)
-		* **signature_method\**
-			* [OAuthSignatureMethod](classes_modules_oauth_php_signature_method_OAuthSignatureMethod.class#wiki-1e745f0a0a2a6c17bac424e25a17cce1)
-		* **store\**
-			* [OAuthStoreAbstract](classes_modules_oauth_php_store_OAuthStoreAbstract.class#wiki-8b5a5bcd7ba37e071a4e43b4c75bf61d)
 	* **payment\**
 		* [Gate2Shop](classes_modules_payment_gate2shop.class#wiki-9108b16eb29d91556814735f87bd5dc5)
 		* [IShopOrder](classes_modules_payment_ishoporder.class#wiki-1c67f96d00c3c22f1ab9002cd0e3acbb)
@@ -181,8 +180,9 @@
 		* [PayPal](classes_modules_payment_paypal.class#wiki-ad69e733ebae8d264bccaa38d68830e8)
 		* [ShopOrderAddress](classes_modules_payment_shoporderaddress.class#wiki-064d187135f42d9d24f043d594a29c6c)
 		* [TestingPaymentProvider](classes_modules_payment_testingpaymentprovider.class#wiki-93310ce0fb01fda9c188427a37e08702)
-	* **phpexcel\**
-		* [ExcelCulture](classes_modules_phpexcel_excelculture.class#wiki-d02c91a5f0dca5ed53c103c41ee9cabc)
+	* **timeframe**
+		* [ITimeframeDataobject](classes_modules_timeframe#wiki-ad1992e63a37a9f052f7cec547cd2336)
+		* [TimeFrame](classes_modules_timeframe#wiki-a5f6bfb6f39e73820f2b44cb62d21e7e)
 	* **zend\**
 		* **pdf\**
 			* [PdfDocument](classes_modules_zend_pdf_pdfdocument.class#wiki-0656c83bb41fda09a1c0333e522555f4)
@@ -197,7 +197,15 @@
 	* [WdfReflector](classes_reflection_wdfreflector.class#wiki-8de27681613d9e686d769041a1a73184)
 * [IDN](classes_system_functions#wiki-91b986165f8990bf44fd00cd6eaec922)
 * **system_objects**
+	* [Wdf](classes_system_objects#wiki-4fb6c8561dffb353a80dc3c11930c7e1)
+	* [WdfBuffer](classes_system_objects#wiki-eb3b02d56cd8f668958c8860f6e9386a)
 	* [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
 	* [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07)
 	* [ToDoException](classes_system_objects#wiki-74a9769eab2d7ac9e892bc7df6529d2e)
 	* [WdfDbException](classes_system_objects#wiki-5354ab88b2a6ad50e58a6379a25ca1c8)
+* **tasks\**
+	* [CheckTask](classes_tasks_checktask.class#wiki-335a4910470724f22ce78b607eb3def6)
+	* [ClearTask](classes_tasks_cleartask.class#wiki-14d78d7d68506007b79b95ed04179b1d)
+	* [DbTask](classes_tasks_dbtask.class#wiki-4c8249d414aaa7948dac662c07046a84)
+	* [Task](classes_tasks_task.class#wiki-eaeb30f9f18e0c50b178676f3eaef45f)
+	* [WdfTaskModel](classes_tasks_wdftaskmodel.class#wiki-98c9fd5f80f7e61f4293046ae1a7747d)

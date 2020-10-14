@@ -1,4 +1,4 @@
-# Functions in file modules/invoices.php
+# Functions in file modules\/invoices.php
 
 ## <a id='06916d62c1840d535c65742501246ef0'/>invoices_init
 initializes the invoices module.

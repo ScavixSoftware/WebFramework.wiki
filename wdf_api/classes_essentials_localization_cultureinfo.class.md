@@ -7,8 +7,6 @@ for some theory
 
 **Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
 
-**Subclasses**: [ExcelCulture](classes_modules_phpexcel_excelculture.class#wiki-d02c91a5f0dca5ed53c103c41ee9cabc)
-
 ### <a id='a28ab681a2b25cddb7c94338767aa3c2'/>DefaultRegion
 Gets the default region.	
 If set, will return the current Region.
@@ -94,7 +92,7 @@ Returns: `int` Converted time
 
 Parameters:
 
- * `mixed $date` Date as string, integer or <DateTime>
+ * `mixed $date` Date as string, integer or [DateTime](https://www.php.net/manual/en/class.datetime.php)
 
 ### <a id='02bfcaea031dda8e5a7b9bf106623e5f'/>GetTimezoneDate
 Converts a datetime value to this objects timezone
@@ -105,7 +103,7 @@ Returns: `int` Converted time
 
 Parameters:
 
- * `mixed $date` Date as string, integer or <DateTime>
+ * `mixed $date` Date as string, integer or [DateTime](https://www.php.net/manual/en/class.datetime.php)
 
 ### <a id='21530f73c517076112a9a5eec9fee641'/>IsChildOf
 Checks if this is representation of a language.	

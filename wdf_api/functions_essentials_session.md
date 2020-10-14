@@ -1,4 +1,4 @@
-# Functions in file essentials/session.php
+# Functions in file essentials\/session.php
 
 ## <a id='15ce315bcc9578ca65870c220f80e5b3'/>session_init
 Initializes the session essential.

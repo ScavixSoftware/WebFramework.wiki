@@ -5,6 +5,17 @@ Helper class to wrap some tool functions.
 
 **Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
 
+### <a id='c22fbf9b8225467a723f9e93c3b83454'/>convert_countrycode
+Converts 2-letter to 3-letter country codes and vice-versa.
+
+Definition: `public static function convert_countrycode($country_code)`
+
+Returns: `boolean|string` Returns 2-letter if 3-letter was given, or vice-versa, or false if invalid
+
+Parameters:
+
+ * `string $country_code` country code.
+
 ### <a id='f17c2d125db6ccba633f9c527533de00'/>detectCulture
 Tries to detect the culture for the remote user.
 
@@ -33,7 +44,7 @@ Parameters:
 
 ### <a id='609603d885772d7208638ebc33cf9d8b'/>getAllTimeZones
 Returns a list of all defined Timezones.	
-Wraps DateTimeZone
+Wraps [DateTimeZone::listIdentifiers](https://www.php.net/manual/en/datetimezone.listidentifiers.php)
 
 Definition: `public static function getAllTimeZones()`
 
