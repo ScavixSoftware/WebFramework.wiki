@@ -6,9 +6,10 @@ For some more instructions you may want to have a look at the [other resources](
 - [Class loading](wiki/CLASSLOADING)
 - [Routing](wiki/ROUTING)
 - [Attribution](wiki/ATTRIBUTION)
-- [Database abstraction layer](wiki/DBAL)
 - [Template engine](wiki/TEMPLATES)
 - [Controls](wiki/CONTROLS)
+- [Resources/Assets](wiki/RESOURCES)
+- [Database abstraction layer](wiki/DBAL)
 
 **API Reference**:
 - [Function listing](wiki/functions)
