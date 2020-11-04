@@ -1,6 +1,4 @@
 
-DBAL
-====
 The database abstraction layer follows a simple DB-first pattern.    
 It is in fact a ORM with a high level API, that allows you to query most data in a one-liner
 or at least create 'typed' Queries that result in Object lists.    

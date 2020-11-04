@@ -1,6 +1,4 @@
 
-Templates
-=========
 The scavix-wdf does not contain a dedicated templating engine.
 You may include your own or (as we do) just use PHP inline syntax.
 In fact we astracted UI in a MVC manner, so that *.tpl.php files next to *.class.php files are
@@ -25,7 +23,7 @@ This creates and renders a HTML 5 valid output with just the H1 added to the BOD
 Of course you will get more complex :)
 
 Here's how to create a top-navigation:
-```php
+```php mixed
 // topnav.tpl.php
 <div class="topnav">
 <? foreach( $navitems as $item ): ?>
@@ -44,11 +42,12 @@ class Home extends HtmlPage
 	}
 }
 ```
+
 Building blocks
 ---------------
 As mentioned above htmlpages are a special form of templates. Biggest difference is, that they may have their own tpl file rendered in the content of the [global template of a html page](https://github.com/ScavixSoftware/scavix-wdf/blob/master/base/htmlpage.tpl.php).
 This way you can create a base class for all your htmlpages and define the basic layout there. Each controller inherits it so they will all look the same.
-```php
+```php mixed
 // basecontroller.tpl.php
 <div class="topnav">
 <? foreach( $navitems as $item ): ?>
@@ -88,3 +87,41 @@ class Search extends BaseController
 }
 ```
 As for now we only used 'anonymous' templates, this is when using the [Template](classes_base_template.class) class for loading and handling of the data.
+You may also define an own class for a template to be able to process some business logic.
+```php mixed
+// repeater.tpl.php
+<div class="repeater">
+	<? foreach($items as $item) echo $item; ?>
+</div>
+
+// searchresult.tpl.php
+<span class="searchresult"><?=$result?></span>
+
+// repeater.class.php
+class Repeater extends Template
+{
+	function __initialize()
+	{
+		parent::__initialize();
+		$this->set('items',[]);
+	}
+
+	function addItem($item)
+	{
+		if( $item instanceof Template )
+			$this->add2var('items',$item);
+	}
+}
+
+// search.class.php
+class Search extends BaseController
+{
+	function Init()
+	{
+		$this->content("<h1>This is the search page</h1>");
+		$r = Repeater::Make()->appendTo($this);
+		$r->addItem("This wont work");
+		$r->AddItem(Template::Make('searchresult')->set('result','Whoa'));
+	}
+}
+```
