@@ -7,14 +7,15 @@ or at least create 'typed' Queries that result in Object lists.
 
 Basic classes
 -------------
-There are two basic classes you found be familiar with:
+There are some basic classes you found be familiar with:
 * [DataSource](classes_essentials_model_datasource.class) provides database access
 * [Model](classes_essentials_model_model.class) is the base class for all models
 * [CommonModel](classes_essentials_model_commonmodel.class) is an anonymous model class
+* [ResultSet](classes_essentials_model_resultset.class) wraps a query result
 
 The DBAL will create properties according to the table definitions found in the database.    
 This can be as simple as this:
-```
+```php
 $data = DataSource::Get()->Query('mytable')->like('name','%peter%');
 foreach( $data as $entry )
 {
@@ -22,16 +23,15 @@ foreach( $data as $entry )
 	echo "{$data->id}: {$data->name}\n";
 }
 ```
-In this sample the DBAL will create a [ResultSet](classes_essentials_model_resultset.class) ($data) containing objects of type 
+In this sample the DBAL will create a [ResultSet](classes_essentials_model_resultset.class) ($data) containing objects of type
 [CommonModel](classes_essentials_model_commonmodel.class), each with properties for each table column.    
 
 You will of course want to create your own classes with some business logic inside.
 This is done by extending the [Model](classes_essentials_model_model.class) class:
-```
+```php
 class MyData extends Model
 {
 	function GetTablename(){ return 'mytable'; }
 }
 ```
-Note that there's no need of defining the columns. Those are added to objects of type MyData when they
-are queried from the database. 
+Note that there's no need of defining the columns. Those are added to objects of type MyData when they are queried from the database.
