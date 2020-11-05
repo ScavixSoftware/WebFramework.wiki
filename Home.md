@@ -1,8 +1,10 @@
 
-We use these wiki pages to provide an API reference documentation.        
+We use these wiki pages to provide an API reference and some documentation.        
 For some more instructions you may want to have a look at the [other resources](https://github.com/ScavixSoftware/WebFramework#resources) we provide.        
 
-**Concepts explained**
+
+**Documentation**
+- [Quick start guide](wiki/QUICKSTART)
 - [Class loading](wiki/CLASSLOADING)
 - [Routing](wiki/ROUTING)
 - [Attribution](wiki/ATTRIBUTION)
