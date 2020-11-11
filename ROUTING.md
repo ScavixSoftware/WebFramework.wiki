@@ -23,4 +23,4 @@ class Home extends HtmlPage
 	}
 }
 ```
-Notice the DocComment? This is a feature called [Attribution](wiki/ATTRIBUTION) and it is used to easily parse arguments from the request to method arguments. WDF supports a set of attributes used for different purposes.
+Notice the DocComment? This is a feature called [Attribution](ATTRIBUTION) and it is used to easily parse arguments from the request to method arguments. WDF supports a set of attributes used for different purposes.
