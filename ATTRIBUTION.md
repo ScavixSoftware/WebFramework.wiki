@@ -85,7 +85,7 @@ When you navigate to the 'home' page, the `some-third-party-lib.js` from the `re
 RequestParamAttribute
 ---------------------
 This is used to pass request parameters to controller methods for easy use.
-```
+```php
 class MyController extends HtmlPage
 {
     /**
@@ -113,4 +113,5 @@ These types are supported:
 |array||An array of data. Note that there will be no filtering of the array entries!|
 |`object`|[in_object_storage](functions_essentials_session#in_object_storage)|Checks if the variable name is the name of an object in the ObjectStorage and if present, loads this object. Note that this will not use any user input!|
 |`file`||If there's an entry in the FILES variable with the RequestParam name, it will be returned|
+
 RequestParamAttribute uses a [CultureInfo](classes_essentials_localization_cultureinfo.class) object to parse some of the user input. This is automatically deteceted by [Localization::detectCulture](classes_essentials_localization_localization.class#detectculture). You may affect this detection by assigning a function (-name) to the variable `$CONFIG['requestparam']['ci_detection_func']`.
