@@ -30,6 +30,20 @@ This is done by extending the [Model](classes_essentials_model_model.class) clas
 class MyData extends Model
 {
 	function GetTablename(){ return 'mytable'; }
+
+	function CanBeRemoved()
+	{
+		return random_int(0,100)<50;
+	}
 }
 ```
-Note that there's no need of defining the columns. Those are added to objects of type MyData when they are queried from the database.
+Note that there's no need of defining the columns. Those are added to objects of type MyData when they are queried from the database. Just go ahead and use it:
+```php
+// dump all mydata assigned to account_id=1 created in the last 24 hours:
+foreach( MyData::Make()->eq('account_id',1)->youngerThan('created',24,'hour') as $md )
+{
+	log_debug("MyData [{$md->id}]",$md->AsArray());
+	if( $md->CanBeRemoved() )
+		$md->Delete();
+}
+```
