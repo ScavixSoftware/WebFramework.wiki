@@ -7,4 +7,5 @@ Each argument is in fact a subclass of the [WdfAttribute](classes_reflection_wdf
 Currently WDF supports these attributes, but you may extend for your own need:
 * [RequestParamAttribute](classes_reflection_requestparamattribute.class)
 * [PublicAttribute](classes_reflection_publicattribute.class)
-* [ResourceAttribute](wiki/classes_reflection_resourceattribute.class.md)
+* [ResourceAttribute](classes_reflection_resourceattribute.class)
+* [[Link Text|classes_reflection_resourceattribute.class]]
