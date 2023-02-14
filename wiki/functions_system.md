@@ -82,7 +82,7 @@ RewriteRule (.*) index.php?wdf_route=$1 [L,QSA]
 
 Definition: `public function system_parse_request_path()`
 
-Returns: `void`
+Returns: `array`
 
 ## <a id='6baa36d0635c020d03dc9ebbfd8cb6ea'/>system_instanciate_controller
 Instanciates the previously chosen controller	
@@ -142,9 +142,9 @@ Terminats the current run.
 Will be called from exception and error handlers. You may, call this directly, but we	
 recommend to throw an exception instead. See the WdfException class and it's Raise() method	
 for more about this.	
-Note: This function will call `die()`!
+Note: This function will call `system_exit()`!
 
-Definition: `public function system_die($reason, $additional_message)`
+Definition: `public function system_die($reason, $details_internal, $log_error=true)`
 
 Returns: `void`
 
@@ -152,7 +152,9 @@ Parameters:
 
  * `string $reason` The reason as human readable and hopefully understandable text
 
- * `string $additional_message` More details to be logged
+ * `string $details_internal` More details to be logged
+
+ * `bool $log_error` If true logs error to files, else just die
 
 ## <a id='33a10212c6522cbe2d22badf899a535b'/>register_hook_function
 Registers a function to be executed on a system hook.	
@@ -166,7 +168,7 @@ Parameters:
 
  * `int $type` Valid hook type (see the HOOK_* constants)
 
- * `string $handler_method` name of function to call
+ * `\Closure|string $handler_method` name of function to call
 
  * `bool $prepend` If true will prepend, else will append
 
@@ -251,7 +253,7 @@ to check which hooks have already been fired.
 
 Definition: `public function hook_already_fired($type)`
 
-Returns: `bool` true|false
+Returns: `bool` true|bool
 
 Parameters:
 
@@ -263,7 +265,7 @@ Checks if there's at least one handler registered for the hook
 
 Definition: `public function hook_bound($type)`
 
-Returns: `bool` true|false
+Returns: `bool` true|bool
 
 Parameters:
 
@@ -334,15 +336,15 @@ searches the $CLASS_PATH for the file that defines the class
 
 Definition: `public function __search_file_for_class($class_name, $extension, $classpath_limit=false)`
 
-Returns: <type>
+Returns: `mixed`
 
 Parameters:
 
- * `<type> $class_name` 
+ * `string $class_name` 
 
- * `<type> $extension` 
+ * `string $extension` 
 
- * `<type> $classpath_limit` 
+ * `mixed $classpath_limit` 
 
 ## <a id='af8e5160e49ee81364ef38c153ff2846'/>buildQuery
 Builds a request.	
@@ -492,7 +494,7 @@ Parameters:
 
  * `string $key` a key for the value
 
- * `string $value` the value to store
+ * `mixed $value` the value to store
 
  * `int $ttl` Time to life in seconds. -1 if it shall live forever
 
@@ -576,7 +578,7 @@ If the current request is an AJAX request, it returns info about the last 'norma
 
 Definition: `public function system_current_request($as_url=false)`
 
-Returns: `array` Array with (string)controller,(string)method,(array)get and (array)post
+Returns: `array|string` Array with (string)controller,(string)method,(array)get and (array)post
 
 Parameters:
 
@@ -712,7 +714,7 @@ Parameters:
 
  * `mixed $value` Value or array/object of values to be encoded
 
- * `array $encode_models_only` If true only properties of [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) objects are encoded
+ * `bool $encode_models_only` If true only properties of [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) objects are encoded
 
 ## <a id='71d253de5b9f6c4991f45630f90f7358'/>create_class_alias
 **INTERNAL** Called from the autoloader and used for backwards compatibility: This is needed for projects that do not yet use WDF with namespaces).	

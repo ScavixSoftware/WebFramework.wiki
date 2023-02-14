@@ -9,8 +9,10 @@
 	* [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1)
 	* [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d)
 	* [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef)
+	* [RateLimit](classes_base_ratelimit.class#wiki-5b70480fbb8adb69a265c5edad77341b)
 	* [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 	* [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34)
+	* [WdfClosure](classes_base_wdfclosure.class#wiki-e15012775882d0263bb80d5acb3a53b6)
 * **essentials\**
 	* **admin\**
 		* [SysAdmin](classes_essentials_admin_sysadmin.class#wiki-a0a02c22a8a05cda7b40dce67cd6e622)
@@ -49,6 +51,7 @@
 		* [SelectQuery](classes_essentials_model_selectquery.class#wiki-9e18b615a0b4c55cde1b831716ea4d85)
 		* [TableSchema](classes_essentials_model_tableschema.class#wiki-454811dd62c658e0dcdbf9c3f65d94e5)
 	* **resources\**
+		* [preserveComments](classes_essentials_resources_lesscompiler.class#wiki-5b65d1012256eaaeb1cf7b5f466048b8)
 		* [WdfResource](classes_essentials_resources_wdfresource.class#wiki-9bf47540f44ad4d0a9606152573e3329)
 	* **session\**
 		* [APCStore](classes_essentials_session_apcstore.class#wiki-d1c527887b14bcbb6b3d7e6ef7e19dce)
@@ -72,6 +75,7 @@
 		* [Anchor](classes_lib_controls_anchor.class#wiki-a34285645af2703a9501db6fc881e5df)
 		* [CanvasGauge](classes_lib_controls_canvasgauge.class#wiki-9d5505a1dda1013cc593556176e8b8ac)
 		* [ChartJS](classes_lib_controls_chartjs.class#wiki-be29b916d2f72262a795269b03b3476d)
+		* [ChartJS3](classes_lib_controls_chartjs3.class#wiki-f61ac9e96403dcb4a4fb6eb0db91edf9)
 		* [ContextMenu](classes_lib_controls_contextmenu.class#wiki-765b5c592d27653eb7102ee719640108)
 		* [Datamap](classes_lib_controls_datamap.class#wiki-4a8000fe260ebee35587382b33433852)
 		* **form\**
@@ -85,15 +89,19 @@
 			* [PasswordInput](classes_lib_controls_form_passwordinput.class#wiki-9ddb6c49bc47d6412aed87762fecaf16)
 			* [RadioButton](classes_lib_controls_form_radiobutton.class#wiki-ccf0503df958552a245a3593e1063cd8)
 			* [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff)
+			* [Select2](classes_lib_controls_form_select2.class#wiki-b07d35fe7bfcd47ab069247c6fd0f900)
 			* [SubmitButton](classes_lib_controls_form_submitbutton.class#wiki-103a6245152f9c38b7a8a7129cea7b70)
 			* [TextArea](classes_lib_controls_form_textarea.class#wiki-24f61a4979dc619f0818897243ddb6c6)
 			* [TextInput](classes_lib_controls_form_textinput.class#wiki-c852755f85e80bfa21ab754f8dde93dc)
+			* [Toggle](classes_lib_controls_form_toggle.class#wiki-a8875bbe4272c0bdd786cfaaedf77921)
 		* [HtmlList](classes_lib_controls_htmllist.class#wiki-cb19244647ef7f3a4ed7126fb13976dd)
 		* [HtmlListItem](classes_lib_controls_htmllistitem.class#wiki-eea26cdf854c66227292ada8c942673e)
 		* [Image](classes_lib_controls_image.class#wiki-be53a0541a6d36f6ecb879fa2c584b08)
 		* [ImageButton](classes_lib_controls_imagebutton.class#wiki-093cf7039fabbbd9a9506dc26395c739)
 		* [ImageLink](classes_lib_controls_imagelink.class#wiki-c40f926ec9d29fb3e38f11c21602aea6)
 		* [LeafLet](classes_lib_controls_leaflet.class#wiki-2e28bd90d2723f1554bf19d42895119c)
+		* **listing\**
+			* [WdfListing](classes_lib_controls_listing_wdflisting.class#wiki-b37a553739f081e48b2eedc9daebc344)
 		* **locale\**
 			* [CurrencyFormatSelect](classes_lib_controls_locale_currencyformatselect.class#wiki-896b77430c88bb30f6e13243b2ab777e)
 			* [CurrencySelect](classes_lib_controls_locale_currencyselect.class#wiki-61082e690caaa824e0a89c2a1e0e7d4d)
@@ -110,6 +118,7 @@
 			* [CellFormat](classes_lib_controls_table_cellformat.class#wiki-04d2866056c84b2899a936a29913cd97)
 			* [ColGroup](classes_lib_controls_table_colgroup.class#wiki-8a52afac54d5704a4730e32189314fcf)
 			* [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8)
+			* [ExcelCulture](classes_lib_controls_table_excelculture.class#wiki-d02c91a5f0dca5ed53c103c41ee9cabc)
 			* [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141)
 			* [TBody](classes_lib_controls_table_tbody.class#wiki-c6fe630084a297e2eaea2c1fbcb8dbd7)
 			* [Td](classes_lib_controls_table_td.class#wiki-7205636bb6ee2cc464c30ce1cda43caa)
@@ -170,8 +179,12 @@
 		* [CliLogger](classes_modules_cli_clilogger.class#wiki-525c498bf7d7de14e8998904a8f2df6f)
 	* **curlwrapper\**
 		* [WebRequest](classes_modules_curlwrapper_webrequest.class#wiki-34e0aa17801748720591aab9d3cb05ad)
-	* **invoices\**
-		* [InvoicePdf](classes_modules_invoices_invoicepdf.class#wiki-85e9351d4f95619a38bf60c8ec41304b)
+	* **globalcache**
+		* [WdfYacWrapper](classes_modules_globalcache#wiki-ff62743ffc7d8ad61e36245ee14feef6)
+		* [WdfFileCacheWrapper](classes_modules_globalcache#wiki-a7de3be95c4ee7a816fb3971513fad54)
+	* **oauth\**
+		* [OAuthHandler](classes_modules_oauth_oauthhandler.class#wiki-fff93f999631161f407e728af11bb7b5)
+		* [OAuthStorageModel](classes_modules_oauth_oauthstoragemodel.class#wiki-b4a5d5614044bb6c90dc91064a1469c4)
 	* **payment\**
 		* [Gate2Shop](classes_modules_payment_gate2shop.class#wiki-9108b16eb29d91556814735f87bd5dc5)
 		* [IShopOrder](classes_modules_payment_ishoporder.class#wiki-1c67f96d00c3c22f1ab9002cd0e3acbb)
@@ -183,9 +196,6 @@
 	* **timeframe**
 		* [ITimeframeDataobject](classes_modules_timeframe#wiki-ad1992e63a37a9f052f7cec547cd2336)
 		* [TimeFrame](classes_modules_timeframe#wiki-a5f6bfb6f39e73820f2b44cb62d21e7e)
-	* **zend\**
-		* **pdf\**
-			* [PdfDocument](classes_modules_zend_pdf_pdfdocument.class#wiki-0656c83bb41fda09a1c0333e522555f4)
 * **reflection\**
 	* [ExternalResourceAttribute](classes_reflection_externalresourceattribute.class#wiki-9c68ca134c75696770a5746136b31e98)
 	* [PhpDocComment](classes_reflection_phpdoccomment.class#wiki-06804e334eb25ba1e0d3ff0a6ca1df0d)
@@ -206,6 +216,10 @@
 * **tasks\**
 	* [CheckTask](classes_tasks_checktask.class#wiki-335a4910470724f22ce78b607eb3def6)
 	* [ClearTask](classes_tasks_cleartask.class#wiki-14d78d7d68506007b79b95ed04179b1d)
+	* [CreateTask](classes_tasks_createtask.class#wiki-95b36dfec3b87262059d181f411e640a)
 	* [DbTask](classes_tasks_dbtask.class#wiki-4c8249d414aaa7948dac662c07046a84)
+	* [PdfPrintTask](classes_tasks_pdfprinttask.class#wiki-51ba2c181002cd003d3069df2fe7fd72)
 	* [Task](classes_tasks_task.class#wiki-eaeb30f9f18e0c50b178676f3eaef45f)
+	* [TaskPool](classes_tasks_taskpool.class#wiki-1edd7ff0e169f624c7b426747f7349b2)
+	* [WdfCronTask](classes_tasks_wdfcrontask.class#wiki-db5657f7773a96263cbca68b6b1bfb2d)
 	* [WdfTaskModel](classes_tasks_wdftaskmodel.class#wiki-98c9fd5f80f7e61f4293046ae1a7747d)

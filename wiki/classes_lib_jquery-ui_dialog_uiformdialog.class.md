@@ -13,7 +13,7 @@ Sets the text for the Cancel button.
 
 Definition: `public function setCancelText($text)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -24,7 +24,7 @@ Sets the text for the OK button.
 
 Definition: `public function setOkText($text)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 

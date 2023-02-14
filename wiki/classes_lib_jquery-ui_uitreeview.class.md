@@ -22,18 +22,18 @@ Returns: [uiTreeNode](classes_lib_jquery-ui_uitreeview.class#wiki-3a2ddc0bb267df
 
 Parameters:
 
- * `type $text` Label of the node
+ * `string $text` Label of the node
 
- * `type $class` Optional css class
+ * `string $class` Optional css class
 
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
 **OVERRIDE** [uiControl::PreRender](classes_lib_jquery-ui_uicontrol.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($url=false, $nodeSelected=false)`
+
+Definition: `public function __construct($url=false, $nodeSelected=false)`
 
 Returns: NOT DOCUMENTED
 
@@ -66,10 +66,10 @@ Parameters:
 
  * `string $text` Subnode label text
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 No need to call this manually, use [uiTreeView::AddRootNode](classes_lib_jquery-ui_uitreeview.class#wiki-2883f519a4af4a2339b7ce8230b1d2cd)() instead.
 
-Definition: `public function __initialize($text)`
+Definition: `public function __construct($text)`
 
 Returns: NOT DOCUMENTED
 

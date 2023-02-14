@@ -12,7 +12,7 @@ Get/Set configuration.
 
 Definition: `public function conf($name, $value=null)`
 
-Returns: `$this` If value is given, return $this, else returns the data for 'key'
+Returns: `mixed` If value is given, return $this, else returns the data for 'key'
 
 Parameters:
 
@@ -29,7 +29,7 @@ Sets the color for a country.
 
 Definition: `public function setColor($country_code, $color, $tooltip=false)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -44,11 +44,11 @@ Sets a color range for the datamap.
 
 Definition: `public function setColorRange(ColorRange $range)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
- * `ColorRange $range` The [ColorRange](classes_base_color.class#wiki-c1373e6c3abababd7635ddd76be0db2c)
+ * `\ScavixWDF\Base\Color\ColorRange $range` The [ColorRange](classes_base_color.class#wiki-c1373e6c3abababd7635ddd76be0db2c)
 
 ### <a id='d8d86578aa4d5afff64c0b98a9a7bb8f'/>setValue
 Sets the value for a country.	
@@ -56,7 +56,7 @@ Note: This can only be used if a color range has been set with [Datamap::setColo
 
 Definition: `public function setValue($country_code, $value, $tooltip=false)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 

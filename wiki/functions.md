@@ -21,6 +21,7 @@
 
 
 * [browserDetails](functions_modules_browser#wiki-6fce2118f1b23077e9b169d0d448e598)
+* [browser_init](functions_modules_browser#wiki-b565a0a16768988bbedc8e8284d63f69)
 * [browser_is](functions_modules_browser#wiki-19dec163628d272eba439e6a6f634c17)
 * [buildQuery](functions_system#wiki-af8e5160e49ee81364ef38c153ff2846)
 
@@ -43,7 +44,7 @@
 * [cfg_set](functions_system_functions#wiki-427690182c0c7e6b1c960af62fd1d113)
 * [cfg_setd](functions_system_functions#wiki-0808b8f9b5bb27e7b2d80554b4fdfe90)
 * [checkForExistingLanguage](functions_essentials_translation#wiki-b631934b6edb1ce69cae1b7df8bdb670)
-* [check_vat_number](functions_modules_invoices#wiki-e9b6407f1f951dd31f83398a3dac1122)
+* [check_vat_number](functions_modules_payment#wiki-e9b6407f1f951dd31f83398a3dac1122)
 * [classpath_add](functions_system_functions#wiki-6bf7b3c3e3fb22c853643abdeace6bae)
 * [clear_less_cache](functions_essentials_resources#wiki-6424029b75a779174cae53d8fae4b11b)
 * [clear_trans_data](functions_essentials_translation#wiki-f3a5bb66414efca1b82156881897f11c)
@@ -52,6 +53,9 @@
 * [cli_init](functions_modules_cli#wiki-c4ef79ca6acaa2be7f30036fc82e76eb)
 * [cli_run_script](functions_modules_cli#wiki-1d07e1b4595657ad7d99807eb2be7f49)
 * [cli_run_taskprocessor](functions_modules_cli#wiki-267776993e9b6c0edac67ab0cb545346)
+* [compile](functions_essentials_resources_lesscompiler.class#wiki-03638f60b1ca9b72e82ca23e29daf48c)
+* [compileFile](functions_essentials_resources_lesscompiler.class#wiki-53d2822beb18b901d8421b5007320f3b)
+* [compile_less_code](functions_essentials_resources#wiki-2e0427efadc95bb6897ac5ede278a7c3)
 * [constant_from_name](functions_system#wiki-d35de90916f0b503672b0f46b6807a2d)
 * [contains](functions_system_functions#wiki-857af22f119fefbfa24769ed2ad6d5e7)
 * [create_class_alias](functions_system#wiki-71d253de5b9f6c4991f45630f90f7358)
@@ -71,6 +75,7 @@
 
 * [default_string](functions_essentials_translation#wiki-41042607c869800412b9434d71e3d247)
 * [delete_object](functions_essentials_session#wiki-024767cfb4b74c2b68f4d254252b1ab7)
+* [detectEnvironment](functions_system_functions#wiki-0224c2774dbce84ac086c7cbcf99fad1)
 * [detectUTF8](functions_system#wiki-6d6c48880e666162eae0cbce56186d0b)
 * [detect_language](functions_essentials_translation#wiki-2d91a8fedc4c2b4540f6c436d35e7d53)
 * [downloadData](functions_modules_curlwrapper#wiki-35d8ac73370165e4aebb234249c44828)
@@ -98,30 +103,30 @@
 * [generatePW](functions_system#wiki-6cfbfa9339b58c6c7b53e8477cfb114f)
 * [generate_session_id](functions_essentials_session#wiki-8a0601522693756d2b3b82535226fe19)
 * [geoip_init](functions_modules_geoip#wiki-5fe481fc464e6484dc8418534e928f27)
+* [get](functions_essentials_resources_lesscompiler.class#wiki-b5eda0a74558a342cf659187f06f746f)
 * [getallheaders](functions_system_functions#wiki-482bb137c6ee3233864e9cf3fb44a28b)
 * [getAppVersion](functions_system_functions#wiki-b13c5c418c9aae36ad0b4b2a7cb99e87)
 * [getAvailableLanguages](functions_essentials_translation#wiki-ffa926db127884e62432920972f6d9d9)
 * [getEnvironment](functions_system_functions#wiki-8a055dfb757976ee73d382786d6e3964)
 * [getJsString](functions_essentials_translation#wiki-757be5336a89adec8040b399cac90773)
+* [getRegisteredVariable](functions_essentials_resources_lesscompiler.class#wiki-2ffd33aac63ffe3bb8d5f0cbd4e6809f)
 * [getString](functions_essentials_translation#wiki-6dcf13197d7a5901a5ad213f34001fe4)
 * [getStringLang](functions_essentials_translation#wiki-ff6bf725a6c40b552333fdaa49168a6b)
 * [getStringOrig](functions_essentials_translation#wiki-e8d4bc98f104737fc428b4d84a28beac)
 * [get_class_simple](functions_system_functions#wiki-89c0de762a82dc1730865fc7905c6c0a)
-* [get_coordinates_by_ip](functions_modules_geoip#wiki-3dfae228121c07c690a6d88606fa6cf0)
-* [get_countrycode_by_ip](functions_modules_geoip#wiki-b30631eb54d12c15e5590c77c736ebab)
-* [get_countryname_by_ip](functions_modules_geoip#wiki-64df3c5ec742149f69e3dbcee6b7e466)
-* [get_geo_location_by_ip](functions_modules_geoip#wiki-95be3967900bb87f1bca2c8849738ab1)
-* [get_geo_region](functions_modules_geoip#wiki-109980487e459bc9bb08a24fab77a145)
+* [get_coordinates_by_ip](functions_modules_ip2location#wiki-3dfae228121c07c690a6d88606fa6cf0)
+* [get_countrycode_by_ip](functions_modules_ip2location#wiki-b30631eb54d12c15e5590c77c736ebab)
+* [get_countryname_by_ip](functions_modules_ip2location#wiki-64df3c5ec742149f69e3dbcee6b7e466)
+* [get_geo_location_by_ip](functions_modules_ip2location#wiki-95be3967900bb87f1bca2c8849738ab1)
+* [get_geo_region](functions_modules_ip2location#wiki-109980487e459bc9bb08a24fab77a145)
 * [get_ip_address](functions_system_functions#wiki-43e4c2692824fa52bd947ac89f7a0708)
 * [get_requested_file](functions_system_functions#wiki-8173ec90acce4a4a81a1fde86f76556e)
-* [get_timezone_by_ip](functions_modules_geoip#wiki-e8f284168ff2a00c593ee680f420a737)
-* [globalcache_cleanupkey](functions_modules_globalcache#wiki-2a441819fff75b3ff500afc48aea26ca)
+* [get_timezone_by_ip](functions_modules_ip2location#wiki-e8f284168ff2a00c593ee680f420a737)
 * [globalcache_clear](functions_modules_globalcache#wiki-edae67bc428bbd3195313de28d69d234)
 * [globalcache_delete](functions_modules_globalcache#wiki-493f117e0a1b7b2256a9849ced073b3a)
 * [globalcache_get](functions_modules_globalcache#wiki-e03f3e905e698e9dbc6645a45afcbcd1)
 * [globalcache_info](functions_modules_globalcache#wiki-152f06e3eb3925909bf21fbf91bf8134)
 * [globalcache_init](functions_modules_globalcache#wiki-ab823ad50ef9b4b7f1e325b42dfbd195)
-* [globalcache_initialize](functions_modules_globalcache#wiki-d6d04d23c263e9c2b28a38fe1b4a95fa)
 * [globalcache_list_keys](functions_modules_globalcache#wiki-5ab129c8e28454d418a5f32f4c3b7d79)
 * [globalcache_set](functions_modules_globalcache#wiki-0eb3e5cfe13721d191b40cd231e3687e)
 * [global_error_handler](functions_essentials_logging#wiki-fdfdfb42848b63404acbc98cdebfd99f)
@@ -142,6 +147,7 @@
 * [idn_to_utf8](functions_system_functions#wiki-671195479231d617a0c1dbf7add5ca45)
 * [ifavail](functions_system_functions#wiki-1a8686091133e72ae6bfdc7284ac4e74)
 * [ifnull](functions_system_functions#wiki-d630b26d96d94df85186b21e7c619dd9)
+* [injectVariables](functions_essentials_resources_lesscompiler.class#wiki-6896ff77982119025da3d37d87fcf74a)
 * [internal_getAllCultureCodes](functions_essentials_localization_cultureinfo.inc#wiki-fb0e27da1a6bf0f4de109e1b99a9787c)
 * [internal_getAllCurrencyCodes](functions_essentials_localization_cultureinfo.inc#wiki-94bd2ab388bf6b4ca24396ce30383809)
 * [internal_getAllLanguageCodes](functions_essentials_localization_cultureinfo.inc#wiki-66a04b211bf526171d210b4555118126)
@@ -153,10 +159,8 @@
 * [internal_getLanguage](functions_essentials_localization_cultureinfo.inc#wiki-a47d913e407e298fa3103a93b17ba844)
 * [internal_getRegion](functions_essentials_localization_cultureinfo.inc#wiki-e601136b31f2da1f15a5fdef9e694139)
 * [internal_getRegionsForLanguage](functions_essentials_localization_cultureinfo.inc#wiki-7bf8939ed6392ff4338e4f3befe035d0)
-* [invoiceStandardLogo](functions_modules_invoices#wiki-c5f4f5743a52a93a8af39a2d67b1aaeb)
-* [invoices_check_requirements](functions_modules_invoices#wiki-b848a472a21881107fb40f45230d1fc0)
-* [invoices_init](functions_modules_invoices#wiki-06916d62c1840d535c65742501246ef0)
 * [in_object_storage](functions_essentials_session#wiki-433a6a5eb67b0bd03de1d37df855f9e7)
+* [ip2location_init](functions_modules_ip2location#wiki-0b05504c691fec5ae07172382ed6ea52)
 * [isBeta](functions_system_functions#wiki-56f91fe47d90b5453d4172d857d38d86)
 * [isDev](functions_system_functions#wiki-93703f4e5c83076f5762cbc99e252409)
 * [isDevOrBeta](functions_system_functions#wiki-e18e59a0375f0d6fd05dd26930209801)
@@ -180,6 +184,11 @@
 * [is_mail](functions_modules_mail#wiki-e48c02f28df9b7e1c3ac4f3dc2d3367a)
 * [is_valid_hook_type](functions_system#wiki-b02e800815adca2b46d11edc2677be6e)
 
+## J
+
+
+* [jsonSerialize](functions_essentials_resources_lesscompiler.class#wiki-0fca5899e83d21ce7af7b697220d4e15)
+
 ## L
 
 
@@ -192,6 +201,7 @@
 * [logging_init](functions_essentials_logging#wiki-1197b68f17dd2e361bc045f88f752424)
 * [logging_mem_ok](functions_essentials_logging#wiki-569116819fae5e7c6cc2d615ef12099e)
 * [logging_remove_category](functions_essentials_logging#wiki-6e6f4e9deeab27382bca1ffddc96a6b5)
+* [logging_remove_logger](functions_essentials_logging#wiki-856ef43e1f2581f98c81f887b2beef16)
 * [logging_render_var](functions_essentials_logging#wiki-3a6f2dd17832f2ad79d7707b2f892481)
 * [logging_set_level](functions_essentials_logging#wiki-449c3de112a5b3bd69eeaf0c442202d0)
 * [logging_set_user](functions_essentials_logging#wiki-c1556ff77ccbd30fc181a638efdb48ed)
@@ -233,7 +243,6 @@
 * [model_run_script](functions_essentials_model#wiki-b40ed577299a0d3ad7736baf1a4b81f2)
 * [model_store](functions_essentials_model#wiki-f08939fffeb6f3554aa519de2640b1b8)
 * [model_update_db](functions_essentials_model#wiki-79c12b6a4cf68be77776c46f9987b6aa)
-* [mod_phpexcel_init](functions_modules_mod_phpexcel#wiki-086336fdf7c01950a12c614527744ba0)
 
 ## N
 
@@ -245,15 +254,15 @@
 ## O
 
 
-* [oauth_load](functions_modules_oauth_php#wiki-3a37e9b167f70770f11971c6ee707e00)
+* [oauth_add_config](functions_modules_oauth#wiki-8051c1ac1543b8add99f63d503d53e81)
+* [oauth_authorize](functions_modules_oauth#wiki-637e79618ac7aeaab3307f8894e4c5fa)
+* [oauth_init](functions_modules_oauth#wiki-312e25e21892474c9a0dbd85446c134a)
 
 ## P
 
 
 * [payment_init](functions_modules_payment#wiki-1c11fd1b6c734495cc51e412807f5d1b)
 * [payment_list_providers](functions_modules_payment#wiki-b0256f2f3e592d1394d2fb40f7468df0)
-* [pear_init](functions_modules_pear#wiki-0844802c199a96439f929a29821324ae)
-* [pear_load](functions_modules_pear#wiki-c8fa195cdb40479d83b496b718578721)
 * [prepend_resource_dir](functions_system_functions#wiki-16ef34e734df183b14a3fb48495f79dd)
 * [prepend_wdfresource_dir](functions_system_functions#wiki-134fa633533c38ccefb9cd7a50a149ec)
 
@@ -291,6 +300,7 @@
 * [session_serialize](functions_essentials_session#wiki-5714949caf7cff7c969af06eba7067b8)
 * [session_unserialize](functions_essentials_session#wiki-98c2c8d64f48b58d59c07b4b0ff282e1)
 * [session_update](functions_essentials_session#wiki-2dd8b3aff25f034e23b7cf6fc3b6c344)
+* [set](functions_essentials_resources_lesscompiler.class#wiki-cdaeeeba9b4a4c5ebf042c0215a7bb0e)
 * [setAppVersion](functions_system_functions#wiki-13a11e6967ef07eee3e1db7077f4e6ed)
 * [setDownloadProxy](functions_modules_curlwrapper#wiki-6f3f11d419cb96213153413a13b4eee2)
 * [setEnvironment](functions_system_functions#wiki-3a8532c417e947aa27c0e52b51b3632a)
@@ -320,6 +330,7 @@
 * [system_get_lock](functions_system#wiki-e34702ee0d2fb7ae4dbcb483dda83198)
 * [system_glob](functions_system_functions#wiki-027dbd52a478a18bb3db0433b4d39f51)
 * [system_glob_rec](functions_system_functions#wiki-3296f1e8f9ad18481b6c15dc1df23196)
+* [system_guess_mime](functions_system_functions#wiki-08d5a91f262d6d51278e2cfe4e27e3d5)
 * [system_init](functions_system#wiki-dcc54ce1364334e3fbb9ae818cfd1fdd)
 * [system_instanciate_controller](functions_system#wiki-6baa36d0635c020d03dc9ebbfd8cb6ea)
 * [system_invoke_request](functions_system#wiki-e3ab7e8991e1904a86e9edcd493a5555)
@@ -327,6 +338,7 @@
 * [system_is_module_loaded](functions_system#wiki-484787b6bc01d10e350ba132bc9ce3d7)
 * [system_load_module](functions_system#wiki-193c92d134db86dc39a593e916e8b5d4)
 * [system_method_exists](functions_system#wiki-00c29f888d86ab3ae10b01caf4bfa5fb)
+* [system_mime_map](functions_system_functions#wiki-bf0c70a9034faad5ba3d8cb9da7a8755)
 * [system_mime_to_extension](functions_system_functions#wiki-11d673dc74c89150adce64f7b63e3d2d)
 * [system_parse_request_path](functions_system#wiki-114a6bf6a7598e4d6d42f9649246eee2)
 * [system_process_running](functions_system#wiki-1f5d459517a87d8d97595992aa50f869)
@@ -359,21 +371,10 @@
 * [unicode_cleanup_rtl](functions_system_functions#wiki-fcae6c7df275893374d95713fa7fbf3b)
 * [uniord](functions_system_functions#wiki-8cb5a07b68f402b4c4adb30b17fc8dca)
 * [unserializer_active](functions_essentials_session#wiki-161cc0a3722a5596f973aa5e2efc6658)
+* [updateAppNC](functions_system_functions#wiki-dac9a4092ad8d4b7c3aa459ed5243498)
 * [urlScheme](functions_system_functions#wiki-40a81e6c9ec3ddd61afa67438a4c9ffc)
 * [use_minified_file](functions_modules_minify#wiki-6baae0fe8b569142108f6cb0d9bced3e)
 * [utf8_clean](functions_system_functions#wiki-d05271ddd0de3b38e2d9fe220bd8e5b0)
-
-## W
-
-
-* [writePdfToFile](functions_modules_invoices#wiki-6bb10f71c5f3fbf554204117cf8b9b75)
-
-## Z
-
-
-* [zend_font_path](functions_modules_zend#wiki-6b27b32c469bff437b9ed3d2dea6378b)
-* [zend_init](functions_modules_zend#wiki-f4d8b25e25360cbeee5fa0dd156e6f21)
-* [zend_load](functions_modules_zend#wiki-99125102a8dde561fb33672c2b79841e)
 
 ## _
 

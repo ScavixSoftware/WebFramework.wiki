@@ -31,7 +31,7 @@ Get a database connection.
 
 Definition: `public function model_datasource($name)`
 
-Returns: [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) The database connection
+Returns: `DataSource|null` The database connection
 
 Parameters:
 

@@ -13,7 +13,7 @@ Adds an item to the list.
 
 Definition: `public function AddItem($content, $id)`
 
-Returns: [HtmlListItem](classes_lib_controls_htmllistitem.class#wiki-eea26cdf854c66227292ada8c942673e) Created item or null if `is_empty($content)`
+Returns: `static|null` Created item or null if `is_empty($content)`
 
 Parameters:
 
@@ -21,10 +21,10 @@ Parameters:
 
  * `string $id` Optional id for the created item
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($id, $listType)`
+
+Definition: `public function __construct($id, $listType)`
 
 Returns: NOT DOCUMENTED
 

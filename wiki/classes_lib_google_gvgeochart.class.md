@@ -20,6 +20,5 @@ See https://developers.google.com/chart/interactive/docs/gallery
 **SHORTCUT** [GoogleVisualization::opt](classes_lib_google_googlevisualization.class#wiki-4d29ea5f748c4cfda37434ce76a5e788)('region',$region)	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-**OVERRIDE** [GoogleVisualization::__initialize](classes_lib_google_googlevisualization.class#wiki-e73fd58146475678530a4e335d7f34fe)	
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
+**OVERRIDE** [GoogleVisualization::__construct](classes_lib_google_googlevisualization.class#wiki-48e31d49def4afe92573021e6198bcc5)	

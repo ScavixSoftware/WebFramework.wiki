@@ -17,27 +17,27 @@ Returns: `void`
 
 Parameters:
 
- * `TableSchema $objSchema` Tableschema as specified by the Model
+ * `\ScavixWDF\Model\TableSchema $objSchema` Tableschema as specified by the Model
 
 ### <a id='0f17c40442ba8ad62ee0851bfdfcf692'/>getDeleteStatement
 Creates a valid statement to delete the given model from the database.
 
 Definition: `public function getDeleteStatement($model, $args)`
 
-Returns: `string` SQL statement with argument placeholders to identify $model (see $args)
+Returns: `bool|\ScavixWDF\Model\ResultSet` SQL statement with argument placeholders to identify $model (see $args)
 
 Parameters:
 
- * `Model $model` Model to delete
+ * `\ScavixWDF\Model\Model $model` Model to delete
 
- * `type $args` <b>OUT:</b>The values extracted from $model to uniquely identify it (the primary key values)
+ * `array $args` <b>OUT:</b>The values extracted from $model to uniquely identify it (the primary key values)
 
 ### <a id='ec0e482cd85d3fddadeb6e47ccfe8bdb'/>getPagedStatement
 Create a pages statement from an unpaged one.
 
 Definition: `public function getPagedStatement($sql, $page, $items_per_page)`
 
-Returns: `string` Paged SQL statement
+Returns: `\ScavixWDF\Model\ResultSet` Paged SQL statement
 
 Parameters:
 
@@ -69,7 +69,7 @@ Returns: `string` SQL statement with argument placeholders for all change column
 
 Parameters:
 
- * `Model $model` The model to store
+ * `\ScavixWDF\Model\Model $model` The model to store
 
  * `array $args` <b>OUT:</b>The values extracted from $model that have changed wince last save (or all if new object)
 
@@ -80,7 +80,7 @@ Returns the schema of a table.
 
 Definition: `public function getTableSchema($tablename)`
 
-Returns: [TableSchema](classes_essentials_model_tableschema.class#wiki-454811dd62c658e0dcdbf9c3f65d94e5) The tables schema
+Returns: `\ScavixWDF\Model\TableSchema` The tables schema
 
 Parameters:
 
@@ -95,9 +95,9 @@ Returns: `void`
 
 Parameters:
 
- * `DataSource $datasource` The datasource object using this driver (it is called $this over there)
+ * `\ScavixWDF\Model\DataSource $datasource` The datasource object using this driver (it is called $this over there)
 
- * `PDOPdoLayer $pdo` The PDo database connection
+ * `\ScavixWDF\Model\PdoLayer $pdo` The PDO database connection
 
 ### <a id='601eb54e0822f33cf67b885855a34e19'/>listColumns
 Returns a list of all column names in a table.

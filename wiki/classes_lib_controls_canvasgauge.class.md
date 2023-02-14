@@ -8,4 +8,4 @@ Wrapper for canvas-gauges.com
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='4d29ea5f748c4cfda37434ce76a5e788'/>opt
-**SHORTCUT** [Control::setData](classes_base_control.class#wiki-8feaa50ca223fd78d6e50b2649d94ddc)	
+**SHORTCUT** [Control::data](classes_base_control.class#wiki-8d777f385d3dfec8815d20f7496026dc)	

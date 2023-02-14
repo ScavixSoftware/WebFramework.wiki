@@ -13,7 +13,7 @@ Creates javascript code to redirect elsewhere on button click.
 
 Definition: `public function LinkTo($controller, $method, $data)`
 
-Returns: [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cbf907dbf1dc9293) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -24,17 +24,8 @@ Parameters:
  * `array|string $data` Optional data to be passed
 
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
+**DEPRECATED** Use [uiButton::Textual](classes_lib_jquery-ui_uibutton.class#wiki-a2fb9a703d274288448da0270a1eeb1a) instead	
 Overrides [Control::Make](classes_base_control.class#wiki-529a05ca6c1263aab080ec4f20754411) with own logic.
-
-Definition: `public static function Make($label, $onclick=false)`
-
-Returns: [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cbf907dbf1dc9293) The new button
-
-Parameters:
-
- * `string $label` Label
-
- * `string $onclick` OnClick JS code
 
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
 **OVERRIDE** [uiControl::PreRender](classes_lib_jquery-ui_uicontrol.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
@@ -45,16 +36,29 @@ Sets the [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cb
 
 Definition: `public function setIcon($icon)`
 
-Returns: [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cbf907dbf1dc9293) `$this`
+Returns: `static`
 
 Parameters:
 
  * `string $icon` Valid [uiControl::Icon](classes_lib_jquery-ui_uicontrol.class#wiki-817434295a673aed431435658b65d9a7)
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='a2fb9a703d274288448da0270a1eeb1a'/>Textual
+Button creation shortcut
 
-Definition: `public function __initialize($text, $icon=false)`
+Definition: `public static function Textual($label, $onclick=false)`
+
+Returns: [uiButton](classes_lib_jquery-ui_uibutton.class#wiki-5e904064988fda78cbf907dbf1dc9293) The new button
+
+Parameters:
+
+ * `string $label` Label
+
+ * `string $onclick` OnClick JS code
+
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
+
+
+Definition: `public function __construct($text, $icon=false)`
 
 Returns: NOT DOCUMENTED
 

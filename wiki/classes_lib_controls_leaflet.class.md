@@ -12,9 +12,9 @@ Wraped as control to allow to inherit from this class and add code for AJAX hand
 Adds an address to the map.	
 Will use geolocation API to resolve the address to a marker.
 
-Definition: `public function AddAddress($address, $title=false)`
+Definition: `public function AddAddress($address, $title=false, $report_back_url=false)`
 
-Returns: [LeafLet](classes_lib_controls_leaflet.class#wiki-2e28bd90d2723f1554bf19d42895119c)
+Returns: `static`
 
 Parameters:
 
@@ -22,12 +22,14 @@ Parameters:
 
  * `string $title` An optional title
 
+ * `bool|string $report_back_url` URL to post detection results to (from Javascript) or false to disable
+
 ### <a id='a986597b4a2b6265ca5c6b7f1e183995'/>AddMarker
 Adds a marker to the map.
 
 Definition: `public function AddMarker($lat, $lng, $options)`
 
-Returns: [LeafLet](classes_lib_controls_leaflet.class#wiki-2e28bd90d2723f1554bf19d42895119c)
+Returns: `static`
 
 Parameters:
 
@@ -42,7 +44,7 @@ Shortcut for a named marker.
 
 Definition: `public function AddMarkerTitled($lat, $lng, $title, $options)`
 
-Returns: [LeafLet](classes_lib_controls_leaflet.class#wiki-2e28bd90d2723f1554bf19d42895119c)
+Returns: `static`
 
 Parameters:
 
@@ -59,7 +61,7 @@ Add a polygon.
 
 Definition: `public function AddPolygon($color, $points)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -103,7 +105,7 @@ En-/Disables auto zooming.
 
 Definition: `public function setAutoZoom($on)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -114,7 +116,7 @@ Sets the maps center point.
 
 Definition: `public function setCenterPoint($lat, $lng)`
 
-Returns: `mixed`
+Returns: `static`
 
 Parameters:
 
@@ -127,7 +129,7 @@ Sets the tile provider.
 
 Definition: `public function setTileProvider($name)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -142,7 +144,7 @@ Disables UI controls.
 
 Definition: `public function setUiDisabled($disabled=false)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -153,7 +155,7 @@ Sets the maps zoom level.
 
 Definition: `public function setZoom($zoomlevel)`
 
-Returns: `mixed`
+Returns: `static`
 
 Parameters:
 

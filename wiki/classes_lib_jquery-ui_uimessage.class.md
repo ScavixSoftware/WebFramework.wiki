@@ -13,7 +13,7 @@ Adds a line to the message.
 
 Definition: `public function addLine($message, $icon)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -26,7 +26,7 @@ Adds lines to the message.
 
 Definition: `public function addLines($messages, $icon)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -45,9 +45,9 @@ Parameters:
 ### <a id='902b0d55fddef6f8d651fe1035b7d4bd'/>Error
 Creates a new uiMessage as error.
 
-Definition: `public static function Error($message, $closeable=true)`
+Definition: `public static function Error($message, $closeable=true, $autoclose=false)`
 
-Returns: [uiMessage](classes_lib_jquery-ui_uimessage.class#wiki-873291e6817e3557d273bfb3454715cc) A new uiMessage
+Returns: `static` A new uiMessage
 
 Parameters:
 
@@ -55,12 +55,14 @@ Parameters:
 
  * `bool $closeable` Display close button true|false
 
+ * `bool|int $autoclose` If int, represents the number of seconds until autoclose. If True will be 10 seconds, if false autoclose is disabled.
+
 ### <a id='d11c7e9c409c6ca80008c5dd01d44d1e'/>Hint
 Creates a new uiMessage as hint.
 
-Definition: `public static function Hint($message, $closeable=true)`
+Definition: `public static function Hint($message, $closeable=true, $autoclose=false)`
 
-Returns: [uiMessage](classes_lib_jquery-ui_uimessage.class#wiki-873291e6817e3557d273bfb3454715cc) A new uiMessage
+Returns: `static` A new uiMessage
 
 Parameters:
 
@@ -68,12 +70,14 @@ Parameters:
 
  * `bool $closeable` Display close button true|false
 
+ * `bool|int $autoclose` If int, represents the number of seconds until autoclose. If True will be 10 seconds, if false autoclose is disabled.
+
 ### <a id='3f5279fdb6fd8f17a2efc14b5dea071a'/>prependLine
 Prepends a line to the message.
 
 Definition: `public function prependLine($message, $icon)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 

@@ -7,6 +7,8 @@ for some theory
 
 **Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
 
+**Subclasses**: [ExcelCulture](classes_lib_controls_table_excelculture.class#wiki-d02c91a5f0dca5ed53c103c41ee9cabc)
+
 ### <a id='a28ab681a2b25cddb7c94338767aa3c2'/>DefaultRegion
 Gets the default region.	
 If set, will return the current Region.
@@ -131,7 +133,7 @@ Sample: 'en' is parent of 'en-US'
 
 Definition: `public function IsParentOf($child)`
 
-Returns: `boolean` true or false
+Returns: `bool` true or false
 
 Parameters:
 
@@ -142,7 +144,7 @@ Returns a [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b
 
 Definition: `public function OtherRegion($region_code)`
 
-Returns: [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) The resultung culture or false on error
+Returns: `CultureInfo|bool` The resultung culture or false on error
 
 Parameters:
 

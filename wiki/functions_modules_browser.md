@@ -1,5 +1,12 @@
 # Functions in file modules\/browser.php
 
+## <a id='b565a0a16768988bbedc8e8284d63f69'/>browser_init
+Initializes the browser module.
+
+Definition: `public function browser_init()`
+
+Returns: `void`
+
 ## <a id='19dec163628d272eba439e6a6f634c17'/>browser_is
 Checks the remote browser.	
 If $version is given will check the major version too, if $gt_match is true, greater versions will match too.	

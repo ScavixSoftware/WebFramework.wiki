@@ -37,10 +37,6 @@ Parameters:
 
  * `array $keys` Array of columns this [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) contains
 
-### <a id='95f25db5d9d7374993130515d3235d18'/>AddPager
-**OVERRIDE** [Table::AddPager](classes_lib_controls_table_table.class#wiki-95f25db5d9d7374993130515d3235d18) and hides $total_items argument	
-
-
 ### <a id='e6f2581443e044355bc2066a224f7b6f'/>AddRow
 Default AddRow method	
 This will be called for each row to add (from the execution routines).	
@@ -62,7 +58,7 @@ to another object.
 
 Definition: `public function AssignOnAddFooter($handler, $function)`
 
-Returns: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -77,7 +73,7 @@ to another object.
 
 Definition: `public function AssignOnAddHeader($handler, $function)`
 
-Returns: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -92,7 +88,7 @@ to another object.
 
 Definition: `public function AssignOnAddRow($handler, $function)`
 
-Returns: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -124,7 +120,7 @@ Write a log information if querying was slow.
 
 Definition: `public function LogIfSlow($min_ms)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -148,10 +144,23 @@ Parameters:
 **OVERRIDE** Calls [DatabaseTable::GetData](classes_lib_controls_table_databasetable.class#wiki-52600e5be768512cc215866649a5eee8)() and loops thru the [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) creating the table content before calling [Table::PreRender](classes_lib_controls_table_table.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='79a678661c27ef14ab7b8004e9ca76b7'/>_exportExcel
 
-Definition: `public function __initialize($datasource, $datatype=false, $datatable=false)`
+
+Definition: `protected function _exportExcel($format=self, EXPORT_FORMAT_XLSX $rowcallback=null)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `$format [default: self]` NOT DOCUMENTED
+
+ * `$rowcallback [default: null]` NOT DOCUMENTED
+
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
+
+
+Definition: `public function __construct($datasource, $datatype=false, $datatable=false)`
 
 Returns: NOT DOCUMENTED
 

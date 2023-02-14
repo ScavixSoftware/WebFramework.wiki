@@ -16,7 +16,7 @@ Manually adds a column specification to the visualization.
 
 Definition: `public function addColumn($name, $label=false, $type=false, $style=false)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -38,33 +38,37 @@ See https://developers.google.com/chart/interactive/docs/roles
 
 Definition: `public function addColumnRole($role, $callback=false)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
  * `string $role` Role specifier
 
- * `Closure $callback` Callback function
+ * `\Closure $callback` Callback function
 
 ### <a id='dcd7b0024c6600282fcf4411571e6bf9'/>addDataRow
 Adds a data row.	
 If you did not yet specify a header this row will be used as it.	
 Calling this will set this into inline mdoe thus removing all database related settings ([GoogleVisualization::setDbQuery](classes_lib_google_googlevisualization.class#wiki-bb0af2f724c06c39ea802255a2a63e8b)).
 
-Definition: `public function addDataRow()`
+Definition: `public function addDataRow($args)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
+
+Parameters:
+
+ * `mixed $args` Data values
 
 ### <a id='33ba48de8a103023d865e6ed5f47b67b'/>addRowCallback
 Adds a callback method that will be called for each added data row.
 
 Definition: `public function addRowCallback($callback)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
- * `Closure $callback` Method to be called
+ * `\Closure $callback` Method to be called
 
 ### <a id='8c759ddb195ed5c5937c11b3ab1729a4'/>EntityFromTable
 Creates a google query entity from a database table.	
@@ -72,7 +76,7 @@ See https://developers.google.com/chart/interactive/docs/reference#queryobjects
 
 Definition: `public function EntityFromTable($table_name, $alias=false)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -85,7 +89,7 @@ Interconnects two visualizations 'select' events.
 
 Definition: `public function linkSelect($other_vis)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -94,13 +98,13 @@ Parameters:
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Static creator function.
 
-Definition: `public static function Make($title=false)`
+Definition: `public static function Make($args)`
 
 Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) Created control
 
 Parameters:
 
- * `string $title` Title string
+ * `mixed $args` Only one argument allowed: Title
 
 ### <a id='0f1eff1a854a1f483908d791cbf8e4b8'/>makeContinousDateAxis
 Ensures a continous axis of type Date.
@@ -126,7 +130,7 @@ Valid options vary for the different visualizations.
 
 Definition: `public function opt($name, $value=null)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static|null`
 
 Parameters:
 
@@ -144,11 +148,15 @@ Parameters:
 
 ### <a id='25f824eb095266597fadb1149cfc82ff'/>setDataHeader
 Sets the data header.	
-Calling this will set this into inline mdoe thus removing all database related settings ([GoogleVisualization::setDbQuery](classes_lib_google_googlevisualization.class#wiki-bb0af2f724c06c39ea802255a2a63e8b)).
+Calling this will set this into inline mode thus removing all database related settings ([GoogleVisualization::setDbQuery](classes_lib_google_googlevisualization.class#wiki-bb0af2f724c06c39ea802255a2a63e8b)).
 
-Definition: `public function setDataHeader()`
+Definition: `public function setDataHeader($args)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
+
+Parameters:
+
+ * `mixed $args` Header-values
 
 ### <a id='95166edba21d736a74e28bcba51a138b'/>setDataRows
 Sets all data rows.	
@@ -157,7 +165,7 @@ Calling this will set this into inline mdoe thus removing all database related s
 
 Definition: `public function setDataRows($rows)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -168,7 +176,7 @@ Sets the [DataSource](classes_essentials_model_datasource.class#wiki-54deb500179
 
 Definition: `public function setDataSource($datasource)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -182,7 +190,7 @@ Calling this will set the [GoogleVisualization](classes_lib_google_googlevisuali
 
 Definition: `public function setDbQuery($table_name, $query, $datasource=false)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -201,7 +209,7 @@ Returns: `$this`
 
 Parameters:
 
- * `ResultSet $rs` The resultset containing the series data
+ * `\ScavixWDF\Model\ResultSet $rs` The resultset containing the series data
 
  * `string $xAxisCol` Name of column containing the xAxis data
 
@@ -218,11 +226,11 @@ thru [GoogleVisualization::addColumn](classes_lib_google_googlevisualization.cla
 
 Definition: `public function setResultSet($rs)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
- * `type $rs` [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) with data.
+ * `\ScavixWDF\Model\ResultSet $rs` [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) with data.
 
 ### <a id='8840bcb1a79ec28dc964ac0182acf57f'/>setSize
 **SHORTCUT** [GoogleVisualization::opt](classes_lib_google_googlevisualization.class#wiki-4d29ea5f748c4cfda37434ce76a5e788)('width',$width)-&gt;[GoogleVisualization::opt](classes_lib_google_googlevisualization.class#wiki-4d29ea5f748c4cfda37434ce76a5e788)('height',$height)	
@@ -233,7 +241,7 @@ Sets up an SQL query (optionally with arguments) as data for this visualization.
 
 Definition: `public function setSqlQuery($sql, $args, $datasource=false)`
 
-Returns: [GoogleVisualization](classes_lib_google_googlevisualization.class#wiki-8e0b76eaf181bf93240896711abf859b) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -247,10 +255,10 @@ Parameters:
 **SHORTCUT** [GoogleVisualization::opt](classes_lib_google_googlevisualization.class#wiki-4d29ea5f748c4cfda37434ce76a5e788)('title',$title);	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($type=false, $options, $query=false, $ds=false)`
+
+Definition: `public function __construct($type=false, $options, $query=false, $ds=false)`
 
 Returns: NOT DOCUMENTED
 

@@ -24,7 +24,7 @@ Creates a set of hidden inputs from data.
 
 Definition: `public function addHiddenData($data)`
 
-Returns: [Form](classes_lib_controls_form_form.class#wiki-d359c6df99b25183d81f7d728b71de0e) $this
+Returns: `static`
 
 Parameters:
 
@@ -37,7 +37,7 @@ returns objects of type [TextInput](classes_lib_controls_form_textinput.class#wi
 
 Definition: `public function AddInput($type, $name, $value)`
 
-Returns: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) The created control
+Returns: `Input|Control` The created control
 
 Parameters:
 
@@ -80,11 +80,11 @@ Will create everything needed to post this form via AJAX to a PHP-side handler.
 
 Definition: `public function AjaxSubmitTo($controller, $event)`
 
-Returns: [Form](classes_lib_controls_form_form.class#wiki-d359c6df99b25183d81f7d728b71de0e) `$this`
+Returns: `static`
 
 Parameters:
 
- * `object $controller` Handler object
+ * `mixed $controller` Handler object
 
  * `string $event` Handler method name
 

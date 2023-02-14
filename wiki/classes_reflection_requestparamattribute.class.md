@@ -25,7 +25,7 @@ from the $data argument. We will most likely clean this procedure up in the futu
 
 Definition: `public function UpdateArgs($data, $args, $is_last=false)`
 
-Returns: `boolean|string` true if everything went fine, an error string if not
+Returns: `bool|string` true if everything went fine, an error string if not
 
 Parameters:
 

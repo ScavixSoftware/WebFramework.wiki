@@ -80,17 +80,32 @@ Parameters:
 Checks if this represents a date/time in the future.	
 That sounds mystic, in fact just `return $this > self::Now();`
 
-Definition: `public function is_future_date()`
+Definition: `public function is_future_date(bool $date_only=false)`
 
 Returns: `bool` true or false
+
+Parameters:
+
+ * `bool $date_only` If true compared only the date part (default: false)
 
 ### <a id='5c7c07bc82f4d353023419238578b80e'/>is_past_date
 Checks if this represents a date/time in the past.	
 In fact just `return $this < self::Now();`
 
-Definition: `public function is_past_date()`
+Definition: `public function is_past_date(bool $date_only=false)`
 
 Returns: `bool` true or false
+
+Parameters:
+
+ * `bool $date_only` If true compared only the date part (default: false)
+
+### <a id='e5474940dd658bb1552d748b31bb0435'/>is_today
+Checks if this DateTimeEx is today.
+
+Definition: `public function is_today()`
+
+Returns: `bool` True if today, else false
 
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Creates a new DateTimeEx object ready for method chaining.

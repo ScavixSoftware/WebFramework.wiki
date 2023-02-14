@@ -15,7 +15,7 @@ Add draggable init code to the uiControl.
 
 Definition: `public function Draggable($options)`
 
-Returns: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) $this
+Returns: `static`
 
 Parameters:
 
@@ -26,7 +26,7 @@ Add droppable init code to the uiControl.
 
 Definition: `public function Droppable($options)`
 
-Returns: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) $this
+Returns: `static`
 
 Parameters:
 
@@ -69,7 +69,7 @@ Add resizable init code to the uiControl.
 
 Definition: `public function Resizable($options)`
 
-Returns: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) $this
+Returns: `static`
 
 Parameters:
 

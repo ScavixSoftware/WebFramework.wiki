@@ -16,7 +16,7 @@ Adds an image to the scroller.
 
 Definition: `public function AddImage($src, $clicktarget=false, $title=false)`
 
-Returns: [SimplyScroll](classes_lib_controls_simplyscroll.class#wiki-e53be9bc166f3e98964efe323006b283) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -26,13 +26,13 @@ Parameters:
 
  * `string $title` Image alt text
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($options)`
+
+Definition: `public function __construct($options)`
 
 Returns: NOT DOCUMENTED
 
 Parameters:
 
- * `type $options` SimplyScroll options (see http://logicbox.net/jquery/simplyscroll)
+ * `array $options` SimplyScroll options (see http://logicbox.net/jquery/simplyscroll)

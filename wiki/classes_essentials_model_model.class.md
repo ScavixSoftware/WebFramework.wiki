@@ -15,7 +15,7 @@ foreach( $some_does as $sd ) echo $sd;
 
 **Implements**: [Iterator](https://www.php.net/manual/en/class.iterator.php) [Countable](https://www.php.net/manual/en/class.countable.php) [ArrayAccess](https://www.php.net/manual/en/class.arrayaccess.php)
 
-**Subclasses**: [CommonModel](classes_essentials_model_commonmodel.class#wiki-3542c90e3927dc9b058df8d8543eeea4), [RequestLogEntry](classes_essentials_logging_requestlogentry.class#wiki-d7c18a95478187fe07ed502f952ae9e2), [WdfTaskModel](classes_tasks_wdftaskmodel.class#wiki-98c9fd5f80f7e61f4293046ae1a7747d)
+**Subclasses**: [CommonModel](classes_essentials_model_commonmodel.class#wiki-3542c90e3927dc9b058df8d8543eeea4), [OAuthStorageModel](classes_modules_oauth_oauthstoragemodel.class#wiki-b4a5d5614044bb6c90dc91064a1469c4), [RequestLogEntry](classes_essentials_logging_requestlogentry.class#wiki-d7c18a95478187fe07ed502f952ae9e2), [WdfTaskModel](classes_tasks_wdftaskmodel.class#wiki-98c9fd5f80f7e61f4293046ae1a7747d)
 
 ### <a id='a181a603769c1f98ad927e7367c7aa51'/>all
 Ensures a valid select query.	
@@ -56,9 +56,31 @@ Parameters:
 ### <a id='0abc211e46751e82535948065ff90b57'/>AsArray
 Returns all field values a array.
 
-Definition: `public function AsArray()`
+Definition: `public function AsArray($filter)`
 
 Returns: `array` Associative array of fieldname=>value pairs
+
+Parameters:
+
+ * `mixed $filter` List of column names to return (each: if value present)
+
+### <a id='cfc2a485e9945860e704077e4d99ec1f'/>AsDbArgs
+Returns an array that may be used in other DB statements.	
+The returned array will be associative, the column names as keys will be prepended with ':'.	
+Sample usage:	
+```php	
+$model = new SomeModel();	
+$sql = "SELECT * FROM some_table WHERE id=:id";	
+DataSource::Get()->ExecuteSql($sql,$model->AsDbArgs('id'));	
+```
+
+Definition: `public function AsDbArgs($names)`
+
+Returns: `array` Associative array of fieldname=>value pairs
+
+Parameters:
+
+ * `mixed $names` List of column names to return (each: if value present)
 
 ### <a id='9d7183f16acce70658f686ae7f1a4d20'/>binary
 Check if a fields value is binary equal to another value.
@@ -82,7 +104,7 @@ $entry = MyTableModel::CastFrom($entry);                // now it is type of MyT
 
 Definition: `public static function CastFrom($model, $allFields=false, $className=false)`
 
-Returns: `subclass_of_Model` The typed object
+Returns: `static` The typed object
 
 Parameters:
 
@@ -90,7 +112,7 @@ Parameters:
 
  * `bool $allFields` If true, all data is taken to the result, not only that one that are present in the columns of the type
 
- * `bool $className` Optional classname to allow anonymous calls like [Model::MakeFromData](classes_essentials_model_model.class#wiki-5bc03fd3f9f178853fb4efc8013d5d1e)
+ * `bool|string $className` Optional classname to allow anonymous calls like [Model::MakeFromData](classes_essentials_model_model.class#wiki-5bc03fd3f9f178853fb4efc8013d5d1e)
 
 ### <a id='e2942a04780e223b215eb8b663cf5353'/>count
 Returns the amount of results in the current query.
@@ -119,7 +141,14 @@ Deletes this model from the database.
 
 Definition: `public function Delete()`
 
-Returns: `boolean` true or false
+Returns: `bool` true or false
+
+### <a id='7f021a1415b86f2d013b2618fb31ae53'/>end
+Ends a condition sub-tree.
+
+Definition: `public function end()`
+
+Returns: `static`
 
 ### <a id='96af1d8312bdb0df42d7bd716f3854a1'/>EnsureDateTime
 Static tool method to ensure $value is of type [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d).
@@ -172,11 +201,15 @@ Parameters:
  * `bool $value_is_sql` if true, $value is treaded as SQL keyword/function/... and will remain unescaped (sample: now())
 
 ### <a id='4eccbfd47cd6e7d85be49f3d3c88c22b'/>FieldValues
-Returns all column values.
+Returns column values.
 
-Definition: `public function FieldValues()`
+Definition: `public function FieldValues($args)`
 
 Returns: `array` plain array of values
+
+Parameters:
+
+ * `mixed $args` Column names
 
 ### <a id='4cfa6c981549e990fe2344e4c805405e'/>Find
 Selects Models from the database with a partial SQL statement.
@@ -294,7 +327,7 @@ Checks if a column has changed.
 
 Definition: `public function HasChanged($col)`
 
-Returns: `boolean` true if changed, else false
+Returns: `bool` true if changed, else false
 
 Parameters:
 
@@ -426,13 +459,13 @@ All field values will be loaded from DB.
 
 Definition: `public function Load($where, $arguments=false)`
 
-Returns: `boolean` true if dataset was found, else false
+Returns: `bool` true if dataset was found, else false
 
 Parameters:
 
  * `string $where` WHERE-part of the SQL statement.
 
- * `array $arguments` Arguments used in $where
+ * `array|mixed $arguments` Arguments used in $where
 
 ### <a id='214c4405f21e8ee843d5c79c77ae4e7d'/>LogDebug
 **SHORTCUT** [ResultSet::LogDebug](classes_essentials_model_resultset.class#wiki-214c4405f21e8ee843d5c79c77ae4e7d)	
@@ -485,7 +518,7 @@ $loaded = MyModelClass::Make(null,2);
 
 Definition: `public static function Make($datasource=null, $pk_value=false)`
 
-Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) Returns the created model or null, if nothing can be found for a specified $pk_value
+Returns: `static` Returns the created model or null, if nothing can be found for a specified $pk_value
 
 Parameters:
 
@@ -505,7 +538,7 @@ ContactModel::MakeFromData($data)->Save();
 
 Definition: `public static function MakeFromData($data, $datasource=null, $allFields=false, $className=false)`
 
-Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) subclass_of_Model The newly created typed [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
+Returns: `static` The newly created typed [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
 
 Parameters:
 
@@ -699,7 +732,7 @@ Use this if you do not like the QueryBuilder or if you have really complicated q
 
 Definition: `public static function Query($sql, $args, $datasource=null)`
 
-Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) The result set
+Returns: `static` The result set
 
 Parameters:
 
@@ -739,11 +772,8 @@ Parameters:
  * `bool $flipped` If true switches the roles of $property and $value
 
 ### <a id='cc3021f05ef05afc5762f5607222975a'/>SanitizeValues
+**DEPRECATED** This uses a non existant function, so atm does nothing	
 Uses <system_sanitize_parameters> to sanitze all field values.
-
-Definition: `public function SanitizeValues()`
-
-Returns: `void`
 
 ### <a id='c9cc8cce247e49bae79f15173ce97354'/>Save
 Saves this model to the database.	
@@ -752,7 +782,7 @@ If $columns_to_update is given only those columns will be stored. This may be us
 
 Definition: `public function Save($columns_to_update=false, $changed=null)`
 
-Returns: `boolean` In fact always true, WdfDbException will be thrown in error case
+Returns: `bool` In fact always true, WdfDbException will be thrown in error case
 
 Parameters:
 
@@ -772,7 +802,7 @@ Returns: `mixed` The value of $default
 
 Parameters:
 
- * `string $property` Property name
+ * `array|string $property` Property name
 
  * `mixed $default` Default if nothing was found
 
@@ -809,14 +839,18 @@ Parameters:
 
 
 ### <a id='06933067aafd48425d67bcb01bba5cb6'/>Update
-Passes all given arguments as array to the Save method.	
+Passes all given arguments as column names to the Save method.	
 Use it like this: `$model->Update('age','last_action');`	
 when you want to ensure that only these columns are written.	
 See [Model::Save](classes_essentials_model_model.class#wiki-c9cc8cce247e49bae79f15173ce97354)() for more information.
 
-Definition: `public function Update()`
+Definition: `public function Update($args)`
 
 Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
+
+Parameters:
+
+ * `mixed $args` The columns names to save
 
 ### <a id='9f7d0ee82b6a6ca7ddeae841f3253059'/>valid
 **IMPLEMENTS** [Iterator::valid](https://www.php.net/manual/en/iterator.valid.php)	

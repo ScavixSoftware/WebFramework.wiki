@@ -13,16 +13,16 @@ This is done by submitting `$(this).closest('form')`
 
 Definition: `public function setAutoSubmit($delay)`
 
-Returns: [TextInput](classes_lib_controls_form_textinput.class#wiki-c852755f85e80bfa21ab754f8dde93dc) $this
+Returns: `static`
 
 Parameters:
 
  * `int $delay` Delay in milliseconds
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($value=false, $name=false, $class=false)`
+
+Definition: `public function __construct($value=false, $name=false, $class=false)`
 
 Returns: NOT DOCUMENTED
 

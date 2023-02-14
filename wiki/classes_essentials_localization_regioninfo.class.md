@@ -23,7 +23,7 @@ Gets the default culture.
 
 Definition: `public function DefaultCulture()`
 
-Returns: [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) The default culture or false on error
+Returns: `CultureInfo|bool` The default culture or false on error
 
 ### <a id='36bf1b3ccc56c93387f80f2b57d4df52'/>GetCulture
 Ensures the given $culture to a culture valid for this region.	
@@ -31,7 +31,7 @@ In other words: Checks all cultures that are valid for this region and returns t
 
 Definition: `public function GetCulture($culture)`
 
-Returns: [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) The found culture or false
+Returns: `CultureInfo|bool` The found culture or false
 
 Parameters:
 

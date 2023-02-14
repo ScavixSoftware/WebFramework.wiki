@@ -18,7 +18,7 @@ Like this: &lt;link rel='stylesheet' type='text/css' href='$src'/&gt;
 
 Definition: `public function addCss($src, $key)`
 
-Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -31,7 +31,7 @@ Adds code to the document ready event.
 
 Definition: `public function addDocReady($js_code, $jq_wrapped=true)`
 
-Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -44,7 +44,7 @@ Adds raw code to the header
 
 Definition: `public function addHeaderRaw($code, $pre=false)`
 
-Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -58,7 +58,7 @@ See http://msdn.microsoft.com/en-us/library/ie/gg491725%28v=vs.85%29.aspx
 
 Definition: `public function AddIE9PinningTask($name, $url, $icon_url, $window_type)`
 
-Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -76,7 +76,7 @@ Like this: &lt;script type='text/javascript' src='$src'&gt;&lt;/script&gt;
 
 Definition: `public function addJs($src, $key)`
 
-Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -90,7 +90,7 @@ Like this: &lt;link rel='$rel' type='$type' title='$title' href='$href'/&gt;
 
 Definition: `public function addLink($rel, $href, $type, $title)`
 
-Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -108,7 +108,7 @@ Like this &lt;meta name='$name' content='$content' scheme='$scheme'/&gt;
 
 Definition: `public function addMeta($name, $content, $scheme, $type)`
 
-Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -133,13 +133,21 @@ Parameters:
 
  * `array|string $pf` Requested polyfills
 
+### <a id='e725d6fb88b6e422e24020794c0aff43'/>getJsRegisteredStrings
+Override this method to register texts for usage in JavaScript.	
+Note that this will only be called once in a session.
+
+Definition: `public function getJsRegisteredStrings()`
+
+Returns: `array` Key-Value pairs of string-constants and their values
+
 ### <a id='037d52bd3647c64f92e9fe5fd4376b89'/>SetIE9PinningData
 Sets InternetExplorer 'Pinned Site Metadata'	
 See http://msdn.microsoft.com/en-us/library/ie/gg491732%28v=vs.85%29.aspx
 
 Definition: `public function SetIE9PinningData($application, $tooltip, $start_url, $button_color=false)`
 
-Returns: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -151,6 +159,10 @@ Parameters:
 
  * `string $button_color` See [msapplication-navbutton-color](http://msdn.microsoft.com/en-us/library/ie/gg491732%28v=vs.85%29.aspx#msapplication-navbutton-color)
 
+### <a id='11219cbb62a989ea21e8a3a60f67fb27'/>WdfGetText
+**INTERNAL** Will be called automatically if missing strings are detected browserside.	
+
+
 ### <a id='2c457306ffece3e9320051be76a1b4d5'/>WdfRender
 **OVERRIDE** [Template::WdfRender](classes_base_template.class#wiki-2c457306ffece3e9320051be76a1b4d5)	
 
@@ -159,10 +171,10 @@ Parameters:
 **OVERRIDE** [Template::WdfRenderAsRoot](classes_base_template.class#wiki-15c7cbab98febe16433287cfce8c1f6d)	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($title, $body_class=false)`
+
+Definition: `public function __construct($title, $body_class=false)`
 
 Returns: NOT DOCUMENTED
 

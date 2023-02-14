@@ -26,7 +26,7 @@ $tpl->add2var('b','four');
 
 Definition: `public function add2var($name, $value)`
 
-Returns: [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -64,7 +64,7 @@ $tpl->set('myvar','I am just layout');
 
 Definition: `public static function Make($template_basename=false)`
 
-Returns: [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) The created template
+Returns: `static` The created template
 
 Parameters:
 
@@ -80,7 +80,7 @@ Set a variable for use in template file.
 
 Definition: `public function set($name, $value)`
 
-Returns: [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -93,7 +93,7 @@ Sets all template variables.
 
 Definition: `public function set_vars($vars, $clear=false)`
 
-Returns: [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -110,24 +110,15 @@ Parameters:
 
 
 ### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
-The one and only constructor for all subclasses.	
-These must not implement a constructor but the __initialize method.
+Constructs a Template
 
-Definition: `public function __construct()`
-
-Returns: NOT DOCUMENTED
-
-### <a id='85416c4a6608262c5210e698a76d7357'/>__get
-**INTERNAL** Magic method __get. See [Member overloading](http://ch2.php.net/manual/en/language.oop5.overloading.php#language.oop5.overloading.members)	
-
-
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-Override this method instead of writing a constructor.
-
-Definition: `public function __initialize($file)`
+Definition: `public function __construct($file)`
 
 Returns: NOT DOCUMENTED
 
 Parameters:
 
- * `string $file` Template file for this class. Usually '' (empty string)
+ * `$file` NOT DOCUMENTED
+
+### <a id='85416c4a6608262c5210e698a76d7357'/>__get
+**INTERNAL** Magic method __get. See [Member overloading](http://ch2.php.net/manual/en/language.oop5.overloading.php#language.oop5.overloading.members)	

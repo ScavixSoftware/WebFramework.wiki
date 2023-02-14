@@ -37,6 +37,17 @@ Parameters:
 
  * `array $conf` Configuration as described in <loggin_init>
 
+## <a id='856ef43e1f2581f98c81f887b2beef16'/>logging_remove_logger
+Remove a logger.
+
+Definition: `public function logging_remove_logger($alias)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $alias` Name for the logger
+
 ## <a id='725a144990a6cfe2b71693bdfe1e0a59'/>logging_get_logger
 Returns a logger.
 
@@ -132,7 +143,7 @@ Sets the minimum severity to log.
 
 Definition: `public function logging_set_level($min_severity)`
 
-Returns: `void`
+Returns: `bool`
 
 Parameters:
 
@@ -247,7 +258,7 @@ do_something_with($some_var);
 
 Definition: `public function log_if_not($condition, $a1=null, $a2=null, $a3=null, $a4=null, $a5=null, $a6=null, $a7=null, $a8=null, $a9=null, $a10=null)`
 
-Returns: `void`
+Returns: `bool`
 
 Parameters:
 

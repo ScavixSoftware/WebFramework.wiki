@@ -54,7 +54,7 @@ Creates a new row.
 
 Definition: `public function NewRow($data=false, $options=false)`
 
-Returns: `type`
+Returns: [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7)
 
 Parameters:
 
@@ -74,7 +74,7 @@ Sets the alignment for all rows.
 
 Definition: `public function SetAlignment($alignment)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -84,13 +84,13 @@ Parameters:
 **OVERRIDE** [Control::WdfRender](classes_base_control.class#wiki-2c457306ffece3e9320051be76a1b4d5)	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 Constructs a new [TBody](classes_lib_controls_table_tbody.class#wiki-c6fe630084a297e2eaea2c1fbcb8dbd7).	
 Possible options:	
 - 'collapsible' := true|false	
 - 'visible' := true|false
 
-Definition: `public function __initialize($options, $class, $parent_table=false)`
+Definition: `public function __construct($options, $class, $parent_table=false)`
 
 Returns: NOT DOCUMENTED
 

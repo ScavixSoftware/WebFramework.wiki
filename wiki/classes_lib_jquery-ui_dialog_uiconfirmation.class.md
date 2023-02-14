@@ -13,19 +13,19 @@ Set the callback for the positive button.
 
 Definition: `public function SetOkCallback($action)`
 
-Returns: [uiConfirmation](classes_lib_jquery-ui_dialog_uiconfirmation.class#wiki-a02e0b0dde7d80937c36d0957fe18ccb) `$this`
+Returns: `static`
 
 Parameters:
 
  * `string $action` JS code to be executed when the positive button is clicked (OK, YES)
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 Creates a new uiConfirmation object.	
 The $text_base argument in fact defines two texts in one (and assumes you are using translations!):	
 It will be prefixed with 'TXT_' and 'TITLE_' and that two constants will be used.	
 Sample: 'CONFIRMATION' will become 'TXT_CONFIRMATION' and 'TITLE_CONFIRMATION'.
 
-Definition: `public function __initialize($text_base, $ok_callback=false, $button_mode=self)`
+Definition: `public function __construct($text_base, $ok_callback=false, $button_mode=self)`
 
 Returns: NOT DOCUMENTED
 

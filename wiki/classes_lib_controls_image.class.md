@@ -7,10 +7,10 @@
 
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($src=null, $title, $border, $style, $id=false)`
+
+Definition: `public function __construct($src=null, $title, $border, $style, $id=false)`
 
 Returns: NOT DOCUMENTED
 

@@ -14,7 +14,7 @@ Adds a button to the header section.
 
 Definition: `public function AddButton($icon, $function)`
 
-Returns: [uiContainer](classes_lib_jquery-ui_uicontainer.class#wiki-6ac97d2f6ea159e00070ecb6d3dd5800) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -22,10 +22,10 @@ Parameters:
 
  * `string $function` JS code to be executed on click
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($title, $options)`
+
+Definition: `public function __construct($title, $options)`
 
 Returns: NOT DOCUMENTED
 
@@ -33,4 +33,4 @@ Parameters:
 
  * `string $title` Title for header section
 
- * `options $options` 
+ * `array $options` 

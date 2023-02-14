@@ -14,10 +14,10 @@ Definition: `public function GetImage()`
 
 Returns: [Image](classes_lib_controls_image.class#wiki-be53a0541a6d36f6ecb879fa2c584b08) The inner image control
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($src, $title, $link, $margin)`
+
+Definition: `public function __construct($src, $title, $link, $margin)`
 
 Returns: NOT DOCUMENTED
 

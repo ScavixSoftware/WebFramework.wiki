@@ -15,7 +15,7 @@ This is central point to replace them. Additionally polls drivers PreprocessSql 
 passing flow to parents method.	
 See [PDO::prepare](https://www.php.net/manual/en/pdo.prepare.php)
 
-Definition: `public function prepare($statement, $driver_options=null)`
+Definition: `public function prepare(string $statement, $driver_options)`
 
 Returns: `mixed` PDOStatement (in our case ResultSet) or false
 

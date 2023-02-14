@@ -10,7 +10,7 @@ Converts 2-letter to 3-letter country codes and vice-versa.
 
 Definition: `public static function convert_countrycode($country_code)`
 
-Returns: `boolean|string` Returns 2-letter if 3-letter was given, or vice-versa, or false if invalid
+Returns: `bool|string` Returns 2-letter if 3-letter was given, or vice-versa, or false if invalid
 
 Parameters:
 
@@ -55,7 +55,7 @@ Detects the browsers culture settings.
 
 Definition: `public static function getBrowserCulture()`
 
-Returns: [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) The detected culture
+Returns: `CultureInfo|bool` The detected culture
 
 ### <a id='65bbcc1fe145c03cc4ff051a37958e47'/>getCultureInfo
 Retuns a CultureInfo object.
@@ -73,7 +73,7 @@ Tries to match the remote IP to a culture.
 
 Definition: `public static function getIPCulture()`
 
-Returns: [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) The detected culture or false
+Returns: `CultureInfo|bool` The detected culture or false
 
 ### <a id='e56d3b44dbc2537635b10f5c44b8b5cf'/>getLanguageCulture
 Gets a [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) object representing a language.
@@ -118,14 +118,14 @@ Returns: `string` The A2 ISO3166 or false on error
 
 Parameters:
 
- * `type $country_code` The country code as A3
+ * `string $country_code` The country code as A3
 
 ### <a id='079c189e5383a8ff8e41b9538daba533'/>get_country_culture
 Gets the default culture for a country.
 
 Definition: `public static function get_country_culture($country_code)`
 
-Returns: [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) The default culture or false on error
+Returns: `CultureInfo|bool` The default culture or false on error
 
 Parameters:
 
@@ -147,7 +147,7 @@ Gets the [RegionInfo](classes_essentials_localization_regioninfo.class#wiki-38a9
 
 Definition: `public static function get_country_region($country_code)`
 
-Returns: [RegionInfo](classes_essentials_localization_regioninfo.class#wiki-38a9a4294bbcafd6f7fe1dc36372170c) The region info or false on error
+Returns: `RegionInfo|bool` The region info or false on error
 
 Parameters:
 
@@ -162,7 +162,7 @@ Returns: `array` Associative array of code=>name pairs
 
 Parameters:
 
- * `type $country_code` The country code to list states of
+ * `string $country_code` The country code to list states of
 
 ### <a id='ce226d995589083bfd24156750f6a8d5'/>get_currency
 Returns the currently selected currency.
@@ -194,6 +194,17 @@ Returns: [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2
 Parameters:
 
  * `string $currency_code` Valid currency code(see <get_currency_codes>)
+
+### <a id='279c826b40429e1af44d5c4877a478be'/>get_currency_culture_codes
+Returns a list of cultures the given currency is used in.
+
+Definition: `public static function get_currency_culture_codes($currency_code)`
+
+Returns: `array` string[] of currency codes
+
+Parameters:
+
+ * `string $currency_code` The currency to check
 
 ### <a id='a9f7ca8c88c2d06e79d34ddb3857a60b'/>get_language_names
 Returns a list of all languages.	

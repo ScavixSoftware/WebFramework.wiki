@@ -12,7 +12,7 @@ You may execute them from command line:
 
 **Namespace**: [ScavixWDF\Tasks](namespacetree#wiki-967d955779ce51d51c6a8845713605db)
 
-**Subclasses**: [CheckTask](classes_tasks_checktask.class#wiki-335a4910470724f22ce78b607eb3def6), [ClearTask](classes_tasks_cleartask.class#wiki-14d78d7d68506007b79b95ed04179b1d), [DbTask](classes_tasks_dbtask.class#wiki-4c8249d414aaa7948dac662c07046a84), [WebRequest](classes_modules_curlwrapper_webrequest.class#wiki-34e0aa17801748720591aab9d3cb05ad)
+**Subclasses**: [CheckTask](classes_tasks_checktask.class#wiki-335a4910470724f22ce78b607eb3def6), [ClearTask](classes_tasks_cleartask.class#wiki-14d78d7d68506007b79b95ed04179b1d), [CreateTask](classes_tasks_createtask.class#wiki-95b36dfec3b87262059d181f411e640a), [DbTask](classes_tasks_dbtask.class#wiki-4c8249d414aaa7948dac662c07046a84), [PdfPrintTask](classes_tasks_pdfprinttask.class#wiki-51ba2c181002cd003d3069df2fe7fd72), [TaskPool](classes_tasks_taskpool.class#wiki-1edd7ff0e169f624c7b426747f7349b2), [WdfCronTask](classes_tasks_wdfcrontask.class#wiki-db5657f7773a96263cbca68b6b1bfb2d), [WebRequest](classes_modules_curlwrapper_webrequest.class#wiki-34e0aa17801748720591aab9d3cb05ad)
 
 ### <a id='24aa4117da86c41684ad25742832dfa6'/>Async
 Creates a WdfTaskModel for async processing.
@@ -28,7 +28,7 @@ Parameters:
 ### <a id='174e5d40bc74f24ea03fec044f71cd32'/>AsyncOnce
 Creates a WdfTaskModel for async processing if it not already exists.
 
-Definition: `public static function AsyncOnce($method, $return_original=false)`
+Definition: `public static function AsyncOnce($method, $return_original=false, $args=false)`
 
 Returns: `\ScavixWDF\Tasks\WdfTaskModel` The new task or a dummy if already present or the one already present
 
@@ -37,6 +37,8 @@ Parameters:
  * `string $method` Optional method name to be started.
 
  * `bool $return_original` If true and there's already another task present, return that one, else return a dummy if there's another one
+
+ * `mixed $args` Optional arguments
 
 ### <a id='8f3d10eb21bd36347c258679eba9e92b'/>Finished
 Called once the Task finished processing.
@@ -68,13 +70,35 @@ Parameters:
 
  * `bool $return_cmdline` If true, process will not be started, but it's commandline is returned.
 
+### <a id='b423abbdb9f034b73a149ac455118675'/>IsRunning
+Checks if another Task is already running.
+
+Definition: `public static function IsRunning($method)`
+
+Returns: `bool` true if present, else false
+
+Parameters:
+
+ * `string $method` Task method to check for (default: run)
+
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Generic static construction method that can be called on subclasses.	
 Sample: `MyTask::Make()->DoWork();`
 
 Definition: `public static function Make()`
 
-Returns: `\ScavixWDF\Tasks\Task`
+Returns: `static`
+
+### <a id='9e24020ab2b4baff44821728e91e6f39'/>PreprocessArguments
+Subclasses may implement this to react on arguments before actual run.
+
+Definition: `public function PreprocessArguments($args)`
+
+Returns: `array` New array with arguments
+
+Parameters:
+
+ * `array $args` Array with arguments
 
 ### <a id='c5301693c4e792bcd5a479ef38fb8f8d'/>Run
 Central processing method. Subclasses must implement this.

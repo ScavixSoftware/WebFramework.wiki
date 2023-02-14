@@ -14,7 +14,7 @@ Inserts content after this element.
 
 Definition: `public function after($content)`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -26,7 +26,7 @@ This works exactly as [Renderable::content](classes_base_renderable.class#wiki-9
 
 Definition: `public function append($content)`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -37,7 +37,7 @@ Append this Renderable to another Renderable.
 
 Definition: `public function appendTo($target)`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -52,11 +52,11 @@ TextInput::Make()->capture($tb)->appendTo($some_container)->par()->prepend($tb->
 
 Definition: `public function capture($variable)`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 Parameters:
 
- * `Renderable $variable` Variable to assign `$this` to
+ * `static $variable` Variable to assign `$this` to
 
 ### <a id='b62c37b22c00dc55f994ec7f8da938ce'/>CategorizeResources
 **INTERNAL** Prepares given resources to be processed	
@@ -67,7 +67,7 @@ Clears all contents.
 
 Definition: `public function clearContent()`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 ### <a id='95eb60add4a468892d9be1ba83b2c946'/>closest
 Returns the next Control of a given type when stepping up the object tree.
@@ -163,13 +163,13 @@ Inserts something to the contents of this Renderable.
 
 Definition: `public function insert($content, $index)`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 Parameters:
 
  * `mixed $content` Content to be prepended
 
- * `int $index` Zero base index where to insert
+ * `int|static $index` Zero base index where to insert OR Renderable to insert before
 
 ### <a id='29751a9944117387be110c82891122a4'/>insertBefore
 Adds this Renderable before another Renderable.	
@@ -177,11 +177,22 @@ In fact it will be inserted before the other Renderable into the other Renderabl
 
 Definition: `public function insertBefore($target)`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 Parameters:
 
  * `Renderable $target` Object of type [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
+
+### <a id='5d0a7a34cb513842711349b86ebde2a0'/>isChildOf
+Check if this is part of another objects tree.
+
+Definition: `public function isChildOf(Renderable $object)`
+
+Returns: `bool` True if this is child of object, else false
+
+Parameters:
+
+ * `Renderable $object` Root object to test
 
 ### <a id='0fca5899e83d21ce7af7b697220d4e15'/>jsonSerialize
 Returns all data needed for serializing this object into JSON.	
@@ -233,7 +244,7 @@ Prepends something to the contents of this Renderable.
 
 Definition: `public function prepend($content)`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -244,7 +255,7 @@ Prepends this Renderable to another Renderable.
 
 Definition: `public function prependTo($target)`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -272,7 +283,7 @@ Adds JavaScript-Code to the [Renderable](classes_base_renderable.class#wiki-f77c
 
 Definition: `public function script($scriptCode)`
 
-Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -334,3 +345,23 @@ Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f
 Parameters:
 
  * `mixed $tag_or_obj` String or [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde), see samples
+
+### <a id='0676269b3a6ec78d9b138d58837cffb7'/>__collectResourcesInternal
+
+
+Definition: `protected function __collectResourcesInternal($template, $static_stack)`
+
+Returns: `array`
+
+Parameters:
+
+ * `$template` NOT DOCUMENTED
+
+ * `$static_stack` NOT DOCUMENTED
+
+### <a id='a80f2647eb0e2ee6bca9c774ae942959'/>__toString
+
+
+Definition: `public function __toString()`
+
+Returns: `string`

@@ -26,7 +26,7 @@ Parameters:
 
  * `string $escape` CSV escape string
 
- * `string $callback` Function to be called for each detected row
+ * `\Closure|string $callback` Function to be called for each detected row
 
 ## <a id='822bbe34acbb3434f534718801be608a'/>csv_header
 Extracts the header from a CSV data string	

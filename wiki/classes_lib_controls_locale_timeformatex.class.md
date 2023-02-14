@@ -12,10 +12,10 @@ Showns an inline sample of how this will look like
 **INTERNAL** Will create a new sample based on changed settings.	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($culture_code, $date_format, $time_format, $timezone=false, $append_timezone=false)`
+
+Definition: `public function __construct($culture_code, $date_format, $time_format, $timezone=false, $append_timezone=false)`
 
 Returns: NOT DOCUMENTED
 

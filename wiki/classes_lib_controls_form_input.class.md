@@ -28,7 +28,7 @@ Sets the name attribute.
 
 Definition: `public function setName($name)`
 
-Returns: [Input](classes_lib_controls_form_input.class#wiki-324118a6721dd6b8a9b9f4e327df2bf5) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -39,7 +39,7 @@ Sets the type attribute.
 
 Definition: `public function setType($type)`
 
-Returns: [Input](classes_lib_controls_form_input.class#wiki-324118a6721dd6b8a9b9f4e327df2bf5) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -50,7 +50,7 @@ Sets the value attribute.
 
 Definition: `public function setValue($value)`
 
-Returns: [Input](classes_lib_controls_form_input.class#wiki-324118a6721dd6b8a9b9f4e327df2bf5) `$this`
+Returns: `static`
 
 Parameters:
 

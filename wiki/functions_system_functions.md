@@ -1,5 +1,19 @@
 # Functions in file system_functions.php
 
+## <a id='0224c2774dbce84ac086c7cbcf99fad1'/>detectEnvironment
+Autodetect DEV envrironment.	
+This is done by searching up the folder tree for a file named `.scavixwdf.dev`.	
+If present, [switchToDev](functions_system_functions#wiki-8aa65ccb6afa3cadc251a95f88f9cc96) is called.	
+Note: This function is called automatically, so please just dont call it!
+
+Definition: `public function detectEnvironment($directory)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $directory` Starting point to search for
+
 ## <a id='3a8532c417e947aa27c0e52b51b3632a'/>setEnvironment
 Sets the environment	
 Possible values are ENVIRONMENT_DEV, ENVIRONMENT_BETA, ENVIRONMENT_SANDBOX or ENVIRONMENT_LIVE
@@ -112,58 +126,86 @@ measured performance agains direct assignment: it is about 5 times
 slower on a Windows7 x64 system with 8GB RAM.	
 But for 1000 calls it just needs 5ms, so just leave me alone with that.
 
-Definition: `public function cfg_set()`
+Definition: `public function cfg_set($args)`
 
 Returns: `void`
+
+Parameters:
+
+ * `mixed $args` Path to setting and value
 
 ## <a id='0808b8f9b5bb27e7b2d80554b4fdfe90'/>cfg_setd
 Sets a config value only if it has not been set	
 See cfg_set() for usage and performance thoughts
 
-Definition: `public function cfg_setd()`
+Definition: `public function cfg_setd($args)`
 
 Returns: `void`
+
+Parameters:
+
+ * `mixed $args` Path to setting and value
 
 ## <a id='6b82fcf13a89c13f371707d784d37880'/>cfg_add
 Adds an entry to a config value array	
 See cfg_set() for usage and performance thoughts
 
-Definition: `public function cfg_add()`
+Definition: `public function cfg_add($args)`
 
 Returns: `void`
+
+Parameters:
+
+ * `mixed $args` Path to setting and value
 
 ## <a id='1b9c3b9cba4372722cefce267281eb4e'/>cfg_get
 Gets a config value.	
 See cfg_set() for usage and performance thoughts
 
-Definition: `public function cfg_get()`
+Definition: `public function cfg_get($args)`
 
 Returns: `mixed` Config value
+
+Parameters:
+
+ * `mixed $args` Path to setting
 
 ## <a id='d3349b76d24e7fa3ef65fd567e321980'/>cfg_getd
 Gets a config value and uses the last argument given as default if it is not set.	
 See cfg_set() for usage and performance thoughts
 
-Definition: `public function cfg_getd()`
+Definition: `public function cfg_getd($args)`
 
 Returns: `mixed` Config value
+
+Parameters:
+
+ * `mixed $args` Path to setting and default value
 
 ## <a id='b27cd09ef4d0c16d3f1f09653519b40e'/>cfg_del
 Deletes a config value	
 See cfg_set() for usage and performance thoughts
 
-Definition: `public function cfg_del()`
+Definition: `public function cfg_del($args)`
 
 Returns: `void`
+
+Parameters:
+
+ * `mixed $args` Path to setting
 
 ## <a id='efe05d7298e0371550767e30f4630bd1'/>cfg_check
 Checks if a config is set and throws an exception if not.	
 Last argument will be used as exception message.	
 See cfg_set() for usage and performance thoughts
 
-Definition: `public function cfg_check()`
+Definition: `public function cfg_check($args)`
 
 Returns: `void`
+
+Parameters:
+
+ * `mixed $args` Path to setting
 
 ## <a id='ef6949c3edf59328b4ffebbebd4495d6'/>add_resource_dir
 Adds a resource dir
@@ -250,6 +292,17 @@ Parameters:
  * `string $codename` Codename (like 'alpha' or 'woohoo-wdf')
 
  * `string $nc_salt` Optional string to salt the nocache argument
+
+## <a id='dac9a4092ad8d4b7c3aa459ed5243498'/>updateAppNC
+Updates the nc part of the global 'APP_VERSION'.
+
+Definition: `public function updateAppNC($nc_salt)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $nc_salt` Value to salt the NC with
 
 ## <a id='b13c5c418c9aae36ad0b4b2a7cb99e87'/>getAppVersion
 Gets the application version.	
@@ -353,9 +406,13 @@ Tests if the first given argument is one of the others.
 Use like this: `is_in('nice','Hello','nice','World')`	
 This is a shortcut for `in_array('nice',array('Hello','nice','World'))`.
 
-Definition: `public function is_in()`
+Definition: `public function is_in($args)`
 
 Returns: `bool` true or false
+
+Parameters:
+
+ * `mixed $args` Needle and values to compare with
 
 ## <a id='857af22f119fefbfa24769ed2ad6d5e7'/>contains
 Tests if the first given argument contains one of the others.	
@@ -369,9 +426,13 @@ contains('Hello nice World','some','other','nice','words'); // true
 contains('Hello nice World','some','other','words'); // false	
 ```
 
-Definition: `public function contains()`
+Definition: `public function contains($args)`
 
 Returns: `bool` true or false
+
+Parameters:
+
+ * `mixed $args` Needle and values to compare with
 
 ## <a id='b6c75ee151a8f0c233a4a9ae8c6f6e43'/>array_val
 Returns array value at key if it exists, else default is returned.	
@@ -424,7 +485,7 @@ See http://www.php.net/manual/en/function.strip-tags.php#93567
 
 Definition: `public function strip_only($str, $tags)`
 
-Returns: `string` cleaned up string
+Returns: `string|array` cleaned up string
 
 Parameters:
 
@@ -444,11 +505,11 @@ See http://de3.php.net/manual/en/function.ord.php#77905
 
 Definition: `public function uniord($c)`
 
-Returns: `int` The ORD code
+Returns: `int|bool` The ORD code
 
 Parameters:
 
- * `char $c` Character to get ORD of
+ * `string $c` Character to get ORD of
 
 ## <a id='fcae6c7df275893374d95713fa7fbf3b'/>unicode_cleanup_rtl
 Here's a PHP function which does just that when given a UTF-8 encoded string.	
@@ -566,7 +627,7 @@ Parameters:
 ## <a id='e4fe95882a3e67e7aca9b21e4588d5d8'/>force_array
 Wraps something into an array if needed.	
 If fact does this: `return is_array($data)?$data:array($data);`	
-Note that for `is_null($data)` force_array will return an empty `array()`
+Note that for `is_null($data)` force_array will return an empty `[]`
 
 Definition: `public function force_array($data)`
 
@@ -636,9 +697,13 @@ $result = ifnull($data,'email','username','display_name','name');
 // $result is now "Hello World!"	
 ```
 
-Definition: `public function ifnull()`
+Definition: `public function ifnull($args)`
 
 Returns: `mixed` The first non-null value or null of none found
+
+Parameters:
+
+ * `mixed $args` Subject and property names to check for values
 
 ## <a id='09bf96e249f57fe6540506b9a029368a'/>sif
 Shorthand IF function.	
@@ -674,7 +739,7 @@ See this sample and you will understand:
 $o = new stdClass();	
 $o->attributes = new stdClass();	
 $o->attributes->url = 'http://www.scavix.com';	
-$a = array();	
+$a = [];	
 $a['system']['atad'] = 'wrong order';	
 if( avail($o,'attributes','url') )	
 log_debug("URL",$o->attributes->url);	
@@ -686,18 +751,26 @@ if( isset($a) && is_array($a['system']) && isset($a['system']['data']) && $a['sy
 log_debug("SysData",$a['system']['data']);	
 ```
 
-Definition: `public function avail()`
+Definition: `public function avail($args)`
 
-Returns: `boolean` True if the requested data is available, else false
+Returns: `bool` True if the requested data is available, else false
+
+Parameters:
+
+ * `mixed $args` Subject and path to check
 
 ## <a id='1a8686091133e72ae6bfdc7284ac4e74'/>ifavail
 Returns the first property of an object that is available.	
 See [ifnull](functions_system_functions#wiki-d630b26d96d94df85186b21e7c619dd9) for a detailed description as this works the same way.	
 Difference is that this only checks against null but also if a value is set (weak comparison against false).
 
-Definition: `public function ifavail()`
+Definition: `public function ifavail($args)`
 
 Returns: `mixed` The first set value or null of none found
+
+Parameters:
+
+ * `mixed $args` Subject and property names to check for values
 
 ## <a id='633cf90ffa77933eef6470f95d3b69bc'/>array_values_rec
 **SHORTCUT** [array_values](https://www.php.net/manual/en/function.array-values.php) on a multidimentional array	
@@ -771,6 +844,13 @@ Parameters:
 
  * `bool $appendnc` Append the current nc to the folder so that data is gone when nc changes
 
+## <a id='bf0c70a9034faad5ba3d8cb9da7a8755'/>system_mime_map
+Returns an array of key-value pairs representing MIME types (keys) and file extensions (values).
+
+Definition: `public function system_mime_map()`
+
+Returns: `array`
+
 ## <a id='11d673dc74c89150adce64f7b63e3d2d'/>system_mime_to_extension
 Return file extension based on mimetype.
 
@@ -781,3 +861,14 @@ Returns: `string|bool` extendion or false
 Parameters:
 
  * `string $mime` Given mime type
+
+## <a id='08d5a91f262d6d51278e2cfe4e27e3d5'/>system_guess_mime
+Guesses a MIME type from a filename based on the file extension.
+
+Definition: `public function system_guess_mime($filename)`
+
+Returns: `string|false` The detected MIME type or false
+
+Parameters:
+
+ * `string $filename` The filename to check

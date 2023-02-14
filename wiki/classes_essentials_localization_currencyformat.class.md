@@ -25,7 +25,7 @@ Converts a string formatted as supposed in this currency back to float.
 
 Definition: `public function StrToCurrencyValue($str)`
 
-Returns: `float` The value or false on error
+Returns: `float|false` The value or false on error
 
 Parameters:
 

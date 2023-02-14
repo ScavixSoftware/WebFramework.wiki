@@ -7,22 +7,6 @@ Definition: `public function globalcache_init()`
 
 Returns: `void`
 
-## <a id='2a441819fff75b3ff500afc48aea26ca'/>globalcache_cleanupkey
-Cleans up a key	
-Zend only allows A-Za-z0-9 characters, so everything else will be stripped out
-
-Definition: `public function globalcache_cleanupkey($key)`
-
-Returns: `string` Valid key
-
-Parameters:
-
- * `string $key` The key to be cleaned up
-
-## <a id='d6d04d23c263e9c2b28a38fe1b4a95fa'/>globalcache_initialize
-**INTERNAL** Delayed init method	
-
-
 ## <a id='0eb3e5cfe13721d191b40cd231e3687e'/>globalcache_set
 Save a value/object in the global cache.
 

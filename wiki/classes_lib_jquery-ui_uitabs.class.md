@@ -33,7 +33,7 @@ $tabControl->AddTab('My first tab')->content('my content');
 
 Definition: `public function AddToTab($tab_or_index, $content)`
 
-Returns: [uiTabs](classes_lib_jquery-ui_uitabs.class#wiki-822db4d3e2b540d2f72d6a9ac8032520) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -46,16 +46,16 @@ Sets the tab to be selected initially.
 
 Definition: `public function SetSelected($tab_or_index)`
 
-Returns: [uiTabs](classes_lib_jquery-ui_uitabs.class#wiki-822db4d3e2b540d2f72d6a9ac8032520) `$this`
+Returns: `static`
 
 Parameters:
 
  * `Renderable $tab_or_index` The tab itself or it's zero based index
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($options)`
+
+Definition: `public function __construct($options)`
 
 Returns: NOT DOCUMENTED
 

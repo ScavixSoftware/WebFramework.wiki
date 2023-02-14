@@ -69,3 +69,16 @@ Clears the LESS cache.
 Definition: `public function clear_less_cache()`
 
 Returns: `void`
+
+## <a id='2e0427efadc95bb6897ac5ede278a7c3'/>compile_less_code
+Compiles LESS code to CSS.
+
+Definition: `public function compile_less_code($less, $use_vars=false)`
+
+Returns: `string` The compiled CSS code
+
+Parameters:
+
+ * `string $less` The LESS code
+
+ * `bool $use_vars` Switch if defined variables should be used (default: true).

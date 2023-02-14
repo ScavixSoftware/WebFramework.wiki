@@ -10,7 +10,7 @@ Checks if VAT needs to be paid.
 
 Definition: `public function DoAddVat()`
 
-Returns: `boolean` true or false
+Returns: `bool` true or false
 
 ### <a id='c02ee5aedb85fb260e052cd6216f5ea2'/>FromOrderId
 Creates an instance from an order id.

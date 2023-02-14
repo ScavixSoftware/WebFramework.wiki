@@ -43,7 +43,7 @@ Parameters:
 
  * `array|string $postdata` Data to POST, associative array or string from [http_build_query](https://www.php.net/manual/en/function.http-build-query.php)
 
- * `array $request_header` Headers to send along with the request (one entry per header)
+ * `array|bool $request_header` Headers to send along with the request (one entry per header)
 
  * `int $cacheTTLsec` If set: time to life in cache
 
@@ -62,15 +62,15 @@ http://myusername:andpassord
 
 Definition: `public function downloadFile($url, $postdata=false, $request_header, $follow_location=true, $cookie_file=false)`
 
-Returns: `array` Array following the rules of the $_FILES superglobal (but without the first dimension) or FALSE if an error occured. Note that $_FILES may contain an error too!
+Returns: `array|false` Array following the rules of the $_FILES superglobal (but without the first dimension) or FALSE if an error occured. Note that $_FILES may contain an error too!
 
 Parameters:
 
  * `string $url` URL to file/script to download
 
- * `array $postdata` Optional data to post to the URI
+ * `array|bool $postdata` Optional data to post to the URI
 
- * `array $request_header` Headers to send along with the request (one entry per header)
+ * `array|bool $request_header` Headers to send along with the request (one entry per header)
 
  * `bool $follow_location` If true follows redirects
 

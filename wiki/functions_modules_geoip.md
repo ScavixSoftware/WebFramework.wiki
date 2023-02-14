@@ -14,7 +14,7 @@ Resolves an IP address to a location.
 
 Definition: `public function get_geo_location_by_ip($ip_address=null)`
 
-Returns: [stdClass](https://www.php.net/manual/en/class.stdclass.php) Object containing location information
+Returns: `stdClass|false` Object containing location information
 
 Parameters:
 
@@ -33,7 +33,7 @@ Resolves an IP address to geo coordinates.
 
 Definition: `public function get_coordinates_by_ip($ip=false)`
 
-Returns: `array` Associative array with keys 'latitude' and 'longitude'
+Returns: `array|false` Associative array with keys 'latitude' and 'longitude'
 
 Parameters:
 
@@ -44,7 +44,7 @@ Resolves an IP address to a country code
 
 Definition: `public function get_countrycode_by_ip($ipaddr=false)`
 
-Returns: `array` Country code or empty string if not found
+Returns: `array|bool` Country code or empty string if not found
 
 Parameters:
 

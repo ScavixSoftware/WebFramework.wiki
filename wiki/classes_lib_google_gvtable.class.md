@@ -14,6 +14,5 @@ Sets an option.
 Overrides parent to capture 'title' option as tables does not handle that.	
 We will instead create a &ltdiv class='caption'/&gt; element with the title once the table has been rendered.
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-**OVERRIDE** [GoogleVisualization::__initialize](classes_lib_google_googlevisualization.class#wiki-e73fd58146475678530a4e335d7f34fe)	
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
+**OVERRIDE** [GoogleVisualization::__construct](classes_lib_google_googlevisualization.class#wiki-48e31d49def4afe92573021e6198bcc5)	

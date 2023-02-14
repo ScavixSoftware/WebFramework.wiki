@@ -26,6 +26,10 @@ without having to create a domain for that. Natually doing that would be better 
 **INTERNAL** Returns a CSS resource	
 
 
+### <a id='8957b8a4d2d2d8f7e4c5f7a4c365255f'/>Texts
+**INTERNAL** Returns a JS file containing all for JS-usage registered texts	
+
+
 ### <a id='f8dc8fe7691f860ceaf522cd6ca25de7'/>ValidatedCacheResponse
 Writes out correct cache headers.	
 Writes best matching and of course correct caching headers to the browser	

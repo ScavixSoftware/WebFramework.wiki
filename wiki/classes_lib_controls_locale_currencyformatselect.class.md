@@ -19,10 +19,10 @@ Parameters:
 
  * `string $currency` Valid currency string
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($currency_code, $selected_format=false)`
+
+Definition: `public function __construct($currency_code, $selected_format=false)`
 
 Returns: NOT DOCUMENTED
 

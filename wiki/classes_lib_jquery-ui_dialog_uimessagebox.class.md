@@ -12,7 +12,7 @@ Creates a new uiMessageBox as error.
 
 Definition: `public static function Error($message)`
 
-Returns: [uiMessageBox](classes_lib_jquery-ui_dialog_uimessagebox.class#wiki-2d3a18da87922404ba6d094c4734a90b) A new uiMessagebox
+Returns: `static` A new uiMessagebox
 
 Parameters:
 
@@ -23,16 +23,16 @@ Creates a new uiMessageBox as hint.
 
 Definition: `public static function Hint($message)`
 
-Returns: `uiMessagebox` A new uiMessagebox
+Returns: `static` A new uiMessagebox
 
 Parameters:
 
  * `string $message` Hint text
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($message_text, $type, $title)`
+
+Definition: `public function __construct($message_text, $type, $title)`
 
 Returns: NOT DOCUMENTED
 

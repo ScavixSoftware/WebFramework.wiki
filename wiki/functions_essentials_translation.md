@@ -139,7 +139,7 @@ Checks if there are translations for the given culture.
 
 Definition: `public function checkForExistingLanguage($cultureCode)`
 
-Returns: `bool` true or false
+Returns: `string|bool` The given culture code or false
 
 Parameters:
 

@@ -37,13 +37,30 @@ Parameters:
 
  * `array|string $data` Data for OK action
 
+### <a id='236021ae4902bcfa8979441ad0417e8c'/>ConfirmDlg
+Like [AjaxAction::Confirm](classes_base_ajaxaction.class#wiki-70d9be9b139893aa6c69b5e77e614311), but returning a Dialog that may/should be extended in code.
+
+Definition: `public static function ConfirmDlg($text_base, $controller, $event, $data)`
+
+Returns: `\ScavixWDF\JQueryUI\Dialog\uiFormDialog`
+
+Parameters:
+
+ * `string $text_base` Text constants basename (like CONFIRMATION). Confirmation will need TITLE_$text_base and TXT_$text_base
+
+ * `mixed $controller` Controller for OK action
+
+ * `string $event` Method for OK action
+
+ * `array|string $data` Data for OK action
+
 ### <a id='68b08f36828089cabbd6b6a804b3273a'/>IsConfirmed
 Checks if the user has seen and accepted a confirmation.	
 See [AjaxAction::Confirm](classes_base_ajaxaction.class#wiki-70d9be9b139893aa6c69b5e77e614311)
 
 Definition: `public static function IsConfirmed($text_base)`
 
-Returns: `boolean` True if user clicked OK
+Returns: `bool` True if user clicked OK
 
 Parameters:
 

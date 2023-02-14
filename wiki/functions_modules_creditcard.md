@@ -13,14 +13,14 @@ Valid values for $cardname are returned ny [creditcard_getnames](functions_modul
 
 Definition: `public function creditcard_check($cardnumber, $cardname, $errornumber, $errortext)`
 
-Returns: `boolean` true or false
+Returns: `bool` true or false
 
 Parameters:
 
- * `type $cardnumber` Number to check
+ * `string $cardnumber` Number to check
 
- * `type $cardname` Card name
+ * `string $cardname` Card name
 
- * `type $errornumber` <b>OUT</b> The error number
+ * `int $errornumber` <b>OUT</b> The error number
 
- * `type $errortext` <b>OUT</b> The error message
+ * `string $errortext` <b>OUT</b> The error message

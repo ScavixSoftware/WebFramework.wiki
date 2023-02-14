@@ -19,7 +19,7 @@ Return the renderable object that shows any button, form or qr code to start the
 
 Definition: `public function GetStartCheckoutRenderable(IShopOrder $order)`
 
-Returns: `boolean`
+Returns: `bool`
 
 Parameters:
 
@@ -34,7 +34,7 @@ Returns: `bool|string` True if everything went well, errormessage as string othe
 
 Parameters:
 
- * `type $ipndata` Array with IPN data (i.e. POST data) from payment provider
+ * `mixed $ipndata` Array with IPN data (i.e. POST data) from payment provider
 
 ### <a id='5c0f102a9f4e7901ea0400f1c83d343f'/>HandleReturnFromPP
 Process the user returning from the PP.
@@ -52,7 +52,7 @@ Possibility to disable/enable the payment provider list
 
 Definition: `public function IsAvailable()`
 
-Returns: `type`
+Returns: `bool`
 
 ### <a id='7e4a98cbdf1c9af43860e6287b2dcc0a'/>SanitizePaymentProcessorId
 Ensure a valid processor_id

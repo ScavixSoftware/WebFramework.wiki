@@ -19,10 +19,10 @@ Parameters:
 
  * `string $culture_code` Selected culture code
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($culture_code, $selected_date_format=false, $selected_time_format=false, $timezone=false)`
+
+Definition: `public function __construct($culture_code, $selected_date_format=false, $selected_time_format=false, $timezone=false)`
 
 Returns: NOT DOCUMENTED
 

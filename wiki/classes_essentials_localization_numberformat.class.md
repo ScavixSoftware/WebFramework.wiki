@@ -25,7 +25,7 @@ Converts a number matching this objects formatting back to a float.
 
 Definition: `public function StrToNumber($str)`
 
-Returns: `float` The number or false on error
+Returns: `float|bool` The number or false on error
 
 Parameters:
 

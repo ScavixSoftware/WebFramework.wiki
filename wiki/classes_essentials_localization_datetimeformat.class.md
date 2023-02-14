@@ -14,7 +14,7 @@ Returns: `string` Formatted string
 
 Parameters:
 
- * `int $date` Time value (see [time](https://www.php.net/manual/en/function.time.php))
+ * `\DateTime|array|int $date` Time value (see [time](https://www.php.net/manual/en/function.time.php))
 
  * `int $format_id` Format identifier (one of the DateTimeFormta::DT_* constants)
 
@@ -42,7 +42,7 @@ Known Bugs:
 
 Definition: `public function StringToTime($str)`
 
-Returns: `int` The timestamp or FALSE on error
+Returns: `int|false` The timestamp or FALSE on error
 
 Parameters:
 

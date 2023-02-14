@@ -24,16 +24,16 @@ This will be used for value formatting.
 
 Definition: `public function setCulture(CultureInfo $ci)`
 
-Returns: [GoogleControl](classes_lib_google_googlecontrol.class#wiki-fb737e17205e2271e777caea0f597892) `$this`
+Returns: `static`
 
 Parameters:
 
  * `CultureInfo $ci` The culture object
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($tag, $frozen=true, $gchartsversion)`
+
+Definition: `public function __construct($tag, $frozen=true, $gchartsversion)`
 
 Returns: NOT DOCUMENTED
 

@@ -7,10 +7,10 @@ Provides automatic GA tracking.
 
 **Extends**: [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($account_code, $js_varname, $track_immediately=true, $track_prefix)`
+
+Definition: `public function __construct($account_code, $js_varname, $track_immediately=true, $track_prefix)`
 
 Returns: NOT DOCUMENTED
 

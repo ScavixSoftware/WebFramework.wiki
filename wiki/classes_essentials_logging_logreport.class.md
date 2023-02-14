@@ -51,4 +51,4 @@ Do not call directly but use a combination of [log_start_report](functions_essen
 
 Definition: `public function render()`
 
-Returns: `void`
+Returns: `string`

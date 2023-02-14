@@ -15,7 +15,7 @@ This will be stored for AJAX acceess
 
 Definition: `public function AddDataToRow($model)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -24,16 +24,20 @@ Parameters:
 ### <a id='9d893906a4ee1b691f54a2fe33189a43'/>AddNewRow
 Adds a new row, takes all arguments given and uses each as new data-cell.
 
-Definition: `public function AddNewRow()`
+Definition: `public function AddNewRow($args)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
+
+Parameters:
+
+ * `mixed $args` Values for the new row
 
 ### <a id='3d7b323471c2da25d81b1c1f0224c257'/>AddNewRowGroup
 Same as NewRowGroup($options) but returns $this to allow method chaining.
 
 Definition: `public function AddNewRowGroup($options=false)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -44,19 +48,19 @@ Adds a Pager to the table
 Will be displayed in the tables footer. See [Table::SetDataCallback](classes_lib_controls_table_table.class#wiki-8a0bd951431f8b1f28e36721f012fd44) for details how to	
 add data to a paged table.
 
-Definition: `public function AddPager($total_items, $items_per_page, $current_page=false, $max_pages_to_show)`
+Definition: `public function AddPager($items_per_page, $current_page=false, $max_pages_to_show, $toomany)`
 
-Returns: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8) `$this`
+Returns: `static`
 
 Parameters:
-
- * `int $total_items` Total number of items
 
  * `int $items_per_page` Items per page to be displayed
 
  * `int $current_page` One (1) based index of current page
 
  * `int $max_pages_to_show` Maximum links to pages to be shown
+
+ * `mixed $toomany` Catches cases where deprecated method structure is used in call. If present raises an exception.
 
 ### <a id='27c4e50909f1b2da9ef947d64307e805'/>AddRowAction
 Adds an action to the current row.	
@@ -65,7 +69,7 @@ will trigger an AJAX action.
 
 Definition: `public function AddRowAction($icon, $label, $handler=false, $method=false)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -73,7 +77,7 @@ Parameters:
 
  * `string $label` Action label (alt and tootltip text)
 
- * `object $handler` Object handling the action
+ * `object|string $handler` Object handling the action
 
  * `string $method` Objects method that handles the action
 
@@ -82,7 +86,7 @@ Clears the complete table.
 
 Definition: `public function Clear()`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
 
 ### <a id='8a52afac54d5704a4730e32189314fcf'/>ColGroup
 Gets the [ColGroup](classes_lib_controls_table_colgroup.class#wiki-8a52afac54d5704a4730e32189314fcf) definition	
@@ -135,7 +139,7 @@ Parameters:
  * `string $row_id` Id of the [Tr](classes_lib_controls_table_tr.class#wiki-94059bb88074d280b6902283edb526c7) object
 
 ### <a id='ea3f2b716e37357dfa99a7a13d357d5f'/>GotoPage
-**INTERNAL** Will be polled via AJAX to change the page if you defined a pager using [DatabaseTable::AddPager](classes_lib_controls_table_databasetable.class#wiki-95f25db5d9d7374993130515d3235d18)	
+**INTERNAL** Will be polled via AJAX to change the page if you defined a pager using [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8)	
 
 
 ### <a id='bf50d5e661106d0abe925af3c2e6f7e7'/>Header
@@ -197,13 +201,13 @@ Store this tables current page in the Session.
 
 Definition: `public function Persist($name, WdfBuffer $storage=null)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) $this
+Returns: `static`
 
 Parameters:
 
  * `string $name` A (session-)unique name for the table
 
- * `WdfBuffer $storage` Optional external Buffer to use a storage container
+ * `\ScavixWDF\WdfBuffer $storage` Optional external Buffer to use a storage container
 
 ### <a id='9f8f53680b26c10da3b993add473b9e0'/>PreRender
 **OVERRIDE** [Control::PreRender](classes_base_control.class#wiki-9f8f53680b26c10da3b993add473b9e0)	
@@ -214,7 +218,7 @@ Resets the current page to be the first.
 
 Definition: `public function ResetPager()`
 
-Returns: `$this`
+Returns: `static`
 
 ### <a id='43ad04e3390b4469e8e3e0d4ef838844'/>SetAlignment
 Takes one argument for each (previously set) column	
@@ -222,16 +226,20 @@ possible values: l, r, c (or: left, right, center) as strings
 sample $tab->SetAlignment('l','l','c','r') when there are 4+ columns	
 to skip a column just pass an empty string: $tab->SetAlignment('l','','','r')
 
-Definition: `public function SetAlignment()`
+Definition: `public function SetAlignment($args)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
+
+Parameters:
+
+ * `mixed $args` Alignement values
 
 ### <a id='b3cb72615a9519bfd6a7037f2a36656d'/>SetCaption
 Just sets the caption.
 
 Definition: `public function SetCaption($cap)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -242,7 +250,7 @@ Sets the format for a specific column.
 
 Definition: `public function SetColFormat($index, $format, $blank_if_false=false, $conditional_css)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -252,7 +260,7 @@ Parameters:
 
  * `bool $blank_if_false` If shall be empty if content is false (that may be 0 or '' too)
 
- * `type $conditional_css` See [CellFormat](classes_lib_controls_table_cellformat.class#wiki-04d2866056c84b2899a936a29913cd97) for explanation
+ * `array $conditional_css` See [CellFormat](classes_lib_controls_table_cellformat.class#wiki-04d2866056c84b2899a936a29913cd97) for explanation
 
 ### <a id='347ee8e45e565571451e00a1da9ae46a'/>SetCulture
 Just sets the culture.	
@@ -260,7 +268,7 @@ This will be used when value are formatted using a [CellFormat](classes_lib_cont
 
 Definition: `public function SetCulture($ci)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -272,7 +280,7 @@ Use this in conjuction with [Table::AddPager](classes_lib_controls_table_table.c
 
 Definition: `public function SetDataCallback($handler, $method)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -281,11 +289,15 @@ Parameters:
  * `string $method` Name of the method to be called
 
 ### <a id='c13bb1e8b249a369432c84a3bdda0277'/>SetFooter
-Takes all arguments given and uses each as row-title.
+Takes all arguments given and uses each as cell-value to add a footer row.
 
-Definition: `public function SetFooter()`
+Definition: `public function SetFooter($args)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
+
+Parameters:
+
+ * `mixed $args` Cell-values
 
 ### <a id='e38a1dd00914f223327a301066c45635'/>SetFormat
 Takes one argument for each (previously set) column	
@@ -293,16 +305,24 @@ possible values: see CellFormat class
 sample $tab->SetFormat('int','f2') when there are 2+ columns	
 to skip a column just pass an empty string: $tab->SetFormat('int','','','f2')
 
-Definition: `public function SetFormat()`
+Definition: `public function SetFormat($args)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
+
+Parameters:
+
+ * `mixed $args` Format values
 
 ### <a id='cd585d5ed4db64f95b162cb3287a45e5'/>SetHeader
 Takes all arguments given and uses each as row-title.
 
-Definition: `public function SetHeader()`
+Definition: `public function SetHeader($args)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
+
+Parameters:
+
+ * `mixed $args` Titles
 
 ### <a id='1dc818833cef0a48a9954eb4e830b9e9'/>SetStorage
 Sets the storage container.
@@ -313,7 +333,7 @@ Returns: `void`
 
 Parameters:
 
- * `WdfBuffer $storage` Buffer to be used as storage
+ * `\ScavixWDF\WdfBuffer $storage` Buffer to be used as storage
 
 ### <a id='73c130f2bcae405bc5d5cf58bb857991'/>Sortable
 Sets a sort handler for this table	
@@ -321,7 +341,7 @@ Note: this does not mean that the data can be sorted for display, but that the u
 
 Definition: `public function Sortable($handler, $method)`
 
-Returns: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -331,3 +351,11 @@ Parameters:
 
 ### <a id='2c457306ffece3e9320051be76a1b4d5'/>WdfRender
 **OVERRIDE** [Control::WdfRender](classes_base_control.class#wiki-2c457306ffece3e9320051be76a1b4d5)	
+
+
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
+
+
+Definition: `public function __construct()`
+
+Returns: NOT DOCUMENTED

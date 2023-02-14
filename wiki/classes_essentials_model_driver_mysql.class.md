@@ -31,6 +31,10 @@ MySQL database driver.
 **IMPLEMENTS** [IDatabaseDriver::getTableSchema](classes_essentials_model_driver_idatabasedriver.class#wiki-600affe7cad0fb2fa17b1052467488de)	
 
 
+### <a id='1f4460699905e6f9daaf592335996851'/>getTableSchema_bak
+**IMPLEMENTS** [IDatabaseDriver::getTableSchema](classes_essentials_model_driver_idatabasedriver.class#wiki-600affe7cad0fb2fa17b1052467488de)	
+
+
 ### <a id='2162c917d918adf96c3f14d55dc0fd45'/>initDriver
 **IMPLEMENTS** [IDatabaseDriver::initDriver](classes_essentials_model_driver_idatabasedriver.class#wiki-2162c917d918adf96c3f14d55dc0fd45)	
 

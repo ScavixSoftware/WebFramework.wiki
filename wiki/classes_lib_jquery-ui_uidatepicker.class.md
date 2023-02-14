@@ -23,7 +23,7 @@ Returns: `void`
 
 Parameters:
 
- * `HtmlPage $page` The HtmlPage
+ * `\ScavixWDF\Base\HtmlPage $page` The HtmlPage
 
  * `CultureInfo $cultureInfo` The [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) to be default
 
@@ -34,16 +34,27 @@ Sets the culture.
 
 Definition: `public function SetCulture($cultureInfo)`
 
-Returns: [uiDatePicker](classes_lib_jquery-ui_uidatepicker.class#wiki-6d37b080f8a224acfbb4314cea184b80) `$this`
+Returns: `static`
 
 Parameters:
 
  * `CultureInfo $cultureInfo` The (new) culture
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='d8d86578aa4d5afff64c0b98a9a7bb8f'/>setValue
+Sets the date value.
 
-Definition: `public function __initialize($value=false, $inline=false)`
+Definition: `public function setValue($value)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $value` Valid date string representation
+
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
+
+
+Definition: `public function __construct($value=false, $inline=false)`
 
 Returns: NOT DOCUMENTED
 

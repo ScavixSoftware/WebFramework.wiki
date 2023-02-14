@@ -25,7 +25,7 @@ Sets the alignment.
 
 Definition: `public function SetAlignment($alignment)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 

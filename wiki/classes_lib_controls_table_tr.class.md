@@ -61,14 +61,14 @@ Parameters:
 
  * `mixed $content` Contents for it
 
- * `array $options` See [Td::__initialize](classes_lib_controls_table_td.class#wiki-e73fd58146475678530a4e335d7f34fe) for options
+ * `array $options` See [Td::__construct](classes_lib_controls_table_td.class#wiki-48e31d49def4afe92573021e6198bcc5) for options
 
 ### <a id='43ad04e3390b4469e8e3e0d4ef838844'/>SetAlignment
 Sets the alignment for all columns.
 
 Definition: `public function SetAlignment($alignment)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -78,10 +78,10 @@ Parameters:
 **OVERRIDE** [Control::WdfRender](classes_base_control.class#wiki-2c457306ffece3e9320051be76a1b4d5)	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($options=false)`
+
+Definition: `public function __construct($options=false)`
 
 Returns: NOT DOCUMENTED
 

@@ -29,13 +29,13 @@ error_log. There will be some special arguments generated and passed to the scri
 
 Definition: `public function cli_run_script($php_script_path, $args, $extended_data=false, $return_cmdline=false)`
 
-Returns: `void`
+Returns: `void|string`
 
 Parameters:
 
- * `type $php_script_path` The script path
+ * `string $php_script_path` The script path
 
- * `type $args` All arguments
+ * `array $args` All arguments
 
  * `array $extended_data` Optional additional data to pass to the process
 

@@ -13,16 +13,16 @@ Sets an on change handler.
 
 Definition: `public function setOnChange($function)`
 
-Returns: [uiAutocomplete](classes_lib_jquery-ui_uiautocomplete.class#wiki-5878a43709b204174d673cba2c89aa0e) `$this`
+Returns: `static`
 
 Parameters:
 
  * `string $function` JS Handler function
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($options)`
+
+Definition: `public function __construct($options)`
 
 Returns: NOT DOCUMENTED
 

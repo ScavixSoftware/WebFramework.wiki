@@ -91,7 +91,7 @@ Overrides [ReflectionClass::getMethod](https://www.php.net/manual/en/reflectionc
 
 Definition: `public function getMethod($name)`
 
-Returns: [WdfReflectionMethod](classes_reflection_wdfreflectionmethod.class#wiki-e774e750a52cc541605f2aec50ead477) A WdfReflectionMethod instance or false on error
+Returns: `WdfReflectionMethod|null` A WdfReflectionMethod instance or false on error
 
 Parameters:
 

@@ -31,7 +31,7 @@ Sends an email.
 
 Definition: `public function mail_send($recipient, $subject, $message, $plainmessage, $attachments)`
 
-Returns: `boolean` true on success or string on error
+Returns: `bool|string` true on success or string on error
 
 Parameters:
 
@@ -61,7 +61,7 @@ Checks for valid email address.
 
 Definition: `public function mail_validate($email, $check_dns_too=true)`
 
-Returns: `boolean` true or false
+Returns: `bool` true or false
 
 Parameters:
 

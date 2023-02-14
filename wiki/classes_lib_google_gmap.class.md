@@ -14,7 +14,7 @@ Will use googles geolocation to resolve the address to a marker.
 
 Definition: `public function AddAddress($address, $title=false)`
 
-Returns: [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -27,7 +27,7 @@ Adds a marker to the map.
 
 Definition: `public function AddMarker($lat, $lng, $options)`
 
-Returns: [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -42,7 +42,7 @@ Shortcut for a named marker.
 
 Definition: `public function AddMarkerTitled($lat, $lng, $title, $options)`
 
-Returns: [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -74,7 +74,7 @@ Sets the maps center point.
 
 Definition: `public function setCenterPoint($lat, $lng)`
 
-Returns: [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -87,7 +87,7 @@ Sets the maps type.
 
 Definition: `public function setType($type)`
 
-Returns: [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -98,7 +98,7 @@ En-/Disabled the default map UI
 
 Definition: `public function setUiDisabled($disabled=false)`
 
-Returns: [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -109,16 +109,16 @@ Sets the maps zoom level.
 
 Definition: `public function setZoom($zoomlevel)`
 
-Returns: [gMap](classes_lib_google_gmap.class#wiki-c143d7fa9e220fbee6919ae7892e2575) `$this`
+Returns: `static`
 
 Parameters:
 
  * `int $zoomlevel` The initial zoom level
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($options)`
+
+Definition: `public function __construct($options)`
 
 Returns: NOT DOCUMENTED
 

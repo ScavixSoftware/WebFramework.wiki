@@ -7,13 +7,13 @@ A tfoot element in div annotation.
 
 **Extends**: [TBody](classes_lib_controls_table_tbody.class#wiki-c6fe630084a297e2eaea2c1fbcb8dbd7) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($options=false)`
+
+Definition: `public function __construct($options=false)`
 
 Returns: NOT DOCUMENTED
 
 Parameters:
 
- * `array $options` See [TBody::__initialize](classes_lib_controls_table_tbody.class#wiki-e73fd58146475678530a4e335d7f34fe)
+ * `array $options` See [TBody::__construct](classes_lib_controls_table_tbody.class#wiki-48e31d49def4afe92573021e6198bcc5)

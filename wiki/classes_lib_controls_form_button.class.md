@@ -12,7 +12,7 @@ Creates javascript code to redirect elsewhere on button click.
 
 Definition: `public function LinkTo($controller, $method, $data)`
 
-Returns: [Button](classes_lib_controls_form_button.class#wiki-87b7760f14fbff78d8819291f36ab9a0) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -23,9 +23,13 @@ Parameters:
  * `array|string $data` Optional data to be passed
 
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
+**DEPRECATED** This hides the parent Make method and should not be used anymore	
 Overrides [Control::Make](classes_base_control.class#wiki-529a05ca6c1263aab080ec4f20754411) with own logic.
 
-Definition: `public static function Make($label, $onclick=false)`
+### <a id='a2fb9a703d274288448da0270a1eeb1a'/>Textual
+Button creation shortcut
+
+Definition: `public static function Textual($label, $onclick=false)`
 
 Returns: [Button](classes_lib_controls_form_button.class#wiki-87b7760f14fbff78d8819291f36ab9a0) The new button
 
@@ -35,12 +39,12 @@ Parameters:
 
  * `string $onclick` OnClick JS code
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 Creates a Button.	
 Note that you can safely ignore all but the $label argument if your new button	
 shall not redirect elsewhere on click.
 
-Definition: `public function __initialize($label, $controller, $event, $data)`
+Definition: `public function __construct($label, $controller, $event, $data)`
 
 Returns: NOT DOCUMENTED
 

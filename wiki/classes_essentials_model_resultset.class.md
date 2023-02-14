@@ -52,7 +52,7 @@ $tables = $dataSource->ExecuteSql("SHOW TABLES")->Enumerate(0);
 
 Definition: `public function Enumerate($column_name, $distinct=true, $key_column_name=false)`
 
-Returns: `type`
+Returns: `array`
 
 Parameters:
 
@@ -67,7 +67,7 @@ Returns the error info
 
 Definition: `public function ErrorInfo()`
 
-Returns: `string` ErrorInfo
+Returns: `array` ErrorInfo
 
 ### <a id='31ac4771589c2531cbdfab03499cf975'/>ErrorOutput
 Returns the last statement and the error info	
@@ -95,17 +95,17 @@ Parameters:
 Overrides parent for buffering	
 See [PDOStatement::fetch](https://www.php.net/manual/en/pdostatement.fetch.php)
 
-Definition: `public function fetch($fetch_style=null, $cursor_orientation=null, $cursor_offset=null)`
+Definition: `public function fetch(int $mode=null, int $cursorOrientation=null, int $cursorOffset=null)`
 
 Returns: `mixed` See php.net docs
 
 Parameters:
 
- * `int $fetch_style` See php.net docs
+ * `int $mode` See php.net docs
 
- * `int $cursor_orientation` See php.net docs
+ * `int $cursorOrientation` See php.net docs
 
- * `int $cursor_offset` See php.net docs
+ * `int $cursorOffset` See php.net docs
 
 ### <a id='b52e4f8aa7bf7a6b27166b881c34d9ad'/>fetchAll
 Overrides parent for buffering	
@@ -133,7 +133,7 @@ list($min,$max) = $ds->ExecuteSql("SELECT min(a), max(a) FROM some_table")->fetc
 
 Definition: `public function fetchRow($assoc=true)`
 
-Returns: `array` The next rows values or false on error
+Returns: `array|false` The next rows values or false on error
 
 Parameters:
 
@@ -185,11 +185,11 @@ Definition: `public function GetSql()`
 Returns: `string` SQL query
 
 ### <a id='b121bae7e3eee1b2e3bae538a6b50475'/>HadError
-Returns the last query error code
+Returns if there was an error
 
 Definition: `public function HadError()`
 
-Returns: `int` The error code
+Returns: `bool` true if there was an error
 
 ### <a id='3c6e0b8a9c15224a8228b9a98ca1531d'/>key
 **IMPLEMENTS** [Iterator::key](https://www.php.net/manual/en/iterator.key.php)	
@@ -251,7 +251,7 @@ Note that this method will not clone the result, but return the object itself!
 
 Definition: `public function Process($callback)`
 
-Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) Returns `$this`
+Returns: [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c) Returns `$this`
 
 Parameters:
 

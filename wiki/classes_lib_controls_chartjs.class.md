@@ -35,7 +35,7 @@ Iterates series.
 
 Definition: `public function eachSeries($callback)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -46,7 +46,7 @@ Fill the chart with data using a callback.
 
 Definition: `public function fill($seriesCallback)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -64,7 +64,7 @@ Gets/Sets the legend.
 
 Definition: `public function legend($name, $value=null)`
 
-Returns: `mixed` Returns $this is value is given, else the data requested
+Returns: `mixed` Returns $this if value is given, else the data requested
 
 Parameters:
 
@@ -127,23 +127,12 @@ Parameters:
 **SHORTCUT** [ChartJS::scales](classes_lib_controls_chartjs.class#wiki-8e7bb02b763a2e07d30b4ab24beb7fa1)	
 
 
-### <a id='897a61a038755467536318f3c55af740'/>setColorRange
-Sets a [ColorRange](classes_base_color.class#wiki-c1373e6c3abababd7635ddd76be0db2c) for the chart.
-
-Definition: `public function setColorRange(ColorRange $range)`
-
-Returns: `$this`
-
-Parameters:
-
- * `ColorRange $range` Range of colors
-
-### <a id='8feaa50ca223fd78d6e50b2649d94ddc'/>setData
+### <a id='efc0773522a62352956eaf07a3060e59'/>setChartData
 Sets data.
 
-Definition: `public function setData(iterable $data, string $x_value_row, $pointType)`
+Definition: `public function setChartData(iterable $data, string $x_value_row, $pointType)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -153,12 +142,23 @@ Parameters:
 
  * `string $pointType` Optional classname of the Point handler
 
+### <a id='897a61a038755467536318f3c55af740'/>setColorRange
+Sets a [ColorRange](classes_base_color.class#wiki-c1373e6c3abababd7635ddd76be0db2c) for the chart.
+
+Definition: `public function setColorRange(ColorRange $range)`
+
+Returns: `static`
+
+Parameters:
+
+ * `\ScavixWDF\Base\Color\ColorRange $range` Range of colors
+
 ### <a id='4c34c79c10cce44c56dce1725f2dcb0d'/>setPieData
 Sets data for a Pie chart.
 
 Definition: `public function setPieData($name_value_pairs)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -169,11 +169,11 @@ Sets series names.
 
 Definition: `public function setSeries($seriesNames, $append=false)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
- * `string $seriesNames` Series names
+ * `array $seriesNames` Series names
 
  * `bool $append` If true, series will be appended, else existing will be replaced
 
@@ -182,7 +182,7 @@ Sets series data.
 
 Definition: `public function setSeriesData(iterable $data, string $series_row, string $x_value_row, string $y_value_row, $pointType)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -201,14 +201,14 @@ Sets this chart to be stacked.
 
 Definition: `public function setStacked()`
 
-Returns: `$this`
+Returns: `static`
 
 ### <a id='94480d9b9a003628716e15428e709a68'/>setTimeAxesX
 Sets the xAxes to be a time-scale.
 
 Definition: `public function setTimeAxesX($unit=false)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -219,7 +219,7 @@ Sets the chart title.
 
 Definition: `public function setTitle($text)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -230,7 +230,7 @@ Sets the chart type.
 
 Definition: `public function setType($type)`
 
-Returns: `$this`
+Returns: `static`
 
 Parameters:
 
@@ -253,7 +253,7 @@ Gets/Sets X-Axes labels.
 
 Definition: `public function xLabels($labels=null)`
 
-Returns: `mixed` $this is lables is given, else the data requested
+Returns: `mixed` $this if lables is given, else the data requested
 
 Parameters:
 

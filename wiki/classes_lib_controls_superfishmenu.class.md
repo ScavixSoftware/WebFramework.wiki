@@ -118,10 +118,10 @@ Returns: `void`
 **OVERRIDE** [Control::WdfRender](classes_base_control.class#wiki-2c457306ffece3e9320051be76a1b4d5)	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($label, $controller, $event, $data)`
+
+Definition: `public function __construct($label, $controller, $event, $data)`
 
 Returns: NOT DOCUMENTED
 

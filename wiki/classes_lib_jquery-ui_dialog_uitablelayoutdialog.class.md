@@ -13,7 +13,7 @@ Adds a line to the diaklog.
 
 Definition: `public function AddLine($label, $control=false)`
 
-Returns: [uiTableLayoutDialog](classes_lib_jquery-ui_dialog_uitablelayoutdialog.class#wiki-926c8fbadc1c4337ab790453530f2d3b) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -21,10 +21,10 @@ Parameters:
 
  * `mixed $control` Control for the second column
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($title, $options)`
+
+Definition: `public function __construct($title, $options)`
 
 Returns: NOT DOCUMENTED
 

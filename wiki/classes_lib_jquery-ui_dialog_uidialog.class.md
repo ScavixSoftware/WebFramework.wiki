@@ -15,7 +15,7 @@ Adds a button to the dialog.
 
 Definition: `public function AddButton($label, $action, $prepend=false)`
 
-Returns: [uiDialog](classes_lib_jquery-ui_dialog_uidialog.class#wiki-afe7677de4b2801983c9b4f86648fd1a) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -30,7 +30,7 @@ Adds a close button.
 
 Definition: `public function AddCloseButton($label, $action=false)`
 
-Returns: [uiDialog](classes_lib_jquery-ui_dialog_uidialog.class#wiki-afe7677de4b2801983c9b4f86648fd1a) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -46,10 +46,10 @@ Parameters:
 **SHORTCUT** [uiDialog::AddButton](classes_lib_jquery-ui_dialog_uidialog.class#wiki-05781e4bd802cf6c986208d378bde457)	
 
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($title, $options)`
+
+Definition: `public function __construct($title, $options)`
 
 Returns: NOT DOCUMENTED
 

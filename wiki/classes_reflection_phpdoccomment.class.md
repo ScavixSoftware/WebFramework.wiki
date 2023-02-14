@@ -84,6 +84,37 @@ Definition: `public function getReturn()`
 
 Returns: `mixed` The return doc or false on error
 
+### <a id='5a8692e8390a37d67a251a382987d356'/>getTags
+Returns tags with a given name.	
+Sample:	
+```php	
+$docComment->getTags('param',array('type','var','desc'));	
+```
+
+Definition: `public function getTags($name, $scheme)`
+
+Returns: `array` Array of associative arrays with tag data
+
+Parameters:
+
+ * `string $name` Tag name
+
+ * `array $scheme` Array of properties the pure description shall be split into
+
+### <a id='2073ea3ea34c471c3fc037577129659b'/>getTagValues
+Returns an array of all tags values.	
+Sample:	
+```php	
+//
+
+Definition: `public function getTagValues($name)`
+
+Returns: `array` Array of tag values
+
+Parameters:
+
+ * `mixed $name` Tag name
+
 ### <a id='3309a7a7941818e131b4dfb9a6349914'/>has
 Checks if there's a specific annotation present.
 
@@ -102,9 +133,13 @@ Will use all given arguments as input
 $dc->hasOne('internal','deprecated','override');	
 ```
 
-Definition: `public function hasOne()`
+Definition: `public function hasOne($args)`
 
 Returns: `bool` true or false
+
+Parameters:
+
+ * `mixed $args` Annotation names
 
 ### <a id='c9ad95228aa735bdda1aebf38da022af'/>Parse
 Creates a PhpDocComment instance from a string	
@@ -112,7 +147,7 @@ See [WdfReflector::getCommentObject](classes_reflection_wdfreflector.class#wiki-
 
 Definition: `public static function Parse($comment)`
 
-Returns: `boolean|PhpDocComment` False on error, else a PhpDocComment object
+Returns: `bool|PhpDocComment` False on error, else a PhpDocComment object
 
 Parameters:
 

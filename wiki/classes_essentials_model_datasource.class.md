@@ -11,10 +11,23 @@ Use this to execute SQL statements directly when you need to do so.
 
 
 ### <a id='e4892726a48c97cc3820e4a378d154a6'/>BuildInContraint
-Helper to create a valid 'column IN(0,1,2)' sting.	
+Helper to create a valid 'column IN(0,1,2)' string.	
 If given value is not an array or if it is empty will return '(0=1)' as valid SQL string.
 
 Definition: `public function BuildInContraint($field, $values)`
+
+Returns: `string` Valid constraint string
+
+Parameters:
+
+ * `string $field` Column name
+
+ * `mixed $values` Values or null or false
+
+### <a id='8a2699461e7886063742610856ec05ac'/>BuildNotInContraint
+Helper to create a valid 'column NOT IN(0,1,2)' string.
+
+Definition: `public function BuildNotInContraint($field, $values)`
 
 Returns: `string` Valid constraint string
 
@@ -112,7 +125,7 @@ Parameters:
 
  * `string $sql` SQL statement
 
- * `array $prms` Arguments for $sql
+ * `array|mixed $prms` Arguments for $sql
 
 ### <a id='dc489dc71c5d505ceef7ea51b431faa5'/>ExecuteSql
 Executes an SQL statement.
@@ -125,7 +138,7 @@ Parameters:
 
  * `string $sql` SQL statement
 
- * `array $parameter` Arguments
+ * `mixed $parameter` Arguments
 
 ### <a id='c55582518cba2c464f29f5bae1c68def'/>Get
 Returns a [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106) by name.	
@@ -178,7 +191,7 @@ Returns the id of the last inserted row.
 
 Definition: `public function LastInsertId($table=null)`
 
-Returns: `int` The last insert id
+Returns: `mixed` The last insert id
 
 Parameters:
 
@@ -276,6 +289,17 @@ Returns: `string` The quoted argument
 Parameters:
 
  * `string $value` The argument to quote
+
+### <a id='4cb9a947a5dcaf1fc47242f4d41358a8'/>QuoteColumnName
+Quotes a column name
+
+Definition: `public function QuoteColumnName($column)`
+
+Returns: `string` The quoted column name
+
+Parameters:
+
+ * `string $column` The column name to quote
 
 ### <a id='770686f7df75412d837a856564feea4f'/>releaseLock
 **SHORTCUT** [system_release_lock](functions_system#wiki-a6a02bfca4e5ac88460a9344ca968b86)	

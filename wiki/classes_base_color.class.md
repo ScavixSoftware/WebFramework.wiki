@@ -16,6 +16,19 @@ Parameters:
 
  * `string $hex_string` Valid HTML color string
 
+### <a id='219c63072cae2481ac97d1314a4b86e2'/>matchingFont
+Returns 'white' or 'black', which ever will be better readable if the given color is a background.
+
+Definition: `public static function matchingFont(Color $c, $swapvalue)`
+
+Returns: [Color](classes_base_color.class#wiki-cb5feb1b7314637725a2e73bdc9f7295) Black or White
+
+Parameters:
+
+ * `Color $c` The background color
+
+ * `int $swapvalue` Value when the default 'black' is replaced by 'white' (default: 100)
+
 ### <a id='7ddf32e17a6ac5ce04a8ecbf782ca509'/>random
 Composes a random [Color](classes_base_color.class#wiki-cb5feb1b7314637725a2e73bdc9f7295).
 
@@ -59,6 +72,17 @@ Parameters:
 
  * `float $a` Alpha (0-1)
 
+### <a id='e28c2b5776b8532ca7450afc5171f915'/>setAlpha
+Sets the alpha value of the color.
+
+Definition: `public function setAlpha($a)`
+
+Returns: `static`
+
+Parameters:
+
+ * `float|string $a` Alpha value as float (0..1) or string (00..FF)
+
 ##  class <a id='c1373e6c3abababd7635ddd76be0db2c'/>ColorRange
 Represents a color range.	
 Never construct a ColorRange directly, but use [Color::range](classes_base_color.class#wiki-37b19816109a32106d109e83bbb3c97d),	
@@ -71,7 +95,7 @@ Return the color corresponding to percent in the range.
 
 Definition: `public function fromPercent($percent)`
 
-Returns: [Color](classes_base_color.class#wiki-cb5feb1b7314637725a2e73bdc9f7295)
+Returns: `\ScavixWDF\Base\Color`
 
 Parameters:
 
@@ -82,7 +106,7 @@ Return the color corresponding to a value in the range.
 
 Definition: `public function fromValue($value)`
 
-Returns: [Color](classes_base_color.class#wiki-cb5feb1b7314637725a2e73bdc9f7295)
+Returns: `\ScavixWDF\Base\Color`
 
 Parameters:
 

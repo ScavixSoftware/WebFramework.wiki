@@ -28,7 +28,7 @@ Assigns an event to a button.
 
 Definition: `public function AddEventToButton($button_id, $event, $function)`
 
-Returns: [uiButtonSet](classes_lib_jquery-ui_uibuttonset.class#wiki-18d517626b83f4dbf0146d1a9ed3d168) `$this`
+Returns: `static`
 
 Parameters:
 
@@ -43,7 +43,7 @@ Change a buttons label.
 
 Definition: `public function ChangeLabel($button_id, $label)`
 
-Returns: [uiButtonSet](classes_lib_jquery-ui_uibuttonset.class#wiki-18d517626b83f4dbf0146d1a9ed3d168) `$this`
+Returns: `static`
 
 Parameters:
 

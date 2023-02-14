@@ -21,10 +21,10 @@ Parameters:
 
  * `string $href` Link to open if clicked
 
-### <a id='e73fd58146475678530a4e335d7f34fe'/>__initialize
-This is WDF constructor equivalent
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
-Definition: `public function __initialize($is_sub_navigation=false)`
+
+Definition: `public function __construct($is_sub_navigation=false)`
 
 Returns: NOT DOCUMENTED
 
