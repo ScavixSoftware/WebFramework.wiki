@@ -38,9 +38,13 @@ Parameters:
 ## <a id='edae67bc428bbd3195313de28d69d234'/>globalcache_clear
 Empty the whole cache.
 
-Definition: `public function globalcache_clear()`
+Definition: `public function globalcache_clear($expired_only=false)`
 
 Returns: `bool` true if ok, false on error
+
+Parameters:
+
+ * `bool $expired_only` If true, only expired entries will be deleted
 
 ## <a id='493f117e0a1b7b2256a9849ced073b3a'/>globalcache_delete
 Delete a value from the global cache.

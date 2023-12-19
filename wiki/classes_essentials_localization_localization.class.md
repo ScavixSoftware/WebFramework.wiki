@@ -3,8 +3,6 @@
 ##  class <a id='369686331c93d55e587441143ccdf427'/>Localization
 Helper class to wrap some tool functions.
 
-**Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
-
 ### <a id='c22fbf9b8225467a723f9e93c3b83454'/>convert_countrycode
 Converts 2-letter to 3-letter country codes and vice-versa.
 

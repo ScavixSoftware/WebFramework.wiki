@@ -3,8 +3,6 @@
 ##  class <a id='eea26cdf854c66227292ada8c942673e'/>HtmlListItem
 &lt;li&gt; element
 
-**Namespace**: [ScavixWDF\Controls](namespacetree#wiki-afbdd231deebc87eb0f6baa6e7bb6d72)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct

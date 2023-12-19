@@ -5,8 +5,6 @@ ScavixWDF sysadmin page
 This is a tweak mechanism that allows you to manage your application.	
 For example you can create strings, manage the cache and check the PHP configuration.
 
-**Namespace**: [ScavixWDF\Admin](namespacetree#wiki-a1d47e6657e1eec82482da314ef23eb1)
-
 **Extends**: [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef) &raquo; [Template](classes_base_template.class#wiki-278c491bdd8a53618c149c4ac790da34) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 **Subclasses**: [TranslationAdminBase](classes_essentials_translation_translationadminbase.class#wiki-fe90201953bfdbb9e433e2b6f88ac100)

@@ -4,8 +4,6 @@
 Represents a PHP DocComment as described in http://en.wikipedia.org/wiki/PHPDoc	
 Use [PhpDocComment::Parse](classes_reflection_phpdoccomment.class#wiki-c9ad95228aa735bdda1aebf38da022af) to create an instance.
 
-**Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
-
 ### <a id='e33273b2352247772af501e6e17e5010'/>EnsureDescription
 Ensures that there's a short description set.
 

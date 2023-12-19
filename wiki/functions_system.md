@@ -156,6 +156,17 @@ Parameters:
 
  * `bool $log_error` If true logs error to files, else just die
 
+## <a id='3b724cb29cedfc9920f93aee48bb73f5'/>system_die_http
+Terminates script execution and delivers valid HTTP header information.
+
+Definition: `public function system_die_http($code)`
+
+Returns: `void`
+
+Parameters:
+
+ * `mixed $code` The HTTP status code to be delivered,
+
 ## <a id='33a10212c6522cbe2d22badf899a535b'/>register_hook_function
 Registers a function to be executed on a system hook.	
 Note that this registers a function! If you want an objects method to be executed, see `register_hook()`.

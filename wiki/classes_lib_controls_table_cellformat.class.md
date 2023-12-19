@@ -16,8 +16,6 @@ Valid formats are:
 In fact you may also use `array('float',4)` if you want a float with four decimal places but this array syntax only applies to float/double.	
 How the values are actually formatted depends on the [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) you chose.
 
-**Namespace**: [ScavixWDF\Controls\Table](namespacetree#wiki-2f2870a08f5e5a9621415c3c41112991)
-
 ### <a id='520d0db389f362bf79ef56ca0af3dcab'/>Format
 **INTERNAL** Performs formatting of a table cell ([Td](classes_lib_controls_table_td.class#wiki-7205636bb6ee2cc464c30ce1cda43caa))	
 
@@ -33,7 +31,7 @@ Parameters:
 
  * `string $full_content` The string to format
 
- * `CultureInfo $culture` [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) object or false if not present
+ * `\ScavixWDF\Localization\CultureInfo $culture` [CultureInfo](classes_essentials_localization_cultureinfo.class#wiki-b2020762724d7d4d7bb3dae9f7319534) object or false if not present
 
 ### <a id='460a06fcfead396dae25efe5fed6c99c'/>GetFormat
 Gets the format.

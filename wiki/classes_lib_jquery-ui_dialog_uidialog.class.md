@@ -4,8 +4,6 @@
 Wraps a jQueryUI Dialog	
 See http://jqueryui.com/dialog/
 
-**Namespace**: [ScavixWDF\JQueryUI\Dialog](namespacetree#wiki-5e51f823587592e9fb5c90a4bcbe462f)
-
 **Extends**: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 **Subclasses**: [uiConfirmation](classes_lib_jquery-ui_dialog_uiconfirmation.class#wiki-a02e0b0dde7d80937c36d0957fe18ccb), [uiFormDialog](classes_lib_jquery-ui_dialog_uiformdialog.class#wiki-ed5129175a821bdcc382728f5c7afe1e), [uiMessageBox](classes_lib_jquery-ui_dialog_uimessagebox.class#wiki-2d3a18da87922404ba6d094c4734a90b), [uiTableLayoutDialog](classes_lib_jquery-ui_dialog_uitablelayoutdialog.class#wiki-926c8fbadc1c4337ab790453530f2d3b)

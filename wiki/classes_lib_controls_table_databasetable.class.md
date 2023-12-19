@@ -3,8 +3,6 @@
 ##  class <a id='adfab757d8335e0aaa13ea2730b3e8e8'/>DatabaseTable
 Allows to easily integrate database tables into UI.
 
-**Namespace**: [ScavixWDF\Controls\Table](namespacetree#wiki-2f2870a08f5e5a9621415c3c41112991)
-
 **Implements**: [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
 
 **Extends**: [Table](classes_lib_controls_table_table.class#wiki-51c45b795d5d18a3e4e0c37e8b20a141) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
@@ -166,7 +164,7 @@ Returns: NOT DOCUMENTED
 
 Parameters:
 
- * `DataSource $datasource` DataSource to use
+ * `\ScavixWDF\Model\DataSource $datasource` DataSource to use
 
  * `string $datatype` Datatype to be rendered
 

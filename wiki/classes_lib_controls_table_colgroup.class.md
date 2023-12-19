@@ -3,8 +3,6 @@
 ##  class <a id='8a52afac54d5704a4730e32189314fcf'/>ColGroup
 Represents a colgroup element but in div annotation.
 
-**Namespace**: [ScavixWDF\Controls\Table](namespacetree#wiki-2f2870a08f5e5a9621415c3c41112991)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='2350d593a3b4ff42f521b2a154c95233'/>NewCol

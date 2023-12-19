@@ -45,12 +45,14 @@
 			* [Query](classes_essentials_model_query.class#wiki-66c1b4c7f3dc385b68a9fa903ccd016d)
 			* [ConditionTree](classes_essentials_model_query.class#wiki-5a41ab45e03c75dc76ea2cf72013ea1e)
 			* [Condition](classes_essentials_model_query.class#wiki-9e2941b3c81256fac10392aaca4ccfde)
+			* [ConditionArgument](classes_essentials_model_query.class#wiki-d06953485bcd3290546079913849dd3b)
 		* **resultset**
 			* [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c)
 			* [WdfPdoStatement](classes_essentials_model_resultset.class#wiki-0cc94d8bea5461afa3dd837ce14c6626)
 		* [SelectQuery](classes_essentials_model_selectquery.class#wiki-9e18b615a0b4c55cde1b831716ea4d85)
 		* [TableSchema](classes_essentials_model_tableschema.class#wiki-454811dd62c658e0dcdbf9c3f65d94e5)
 	* **resources\**
+		* [jQueryTask](classes_essentials_resources_jquerytask.class#wiki-7d5533b805c3bb5f08b804ea03464b15)
 		* [preserveComments](classes_essentials_resources_lesscompiler.class#wiki-5b65d1012256eaaeb1cf7b5f466048b8)
 		* [WdfResource](classes_essentials_resources_wdfresource.class#wiki-9bf47540f44ad4d0a9606152573e3329)
 	* **session\**
@@ -74,7 +76,6 @@
 	* **controls\**
 		* [Anchor](classes_lib_controls_anchor.class#wiki-a34285645af2703a9501db6fc881e5df)
 		* [CanvasGauge](classes_lib_controls_canvasgauge.class#wiki-9d5505a1dda1013cc593556176e8b8ac)
-		* [ChartJS](classes_lib_controls_chartjs.class#wiki-be29b916d2f72262a795269b03b3476d)
 		* [ChartJS3](classes_lib_controls_chartjs3.class#wiki-f61ac9e96403dcb4a4fb6eb0db91edf9)
 		* [ContextMenu](classes_lib_controls_contextmenu.class#wiki-765b5c592d27653eb7102ee719640108)
 		* [Datamap](classes_lib_controls_datamap.class#wiki-4a8000fe260ebee35587382b33433852)
@@ -102,6 +103,7 @@
 		* [LeafLet](classes_lib_controls_leaflet.class#wiki-2e28bd90d2723f1554bf19d42895119c)
 		* **listing\**
 			* [WdfListing](classes_lib_controls_listing_wdflisting.class#wiki-b37a553739f081e48b2eedc9daebc344)
+			* [WdfListingFilter](classes_lib_controls_listing_wdflistingfilter.class#wiki-7c1d1c555e730ad0d7aa8e33cacdcc21)
 		* **locale\**
 			* [CurrencyFormatSelect](classes_lib_controls_locale_currencyformatselect.class#wiki-896b77430c88bb30f6e13243b2ab777e)
 			* [CurrencySelect](classes_lib_controls_locale_currencyselect.class#wiki-61082e690caaa824e0a89c2a1e0e7d4d)
@@ -110,10 +112,6 @@
 			* [RegionSelect](classes_lib_controls_locale_regionselect.class#wiki-24821a092b746a0ecdbf5d259251bf56)
 			* [TimeFormatEx](classes_lib_controls_locale_timeformatex.class#wiki-3a7c9195fec04ae1196d007e7cd32560)
 			* [TimezoneSelect](classes_lib_controls_locale_timezoneselect.class#wiki-26759f91f29a14a03e0041a43a237d4a)
-		* [SimplyScroll](classes_lib_controls_simplyscroll.class#wiki-e53be9bc166f3e98964efe323006b283)
-		* **superfishmenu**
-			* [SuperfishMenu](classes_lib_controls_superfishmenu.class#wiki-bf1666fd6bab3dc5d79c02d4225e8398)
-			* [SuperfishMenuItem](classes_lib_controls_superfishmenu.class#wiki-6af246f911fb2235db0552e75b1451ff)
 		* **table\**
 			* [CellFormat](classes_lib_controls_table_cellformat.class#wiki-04d2866056c84b2899a936a29913cd97)
 			* [ColGroup](classes_lib_controls_table_colgroup.class#wiki-8a52afac54d5704a4730e32189314fcf)
@@ -173,10 +171,14 @@
 			* [uiTreeNode](classes_lib_jquery-ui_uitreeview.class#wiki-3a2ddc0bb267df0961adc188f7f37e97)
 	* **widgets\**
 		* [GoogleAnalytics](classes_lib_widgets_googleanalytics.class#wiki-49c1f6ba43ca57e6df16f92e17e5052c)
-		* [SocialBookmarks](classes_lib_widgets_socialbookmarks.class#wiki-36eb590bf4a8fe6abf999cb5bf3bb315)
 * **modules\**
 	* **cli\**
 		* [CliLogger](classes_modules_cli_clilogger.class#wiki-525c498bf7d7de14e8998904a8f2df6f)
+		* [CliObjectStore](classes_modules_cli_cliobjectstore.class#wiki-79451b7385d4e705f8c739ab0acc0d12)
+		* [CliSession](classes_modules_cli_clisession.class#wiki-0e5d2209c42cf85a5e3e197caa548749)
+		* [DevServer](classes_modules_cli_devserver.class#wiki-99e9b6147ca1a81c8c443c05fafb7e94)
+		* [HelpTask](classes_modules_cli_helptask.class#wiki-5400b79c7f6549233087f8dff40979ff)
+		* [SearchTask](classes_modules_cli_searchtask.class#wiki-a1f0c445c3a68b2428da24255ba58d67)
 	* **curlwrapper\**
 		* [WebRequest](classes_modules_curlwrapper_webrequest.class#wiki-34e0aa17801748720591aab9d3cb05ad)
 	* **globalcache**
@@ -196,6 +198,9 @@
 	* **timeframe**
 		* [ITimeframeDataobject](classes_modules_timeframe#wiki-ad1992e63a37a9f052f7cec547cd2336)
 		* [TimeFrame](classes_modules_timeframe#wiki-a5f6bfb6f39e73820f2b44cb62d21e7e)
+	* **uploads\**
+		* [WdfFileModel](classes_modules_uploads_folderarchivetask.class#wiki-1f28ca24d5c2129f6fa4645816d0043d)
+		* [WdfFolderArchive](classes_modules_uploads_wdffolderarchive.class#wiki-22c6bd28ff00a373cf7be54dcc8e065d)
 * **reflection\**
 	* [ExternalResourceAttribute](classes_reflection_externalresourceattribute.class#wiki-9c68ca134c75696770a5746136b31e98)
 	* [PhpDocComment](classes_reflection_phpdoccomment.class#wiki-06804e334eb25ba1e0d3ff0a6ca1df0d)

@@ -4,8 +4,6 @@
 This represents a region in a culture.	
 Let's say this is the 'US' in 'en-US'.
 
-**Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
-
 ### <a id='0ff7ec80cd2469ba896ac2bedd20d6a7'/>ContainsCulture
 Checks if this region contains a culture.	
 Useful to check if a language is spoken in a region.

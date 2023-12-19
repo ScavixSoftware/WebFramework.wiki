@@ -3,8 +3,6 @@
 ##  class <a id='a84e70a2312c5c70650d9c364e5c527f'/>AjaxAction
 Helper class to build common JavaScript codes for usage in AJAX aware controls.
 
-**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
-
 ### <a id='01e5d3a960920007d7d29fc91d5bb81b'/>CloseConfirmation
 Return JS code to close a previously generated confirmation dialog	
 See [AjaxAction::Confirm](classes_base_ajaxaction.class#wiki-70d9be9b139893aa6c69b5e77e614311)

@@ -3,8 +3,6 @@
 ##  class <a id='51ba2c181002cd003d3069df2fe7fd72'/>PdfPrintTask
 Wraps PDF printing using puppeteer
 
-**Namespace**: [ScavixWDF\Tasks](namespacetree#wiki-967d955779ce51d51c6a8845713605db)
-
 **Extends**: [Task](classes_tasks_task.class#wiki-eaeb30f9f18e0c50b178676f3eaef45f)
 
 ### <a id='2972c42b5a8ce294b0a533b45327e8e9'/>detectPuppeteer

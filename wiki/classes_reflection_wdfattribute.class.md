@@ -14,6 +14,4 @@ sample
 	
 Some more samples can be found at [WdfReflector::GetClassAttributes](classes_reflection_wdfreflector.class#wiki-813acbbf331f7ddf4907ce89e1133482)
 
-**Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
-
 **Subclasses**: [PublicAttribute](classes_reflection_publicattribute.class#wiki-c18d5cded690ce3dc18a5d231052e216), [RequestParamAttribute](classes_reflection_requestparamattribute.class#wiki-3b979a957f9e8a5e775eab3d032c3a5d), [ResourceAttribute](classes_reflection_resourceattribute.class#wiki-dd7bc5b5307b8c55cf6110310bc47628)

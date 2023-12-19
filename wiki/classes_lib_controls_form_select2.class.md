@@ -3,8 +3,6 @@
 ##  class <a id='b07d35fe7bfcd47ab069247c6fd0f900'/>Select2
 See https://select2.org/
 
-**Namespace**: [ScavixWDF\Controls\Form](namespacetree#wiki-46f97e6c7b257b559a53d7e662896058)
-
 **Extends**: [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='4d29ea5f748c4cfda37434ce76a5e788'/>opt

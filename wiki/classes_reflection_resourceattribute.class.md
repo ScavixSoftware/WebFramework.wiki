@@ -8,8 +8,6 @@ Note this above a class to force the resouce to be automatically searched and ad
 @attribute[Resource('ineed/thisstyle.css')]	
 ```
 
-**Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
-
 **Extends**: [WdfAttribute](classes_reflection_wdfattribute.class#wiki-050fd79d90004f09bc5ad9caaf0a93da)
 
 **Subclasses**: [ExternalResourceAttribute](classes_reflection_externalresourceattribute.class#wiki-9c68ca134c75696770a5746136b31e98)

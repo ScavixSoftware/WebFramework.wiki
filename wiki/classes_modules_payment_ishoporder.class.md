@@ -3,8 +3,6 @@
 ##  interface <a id='1c67f96d00c3c22f1ab9002cd0e3acbb'/>IShopOrder
 Order [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)s must implement this interface.
 
-**Namespace**: [ScavixWDF\Payment](namespacetree#wiki-cd00062a283798146bbfb329c37272d4)
-
 ### <a id='4084bac208fb93578848c85b59b7f697'/>DoAddVat
 Checks if VAT needs to be paid.
 

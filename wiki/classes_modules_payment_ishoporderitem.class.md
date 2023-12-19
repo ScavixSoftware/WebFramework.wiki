@@ -3,8 +3,6 @@
 ##  interface <a id='97745ff2e14aebb2225c7647a8a059bc'/>IShopOrderItem
 Order items [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)s must implement this.
 
-**Namespace**: [ScavixWDF\Payment](namespacetree#wiki-cd00062a283798146bbfb329c37272d4)
-
 ### <a id='df35b39cfb39b7eccc79e2746206283d'/>GetAmount
 Gets the price per item converted into the requested currency.
 

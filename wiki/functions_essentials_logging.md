@@ -218,7 +218,7 @@ Use case:
 log_if( !isset($some_var), "Missing data");	
 ```
 
-Definition: `public function log_if($condition, $a1=null, $a2=null, $a3=null, $a4=null, $a5=null, $a6=null, $a7=null, $a8=null, $a9=null, $a10=null)`
+Definition: `public function log_if($condition, $args)`
 
 Returns: `bool` Returns the $condition itself (true|false)
 
@@ -226,25 +226,7 @@ Parameters:
 
  * `bool $condition` true or false
 
- * `mixed $a1` Values to be logged
-
- * `mixed $a2` Values to be logged
-
- * `mixed $a3` Values to be logged
-
- * `mixed $a4` Values to be logged
-
- * `mixed $a5` Values to be logged
-
- * `mixed $a6` Values to be logged
-
- * `mixed $a7` Values to be logged
-
- * `mixed $a8` Values to be logged
-
- * `mixed $a9` Values to be logged
-
- * `mixed $a10` Values to be logged
+ * `mixed $args` Values to be logged
 
 ## <a id='450e0fb1f7f0479a040cd97524045e93'/>log_if_not
 Calls log_debug if the condition is FALSE and then returns the condition.	
@@ -256,7 +238,7 @@ do_something_with($some_var);
 }	
 ```
 
-Definition: `public function log_if_not($condition, $a1=null, $a2=null, $a3=null, $a4=null, $a5=null, $a6=null, $a7=null, $a8=null, $a9=null, $a10=null)`
+Definition: `public function log_if_not($condition, $args)`
 
 Returns: `bool`
 
@@ -264,25 +246,7 @@ Parameters:
 
  * `bool $condition` true or false
 
- * `mixed $a1` Values to be logged
-
- * `mixed $a2` Values to be logged
-
- * `mixed $a3` Values to be logged
-
- * `mixed $a4` Values to be logged
-
- * `mixed $a5` Values to be logged
-
- * `mixed $a6` Values to be logged
-
- * `mixed $a7` Values to be logged
-
- * `mixed $a8` Values to be logged
-
- * `mixed $a9` Values to be logged
-
- * `mixed $a10` Values to be logged
+ * `mixed $args` Values to be logged
 
 ## <a id='6d911062c88457fcbded181a7c376132'/>log_start_report
 Starts a report named $name	
@@ -334,36 +298,38 @@ Parameters:
 ## <a id='b246d8d42d7bee30f75f89d4fc34a252'/>start_timer
 Starts a named timer.
 
-Definition: `public function start_timer($name)`
+Definition: `public function start_timer($name, $label=false)`
 
-Returns: `string` Timer-Identifier
+Returns: `string` Timer name (the $name parameter)
 
 Parameters:
 
  * `string $name` Name of the timer
 
+ * `string $label` Optional label, defaults to $name
+
 ## <a id='7bbe2d4f78861cde2d3184069e42c520'/>hit_timer
 Set a marker in a named timer.
 
-Definition: `public function hit_timer($id, $label)`
+Definition: `public function hit_timer($name, $label)`
 
 Returns: `void`
 
 Parameters:
 
- * `string $id` Timer-Identifier
+ * `string $name` Timer name
 
  * `string $label` Label to be written
 
 ## <a id='e24d39518877f71376a79db5bf5d71c7'/>finish_timer
 Finishes a timer and writes it to log.
 
-Definition: `public function finish_timer($id, $min_ms=false)`
+Definition: `public function finish_timer($name, $min_ms=false)`
 
 Returns: `void`
 
 Parameters:
 
- * `string $id` Timer-Identifier
+ * `string $name` Timer name
 
  * `int $min_ms` Minimum milliseconds that must be reached for the timer to be written to log

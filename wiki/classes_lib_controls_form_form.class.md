@@ -3,8 +3,6 @@
 ##  class <a id='d359c6df99b25183d81f7d728b71de0e'/>Form
 Wraps an HTML &ltform&gt; element.
 
-**Namespace**: [ScavixWDF\Controls\Form](namespacetree#wiki-46f97e6c7b257b559a53d7e662896058)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='0ef9c66b9ac62719c781d2a6faa80d11'/>AddCheckbox

@@ -3,8 +3,6 @@
 ##  class <a id='fff93f999631161f407e728af11bb7b5'/>OAuthHandler
 Handles the complete OAuth process.
 
-**Namespace**: [ScavixWDF\OAuth](namespacetree#wiki-fe1a5812cae9566c39d13ea1d33f2344)
-
 ### <a id='0c5c43c7900a58a998c872f937ae33ad'/>authorize
 Starts the OAuth process.
 
@@ -39,4 +37,4 @@ Returns: `bool` True or false
 
 Parameters:
 
- * `OAuthStorageModel|false $model` Optional model with stored oauth data
+ * `OAuthStorageModel $model` Optional model with stored oauth data

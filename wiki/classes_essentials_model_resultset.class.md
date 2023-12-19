@@ -5,9 +5,7 @@ This is our own Statement class
 There are some difficulties with PHPs PDOStatement class as it will not allow us to override all methods (Traversable hides Iterator).	
 So we cannot simply inherit from there, but must wrap it.
 
-**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
-
-**Implements**: [Iterator](https://www.php.net/manual/en/class.iterator.php) [ArrayAccess](https://www.php.net/manual/en/class.arrayaccess.php) [Serializable](https://www.php.net/manual/en/class.serializable.php)
+**Implements**: [Iterator](https://www.php.net/manual/en/class.iterator.php) [ArrayAccess](https://www.php.net/manual/en/class.arrayaccess.php)
 
 ### <a id='558b85e80332fbf11c050345f0bb9f8e'/>bindValue
 Overrides parent to capture arguments	
@@ -90,6 +88,19 @@ Returns: `bool` true or false
 Parameters:
 
  * `array $input_parameters` An array of values with as many elements as there are bound parameters in the SQL statement being executed
+
+### <a id='11f48ef7080aae2b226b991fb88523a6'/>ExecuteWithArguments
+Executes the query representes by this [ResultSet](classes_essentials_model_resultset.class#wiki-753634afefcc71d8909e469be3d9661c).	
+Will autodetect if the query references named (:arg1, :arg2) or numerical (?) arguments	
+and bind the values from $arguments accordingly.
+
+Definition: `public function ExecuteWithArguments($arguments)`
+
+Returns: `mixed` The query result
+
+Parameters:
+
+ * `array $arguments` Array of arguments, matching the SQL query given.
 
 ### <a id='5374034a40c8d6800cb4f449c2ea00a0'/>fetch
 Overrides parent for buffering	
@@ -308,7 +319,5 @@ Parameters:
 ##  class <a id='0cc94d8bea5461afa3dd837ce14c6626'/>WdfPdoStatement
 **INTERNAL** Extends PDOStatement so that we can easily capture calling [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106)	
 
-
-**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
 
 **Extends**: [PDOStatement](https://www.php.net/manual/en/class.pdostatement.php)

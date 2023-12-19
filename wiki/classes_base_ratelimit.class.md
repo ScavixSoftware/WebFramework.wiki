@@ -4,7 +4,7 @@
 Tool class to help stop flooding systems.	
 You may define a RateLimit on the fly directly where it is needed:	
 ```php	
-if( !RateLimit::Define('mycontroller1')->PerSecond(10,100)->Reserve(5) )	
+if( !RateLimit::Define('mycontroller1')->PerSeconds(10,100)->Reserve(5) )	
 WdfException::Raise("429 Too Many Requests");	
 ```
 Or you may inhertit your own class with some predefined limits:	
@@ -13,11 +13,11 @@ class MyLimits extends RateLimit
 {	
 static function Dashboard()	
 {	
-return RateLimit::Define(__METHOD__)->PerSecond(5,5)->PerDay(1,1000)->Reserve(3);	
+return RateLimit::Define(__METHOD__)->PerSeconds(5,5)->PerDays(1,1000)->Reserve(3);	
 }	
 static function Login()	
 {	
-if( !RateLimit::Define(__METHOD__)->PerSecond(5,5)->PerDay(1,1000)->Reserve(3) )	
+if( !RateLimit::Define(__METHOD__)->PerSeconds(5,5)->PerDays(1,1000)->Reserve(3) )	
 WdfException::Raise("429 Too Many Requests");	
 }	
 }	
@@ -27,10 +27,6 @@ WdfException::Raise("429 Too Many Requests");
 // or even	
 MyLimits::Login();	
 ```
-
-**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
-
-**Extends**: ScavixWDF
 
 ### <a id='9312cc2f02f42764c70c3713f80fe219'/>Define
 Entry point for method chaining a new rate limit.
@@ -133,13 +129,15 @@ Parameters:
 End point for method chaining.	
 Tries to reseve a 'slot' for this limit if possible for $timeout_seconds seconds.
 
-Definition: `public function Reserve($timeout_seconds)`
+Definition: `public function Reserve($timeout_seconds, $verbose=true)`
 
 Returns: `bool` True if reserved successfully, else false
 
 Parameters:
 
  * `int $timeout_seconds` Maximum secods to try for
+
+ * `bool $verbose` If true will [log_debug](functions_essentials_logging#wiki-e78d28de4839c1b40e75b7843af89bc5) if Reserve fails
 
 ### <a id='c9cc8cce247e49bae79f15173ce97354'/>Save
 **INTERNAL** RateLimits are never saved like this	

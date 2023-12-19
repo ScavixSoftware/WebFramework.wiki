@@ -4,8 +4,6 @@
 A TreeView control.	
 Nodes are represented by [uiTreeNode](classes_lib_jquery-ui_uitreeview.class#wiki-3a2ddc0bb267df0961adc188f7f37e97) objects
 
-**Namespace**: [ScavixWDF\JQueryUI](namespacetree#wiki-7471c7e0039c6c62538840305c5464f4)
-
 **Extends**: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='2883f519a4af4a2339b7ce8230b1d2cd'/>AddRootNode
@@ -45,8 +43,6 @@ Parameters:
 
 ##  class <a id='3a2ddc0bb267df0961adc188f7f37e97'/>uiTreeNode
 Represents a tree node in a [uiTreeView](classes_lib_jquery-ui_uitreeview.class#wiki-6866d79c9c16f07e6f78610966129cd7).
-
-**Namespace**: [ScavixWDF\JQueryUI](namespacetree#wiki-7471c7e0039c6c62538840305c5464f4)
 
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 

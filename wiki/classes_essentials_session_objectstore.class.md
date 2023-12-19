@@ -7,8 +7,6 @@ dramatically once a fair number of objects is reached. To avoid this we use a sp
 ObjectStore. In fact, we implemented different stores for different scenarios, all inherited from this	
 base class.
 
-**Namespace**: [ScavixWDF\Session](namespacetree#wiki-f4f962d579053c46c366847eaad311aa)
-
 **Subclasses**: [APCStore](classes_essentials_session_apcstore.class#wiki-d1c527887b14bcbb6b3d7e6ef7e19dce), [DbStore](classes_essentials_session_dbstore.class#wiki-aa463889315d37e5426871792a69aac4), [FilesStore](classes_essentials_session_filesstore.class#wiki-0ec23b428592f32af64973d061f83a78), [RedisStore](classes_essentials_session_redisstore.class#wiki-8c3d0f327d19934814a9070874765c2b), [SessionStore](classes_essentials_session_sessionstore.class#wiki-8b5a7fde5a1d4c5ceeaae9793ec90dc0)
 
 ### <a id='8c6384dda98d8864d00e29dc96179970'/>Cleanup

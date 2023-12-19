@@ -3,8 +3,6 @@
 ##  class <a id='d7c18a95478187fe07ed502f952ae9e2'/>RequestLogEntry
 Represents an entry in the wdf_requests table.
 
-**Namespace**: [ScavixWDF\Logging](namespacetree#wiki-b897984c0d896174d161daf5d576ebde)
-
 **Extends**: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
 
 ### <a id='8c6384dda98d8864d00e29dc96179970'/>Cleanup

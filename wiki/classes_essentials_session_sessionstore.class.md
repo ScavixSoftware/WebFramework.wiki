@@ -5,8 +5,6 @@ Stores objects in the SESSION.
 Well...this is the storage that does what we did not want anymore: Blow up the PHP Session.	
 It ist straight and some cases it can be useful, because it's configurationless.
 
-**Namespace**: [ScavixWDF\Session](namespacetree#wiki-f4f962d579053c46c366847eaad311aa)
-
 **Extends**: [ObjectStore](classes_essentials_session_objectstore.class#wiki-4ba74563164839d0b8410b3f864f8e58)
 
 ### <a id='8c6384dda98d8864d00e29dc96179970'/>Cleanup

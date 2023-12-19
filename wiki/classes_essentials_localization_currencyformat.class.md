@@ -3,8 +3,6 @@
 ##  class <a id='4db0b453d80c8fe4b4f0b3ff914bd718'/>CurrencyFormat
 Helper class for currency formatting.
 
-**Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
-
 ### <a id='520d0db389f362bf79ef56ca0af3dcab'/>Format
 Formats a currency value to string.
 

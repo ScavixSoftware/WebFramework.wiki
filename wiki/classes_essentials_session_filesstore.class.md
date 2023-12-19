@@ -5,9 +5,9 @@ Stores objects in the filesystem.
 This is by far the fastets [ObjectStore](classes_essentials_session_objectstore.class#wiki-4ba74563164839d0b8410b3f864f8e58) implementation. As we use it mostly,	
 it is most commonly updated!
 
-**Namespace**: [ScavixWDF\Session](namespacetree#wiki-f4f962d579053c46c366847eaad311aa)
-
 **Extends**: [ObjectStore](classes_essentials_session_objectstore.class#wiki-4ba74563164839d0b8410b3f864f8e58)
+
+**Subclasses**: [CliObjectStore](classes_modules_cli_cliobjectstore.class#wiki-79451b7385d4e705f8c739ab0acc0d12)
 
 ### <a id='8c6384dda98d8864d00e29dc96179970'/>Cleanup
 **OVERRIDE** [ObjectStore::Cleanup](classes_essentials_session_objectstore.class#wiki-8c6384dda98d8864d00e29dc96179970)	

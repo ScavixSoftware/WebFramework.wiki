@@ -11,8 +11,6 @@ $some_does = MyModelClass::Make()->orAll()->like('firstname','%john%')->equal('l
 foreach( $some_does as $sd ) echo $sd;	
 ```
 
-**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
-
 **Implements**: [Iterator](https://www.php.net/manual/en/class.iterator.php) [Countable](https://www.php.net/manual/en/class.countable.php) [ArrayAccess](https://www.php.net/manual/en/class.arrayaccess.php)
 
 **Subclasses**: [CommonModel](classes_essentials_model_commonmodel.class#wiki-3542c90e3927dc9b058df8d8543eeea4), [OAuthStorageModel](classes_modules_oauth_oauthstoragemodel.class#wiki-b4a5d5614044bb6c90dc91064a1469c4), [RequestLogEntry](classes_essentials_logging_requestlogentry.class#wiki-d7c18a95478187fe07ed502f952ae9e2), [WdfTaskModel](classes_tasks_wdftaskmodel.class#wiki-98c9fd5f80f7e61f4293046ae1a7747d)
@@ -81,6 +79,18 @@ Returns: `array` Associative array of fieldname=>value pairs
 Parameters:
 
  * `mixed $names` List of column names to return (each: if value present)
+
+### <a id='3cfc31c067ef679c8601b47fd48428fb'/>AsJson
+Returns a JSON representation of this object.	
+If fact it is just a shortcut to ```json_encode($this->AsArray($filter))```.
+
+Definition: `public function AsJson($filter)`
+
+Returns: `string`
+
+Parameters:
+
+ * `mixed $filter` List of column names to return (each: if value present)
 
 ### <a id='9d7183f16acce70658f686ae7f1a4d20'/>binary
 Check if a fields value is binary equal to another value.
@@ -275,6 +285,13 @@ Definition: `public abstract function GetTableName()`
 
 Returns: `string` Table name
 
+### <a id='f36d77b8d2913c3de131c63447ca7c96'/>GetTableSchema
+Returns the [TableSchema](classes_essentials_model_tableschema.class#wiki-454811dd62c658e0dcdbf9c3f65d94e5) of this [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784).
+
+Definition: `public function GetTableSchema()`
+
+Returns: [TableSchema](classes_essentials_model_tableschema.class#wiki-454811dd62c658e0dcdbf9c3f65d94e5)
+
 ### <a id='6d86bbcbc6646e952e3b0b2829ad6a23'/>greaterThan
 Check if a fields value is greater than something.
 
@@ -343,6 +360,17 @@ Returns: `bool` true or false
 Parameters:
 
  * `string $name` Column name to check for
+
+### <a id='51f1f344c102359e0bdd70eb9ae5c847'/>HasValue
+Checks if there's a value set for the given column.
+
+Definition: `public function HasValue($name)`
+
+Returns: `bool`
+
+Parameters:
+
+ * `string $name` Column name
 
 ### <a id='061c0f607446c5f26244624e0434c72d'/>having
 Adds a HAVING statement.
@@ -554,6 +582,19 @@ Parameters:
 **SHORTCUT** [Model::notEqual](classes_essentials_model_model.class#wiki-80bfff5241ffe1f0c9eb31d4e01a3581)($property,$value)	
 
 
+### <a id='0f21c4749270bffc160866782e32474c'/>neqBinary
+Check if a fields value is binary NOT equal to another value.
+
+Definition: `public function neqBinary($property, $value)`
+
+Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
+
+Parameters:
+
+ * `string $property` Property-/Fieldname
+
+ * `mixed $value` Value to check against
+
 ### <a id='f86822cce4f087054b9778044aee4742'/>newerThan
 Condition: column $property must be datetime and it's value newer than given interval	
 See [DateTimeEx::youngerThan](classes_base_datetimeex.class#wiki-e2d4b33fb502e06299390d8146558d7f)
@@ -586,6 +627,19 @@ $m2 = $q->eq('id',2)->current();
 Definition: `public function noop()`
 
 Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
+
+### <a id='2f9808abd6e77830c77c4ee645f63298'/>notBinary
+Check if a field has NOT a BINARY value.
+
+Definition: `public function notBinary($property, $value)`
+
+Returns: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) `clone $this`
+
+Parameters:
+
+ * `string $property` Property-/Fieldname
+
+ * `mixed $value` Value to check for
 
 ### <a id='80bfff5241ffe1f0c9eb31d4e01a3581'/>notEqual
 Check if a field has NOT a value.
@@ -772,7 +826,7 @@ Parameters:
  * `bool $flipped` If true switches the roles of $property and $value
 
 ### <a id='cc3021f05ef05afc5762f5607222975a'/>SanitizeValues
-**DEPRECATED** This uses a non existant function, so atm does nothing	
+**DEPRECATED** (2022/07) This uses a non existant function, so atm does nothing	
 Uses <system_sanitize_parameters> to sanitze all field values.
 
 ### <a id='c9cc8cce247e49bae79f15173ce97354'/>Save
@@ -830,6 +884,22 @@ Parameters:
 
  * `array $args` The arguments of the raw SQL query part
 
+### <a id='8a5bf3695a31d2da46734641ae952f26'/>TryGetClassFromTablename
+Tries to find a model by its table name.	
+ATM this is crap. We'll need some kind of database schema description	
+to be able to map models to tables and on the same time ensure table structure.	
+That way we will get real Code-First ORM.
+
+Definition: `public static function TryGetClassFromTablename($tablename, $ds=null)`
+
+Returns: `string` The [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784) classname if found, an empty string otherwise.
+
+Parameters:
+
+ * `string $tablename` The name of the table
+
+ * `DataSource $ds` Optional datasource to use.
+
 ### <a id='1bd0737c2020a17b96068565fee85593'/>TypedValue
 **INTERNAL** Wrapper around private method to allow overriding without breaking internal functionality	
 
@@ -862,3 +932,15 @@ Parameters:
 
 ### <a id='fa0ed5b5c600145bdd9a299952b99651'/>yt
 **SHORTCUT** [Model::newerThan](classes_essentials_model_model.class#wiki-f86822cce4f087054b9778044aee4742)($property, $value, $interval)	
+
+
+### <a id='adcd3557392e908f126e8a7d22383259'/>__log_dynamic_property_access
+
+
+Definition: `protected function __log_dynamic_property_access($name)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `$name` NOT DOCUMENTED

@@ -3,8 +3,6 @@
 ##  class <a id='765b5c592d27653eb7102ee719640108'/>ContextMenu
 Wraps a context menu.
 
-**Namespace**: [ScavixWDF\Controls](namespacetree#wiki-afbdd231deebc87eb0f6baa6e7bb6d72)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='4c5cab730e9788cedeed485362bf2daf'/>AddDefault

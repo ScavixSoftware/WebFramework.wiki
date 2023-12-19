@@ -3,8 +3,6 @@
 ##  class <a id='d1c527887b14bcbb6b3d7e6ef7e19dce'/>APCStore
 Implements [ObjectStore](classes_essentials_session_objectstore.class#wiki-4ba74563164839d0b8410b3f864f8e58) for use with APC.
 
-**Namespace**: [ScavixWDF\Session](namespacetree#wiki-f4f962d579053c46c366847eaad311aa)
-
 **Extends**: [ObjectStore](classes_essentials_session_objectstore.class#wiki-4ba74563164839d0b8410b3f864f8e58)
 
 ### <a id='8c6384dda98d8864d00e29dc96179970'/>Cleanup

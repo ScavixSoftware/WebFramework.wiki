@@ -3,8 +3,6 @@
 ##  class <a id='62d4b3db70594c739410d8c9f7c19565'/>NumberFormat
 Helper class to deal with numbers.
 
-**Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
-
 ### <a id='520d0db389f362bf79ef56ca0af3dcab'/>Format
 Formats a number to string.
 

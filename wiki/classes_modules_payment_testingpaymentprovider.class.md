@@ -3,8 +3,6 @@
 ##  class <a id='93310ce0fb01fda9c188427a37e08702'/>TestingPaymentProvider
 Payment provider for testing.
 
-**Namespace**: [ScavixWDF\Payment](namespacetree#wiki-cd00062a283798146bbfb329c37272d4)
-
 **Extends**: [PaymentProvider](classes_modules_payment_paymentprovider.class#wiki-0b0338e43c86ba9ae611bca2aea03774)
 
 ### <a id='16a8a728860a54f27c3978acaa15ba78'/>IsAvailable

@@ -3,8 +3,6 @@
 ##  class <a id='4a8000fe260ebee35587382b33433852'/>Datamap
 Datamap wrapper for https://github.com/markmarkoh/datamaps
 
-**Namespace**: [ScavixWDF\Controls](namespacetree#wiki-afbdd231deebc87eb0f6baa6e7bb6d72)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='3a8e4c06e471595f6eb262bb9b5582d9'/>conf
@@ -42,7 +40,7 @@ Parameters:
 ### <a id='897a61a038755467536318f3c55af740'/>setColorRange
 Sets a color range for the datamap.
 
-Definition: `public function setColorRange(ColorRange $range)`
+Definition: `public function setColorRange($range)`
 
 Returns: `static`
 

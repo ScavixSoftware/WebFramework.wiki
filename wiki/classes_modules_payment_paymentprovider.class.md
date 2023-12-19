@@ -3,8 +3,6 @@
 ## abstract class <a id='0b0338e43c86ba9ae611bca2aea03774'/>PaymentProvider
 Payment providers must extend this class.
 
-**Namespace**: [ScavixWDF\Payment](namespacetree#wiki-cd00062a283798146bbfb329c37272d4)
-
 **Subclasses**: [Gate2Shop](classes_modules_payment_gate2shop.class#wiki-9108b16eb29d91556814735f87bd5dc5), [PayPal](classes_modules_payment_paypal.class#wiki-ad69e733ebae8d264bccaa38d68830e8), [TestingPaymentProvider](classes_modules_payment_testingpaymentprovider.class#wiki-93310ce0fb01fda9c188427a37e08702)
 
 ### <a id='14a3b3b2230e91cec112141c5eeb578c'/>GetCheckoutInputFields

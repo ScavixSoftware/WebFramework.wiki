@@ -23,5 +23,3 @@ return $res;
 // more methods	
 }	
 ```
-
-**Namespace**: [ScavixWDF\Payment](namespacetree#wiki-cd00062a283798146bbfb329c37272d4)

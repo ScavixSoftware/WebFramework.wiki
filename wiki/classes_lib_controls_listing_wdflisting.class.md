@@ -3,9 +3,7 @@
 ##  class <a id='b37a553739f081e48b2eedc9daebc344'/>WdfListing
 NOT DOCUMENTED
 
-**Namespace**: [ScavixWDF\Controls\Listing](namespacetree#wiki-a90b76ae6252b9ae2d610589da5a802b)
-
-**Implements**: <ScavixWDF> [ICallable](classes_system_objects#wiki-a59c0e8d365935597ef13eb1938e05e6)
+**Implements**: <>
 
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 

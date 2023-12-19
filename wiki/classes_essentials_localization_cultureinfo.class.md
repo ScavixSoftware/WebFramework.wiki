@@ -5,8 +5,6 @@ Represents culture information.
 See http://msdn.microsoft.com/en-us/library/system.globalization.cultureinfo%28v=vs.71%29.aspx	
 for some theory
 
-**Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
-
 **Subclasses**: [ExcelCulture](classes_lib_controls_table_excelculture.class#wiki-d02c91a5f0dca5ed53c103c41ee9cabc)
 
 ### <a id='a28ab681a2b25cddb7c94338767aa3c2'/>DefaultRegion
@@ -180,3 +178,24 @@ Parameters:
  * `string $timezone` Timezone identifier
 
  * `bool $alwaysConvertTimesToTimezone` If true format methods will convert values to this timezone
+
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
+
+
+Definition: `public function __construct($code, $parent, $iso, $english, $native, $rtl)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `$code` NOT DOCUMENTED
+
+ * `$parent` NOT DOCUMENTED
+
+ * `$iso` NOT DOCUMENTED
+
+ * `$english` NOT DOCUMENTED
+
+ * `$native` NOT DOCUMENTED
+
+ * `$rtl` NOT DOCUMENTED

@@ -3,8 +3,6 @@
 ##  class <a id='b4a5d5614044bb6c90dc91064a1469c4'/>OAuthStorageModel
 Represents a dataset in the wdf_oauthstore table.
 
-**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
-
 **Extends**: [Model](classes_essentials_model_model.class#wiki-a559b87068921eec05086ce5485e9784)
 
 ### <a id='eaacfc6e91cc3f3151ac0fa785198c6e'/>ChangeLocalId

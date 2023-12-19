@@ -4,8 +4,6 @@
 This is a checkbox allowing to choose if timezone information shall be added to date/time formats.	
 Showns an inline sample of how this will look like
 
-**Namespace**: [ScavixWDF\Controls\Locale](namespacetree#wiki-3bd9cedc775de2967a8548bdfa82a187)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='966094e0d4adcdf26426e218047e9c02'/>RefreshSample

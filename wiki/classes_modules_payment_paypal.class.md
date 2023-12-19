@@ -3,8 +3,6 @@
 ##  class <a id='ad69e733ebae8d264bccaa38d68830e8'/>PayPal
 PayPal payment provider.
 
-**Namespace**: [ScavixWDF\Payment](namespacetree#wiki-cd00062a283798146bbfb329c37272d4)
-
 **Extends**: [PaymentProvider](classes_modules_payment_paymentprovider.class#wiki-0b0338e43c86ba9ae611bca2aea03774)
 
 ### <a id='f60d934289f1939477ad1062af4e832b'/>CheckIPNCall

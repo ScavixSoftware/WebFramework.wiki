@@ -5,8 +5,6 @@ Interface for database drivers.
 Although ScavixWDF uses [PDO](https://www.php.net/manual/en/class.pdo.php) each database has it's specialities so we need a driver interface.	
 The actual database drivers must imeplement this to be compatible with ScavixWDF.
 
-**Namespace**: [ScavixWDF\Model\Driver](namespacetree#wiki-433a37cdee7ffdafc25c5e1ab6963b7e)
-
 ### <a id='6b463f2cc2f409da62a14ee5fe4b816a'/>createTable
 Create a table from an objects schema.	
 We are not sure if we will ever implement this side as we prefer to create our tables in the database.

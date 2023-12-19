@@ -3,8 +3,6 @@
 ##  class <a id='e0626222614bdee31951d84c64e5e9ff'/>Select
 Represents a select element.
 
-**Namespace**: [ScavixWDF\Controls\Form](namespacetree#wiki-46f97e6c7b257b559a53d7e662896058)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 **Subclasses**: [CurrencyFormatSelect](classes_lib_controls_locale_currencyformatselect.class#wiki-896b77430c88bb30f6e13243b2ab777e), [CurrencySelect](classes_lib_controls_locale_currencyselect.class#wiki-61082e690caaa824e0a89c2a1e0e7d4d), [DateTimeFormatSelect](classes_lib_controls_locale_datetimeformatselect.class#wiki-1f2e427f261322c48aca7e8d93d72026), [LanguageSelect](classes_lib_controls_locale_languageselect.class#wiki-024efd5411a9a2884209f4046fc29276), [RegionSelect](classes_lib_controls_locale_regionselect.class#wiki-24821a092b746a0ecdbf5d259251bf56), [Select2](classes_lib_controls_form_select2.class#wiki-b07d35fe7bfcd47ab069247c6fd0f900), [TimezoneSelect](classes_lib_controls_locale_timezoneselect.class#wiki-26759f91f29a14a03e0041a43a237d4a)
@@ -40,7 +38,7 @@ Parameters:
  * `Control $opt_group` If given the option will be added to this optgroup element. Create one via [Select::CreateGroup](classes_lib_controls_form_select.class#wiki-db27061d418632341d465f9dcb240a2b).
 
 ### <a id='686e697538050e4664636337cc3b834f'/>Create
-**DEPRECATED** Use Make and method-chaining instead	
+**DEPRECATED** (2022/07) Use Make and method-chaining instead	
 Created and return a [Select](classes_lib_controls_form_select.class#wiki-e0626222614bdee31951d84c64e5e9ff) control.
 
 ### <a id='db27061d418632341d465f9dcb240a2b'/>CreateGroup
@@ -100,7 +98,7 @@ Parameters:
  * `bool $on` if true, activates, else stops
 
 ### <a id='9876521369855fc342384f7cb1e2e6a7'/>SetCurrentValue
-**DEPRECATED** Use [Select::setValue](classes_lib_controls_form_select.class#wiki-d8d86578aa4d5afff64c0b98a9a7bb8f) instead	
+**DEPRECATED** (2021/03) Use [Select::setValue](classes_lib_controls_form_select.class#wiki-d8d86578aa4d5afff64c0b98a9a7bb8f) instead	
 
 
 ### <a id='de5d7a1c8b618fecc81bd22b79ef798a'/>setName

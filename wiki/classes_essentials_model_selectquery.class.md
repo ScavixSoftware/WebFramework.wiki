@@ -4,6 +4,4 @@
 **INTERNAL** SQL SELECT query builder	
 
 
-**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
-
 **Extends**: [Query](classes_essentials_model_query.class#wiki-66c1b4c7f3dc385b68a9fa903ccd016d)

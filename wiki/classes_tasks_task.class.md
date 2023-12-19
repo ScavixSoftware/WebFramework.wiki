@@ -10,9 +10,7 @@ You may delay them using [WdfTaskModel](classes_tasks_wdftaskmodel.class#wiki-98
 You may execute them from command line:	
 `php index.php mytask-domywork`
 
-**Namespace**: [ScavixWDF\Tasks](namespacetree#wiki-967d955779ce51d51c6a8845713605db)
-
-**Subclasses**: [CheckTask](classes_tasks_checktask.class#wiki-335a4910470724f22ce78b607eb3def6), [ClearTask](classes_tasks_cleartask.class#wiki-14d78d7d68506007b79b95ed04179b1d), [CreateTask](classes_tasks_createtask.class#wiki-95b36dfec3b87262059d181f411e640a), [DbTask](classes_tasks_dbtask.class#wiki-4c8249d414aaa7948dac662c07046a84), [PdfPrintTask](classes_tasks_pdfprinttask.class#wiki-51ba2c181002cd003d3069df2fe7fd72), [TaskPool](classes_tasks_taskpool.class#wiki-1edd7ff0e169f624c7b426747f7349b2), [WdfCronTask](classes_tasks_wdfcrontask.class#wiki-db5657f7773a96263cbca68b6b1bfb2d), [WebRequest](classes_modules_curlwrapper_webrequest.class#wiki-34e0aa17801748720591aab9d3cb05ad)
+**Subclasses**: [CheckTask](classes_tasks_checktask.class#wiki-335a4910470724f22ce78b607eb3def6), [ClearTask](classes_tasks_cleartask.class#wiki-14d78d7d68506007b79b95ed04179b1d), [CreateTask](classes_tasks_createtask.class#wiki-95b36dfec3b87262059d181f411e640a), [DbTask](classes_tasks_dbtask.class#wiki-4c8249d414aaa7948dac662c07046a84), [DevServer](classes_modules_cli_devserver.class#wiki-99e9b6147ca1a81c8c443c05fafb7e94), [PdfPrintTask](classes_tasks_pdfprinttask.class#wiki-51ba2c181002cd003d3069df2fe7fd72), [TaskPool](classes_tasks_taskpool.class#wiki-1edd7ff0e169f624c7b426747f7349b2), [WdfCronTask](classes_tasks_wdfcrontask.class#wiki-db5657f7773a96263cbca68b6b1bfb2d), [WebRequest](classes_modules_curlwrapper_webrequest.class#wiki-34e0aa17801748720591aab9d3cb05ad)
 
 ### <a id='24aa4117da86c41684ad25742832dfa6'/>Async
 Creates a WdfTaskModel for async processing.
@@ -73,13 +71,15 @@ Parameters:
 ### <a id='b423abbdb9f034b73a149ac455118675'/>IsRunning
 Checks if another Task is already running.
 
-Definition: `public static function IsRunning($method)`
+Definition: `public static function IsRunning($method, $args=false)`
 
 Returns: `bool` true if present, else false
 
 Parameters:
 
  * `string $method` Task method to check for (default: run)
+
+ * `array|false $args` Optional arguments to check for (default: false)
 
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Generic static construction method that can be called on subclasses.	
@@ -110,3 +110,14 @@ Returns: `void`
 Parameters:
 
  * `array $args` Array with arguments
+
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
+
+
+Definition: `public function __construct(WdfTaskModel $model=null)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `$model [default: null]` NOT DOCUMENTED

@@ -41,6 +41,14 @@ Parameters:
 
  * `bool $return_cmdline` If true will not execute, but just return the commandline
 
+## <a id='23d6b5e3aed17d674b078b09667b1949'/>cli_list_processes
+**INTERNAL** Lists all processes.	
+
+
+## <a id='fd0c97145f484c5094262a178dc8376a'/>cli_running_as_sudo
+**INTERNAL** Detects if script is running as root.	
+
+
 ## <a id='267776993e9b6c0edac67ab0cb545346'/>cli_run_taskprocessor
 **INTERNAL** Runs a PHP process for background task processing	
 

@@ -5,8 +5,6 @@ Wraps ReflectionClass and provides additional functionality regarding Attributes
 This is central class as it ensures correct DocComment parsing even if a bytecode cache (like APC) is active and removing them.	
 There's also intensive caching active to improve speed.
 
-**Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
-
 **Extends**: [ReflectionClass](https://www.php.net/manual/en/class.reflectionclass.php)
 
 ### <a id='d5d8806d52fc3409d16d807ef56e7aec'/>CreateObject

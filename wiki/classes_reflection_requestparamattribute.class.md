@@ -6,8 +6,6 @@ Allows to automatically pass REQUEST parameters to methods arguments.
 in the doccomment will make the following usable:	
 function SomeMethod($joe){ log_debug($joe); }
 
-**Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
-
 **Extends**: [WdfAttribute](classes_reflection_wdfattribute.class#wiki-050fd79d90004f09bc5ad9caaf0a93da)
 
 ### <a id='f1d399379743b616975d6c72a1a649dd'/>IsOptional

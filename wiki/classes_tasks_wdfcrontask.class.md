@@ -13,8 +13,6 @@ Note that in (difference to cron) this will not run each fill X minutes, but eac
 Next run will be scheduled after current run is over, so running a long task hourly will result	
 in more and more shifting away from the complete hour.
 
-**Namespace**: [ScavixWDF\Tasks](namespacetree#wiki-967d955779ce51d51c6a8845713605db)
-
 **Extends**: [Task](classes_tasks_task.class#wiki-eaeb30f9f18e0c50b178676f3eaef45f)
 
 ### <a id='b6ec7abeb6ae29cc35a4b47475e12afe'/>Process
@@ -37,9 +35,26 @@ Parameters:
 
 
 ### <a id='ec53a8c4f07baed5d8825072c89799be'/>Status
+Prints status about cron tasks.
 
-NOT DOCUMENTED
+Definition: `public function Status($args)`
+
+Returns: `void`
+
+Parameters:
+
+ * `mixed $args` Unused
 
 ### <a id='f698f67f5666aff10729d8a1cb1c14d2'/>Trigger
+Manually triggers cron intervals.	
+```
+// Syntax: wdfcron-trigger (1|5|10|15|30|45|60)	
+```
 
-NOT DOCUMENTED
+Definition: `public function Trigger($args)`
+
+Returns: `void`
+
+Parameters:
+
+ * `mixed $args` CLI args

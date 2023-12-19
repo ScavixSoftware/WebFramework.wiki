@@ -3,8 +3,6 @@
 ##  class <a id='e15012775882d0263bb80d5acb3a53b6'/>WdfClosure
 Implements persistable closures.
 
-**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
-
 ### <a id='24546c1f9e273eb91ad5a85ea22ec66d'/>getClosure
 **INTERNAL** 	
 

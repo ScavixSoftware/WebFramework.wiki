@@ -3,8 +3,6 @@
 ##  class <a id='f61ac9e96403dcb4a4fb6eb0db91edf9'/>ChartJS3
 Represents a Chart.js chart
 
-**Namespace**: [ScavixWDF\Controls](namespacetree#wiki-afbdd231deebc87eb0f6baa6e7bb6d72)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='f8b59a9bb377d86cdd82c13c0cedf8af'/>addPieData
@@ -177,7 +175,7 @@ Parameters:
 ### <a id='efc0773522a62352956eaf07a3060e59'/>setChartData
 Sets data.
 
-Definition: `public function setChartData(iterable $data, string $x_value_row, $pointType)`
+Definition: `public function setChartData(iterable $data, string $x_value_row, $pointType, $pointdatacallback=false)`
 
 Returns: `$this`
 
@@ -189,10 +187,12 @@ Parameters:
 
  * `string $pointType` Optional classname of the Point handler
 
+ * `Closure $pointdatacallback` Optional closure receiving $row,$series,$x_value_row_name
+
 ### <a id='897a61a038755467536318f3c55af740'/>setColorRange
 Sets a [ColorRange](classes_base_color.class#wiki-c1373e6c3abababd7635ddd76be0db2c) for the chart.
 
-Definition: `public function setColorRange(ColorRange $range)`
+Definition: `public function setColorRange($range)`
 
 Returns: `$this`
 
@@ -269,7 +269,7 @@ Parameters:
 ### <a id='cb0173c18e727a6f5f200e4bf57bf485'/>setSeriesData
 Sets series data.
 
-Definition: `public function setSeriesData(iterable $data, string $series_row, string $x_value_row, string $y_value_row, $pointType)`
+Definition: `public function setSeriesData(iterable $data, string $series_row, string $x_value_row, string $y_value_row, $pointType, $pointdatacallback=false)`
 
 Returns: `$this`
 
@@ -283,7 +283,9 @@ Parameters:
 
  * `string $y_value_row` Name of the field with the y-values
 
- * `\Closure|string $pointType` Optional name of the Point handler or a callable receiving $row,$series,$series_row_name,$x_value_row_name,$y_value_row_name
+ * `callable|string $pointType` Optional classname of the Point handler
+
+ * `Closure $pointdatacallback` Optional closure receiving $row,$series,$series_row_name,$x_value_row_name,$y_value_row_name
 
 ### <a id='d40256e5d5a3ca669c668b65e608198b'/>setSeriesOrder
 Defines the drawing order of the data series.

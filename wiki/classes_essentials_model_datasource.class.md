@@ -4,17 +4,33 @@
 Provides access to a database.	
 Use this to execute SQL statements directly when you need to do so.
 
-**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
-
 ### <a id='fbb5ed502023d1104a639533914752cf'/>Affected_Rows
 **SHORTCUT** [DataSource::getAffectedRowsCount](classes_essentials_model_datasource.class#wiki-a0ae8933a2ed085ed0a76070389e0582)	
+**DEPRECATED** (2023/09) Use getAffectedRowsCount instead	
 
 
-### <a id='e4892726a48c97cc3820e4a378d154a6'/>BuildInContraint
+### <a id='393edf42190be40607c0ead25c173c0e'/>BuildInConstraint
 Helper to create a valid 'column IN(0,1,2)' string.	
 If given value is not an array or if it is empty will return '(0=1)' as valid SQL string.
 
-Definition: `public function BuildInContraint($field, $values)`
+Definition: `public function BuildInConstraint($field, $values)`
+
+Returns: `string` Valid constraint string
+
+Parameters:
+
+ * `string $field` Column name
+
+ * `mixed $values` Values or null or false
+
+### <a id='e4892726a48c97cc3820e4a378d154a6'/>BuildInContraint
+**DEPRECATED** (2023/10) Typo in name, use BuildInConstraint instead.	
+
+
+### <a id='417bbba24ecd7409eff2e945aaf2aa7e'/>BuildNotInConstraint
+Helper to create a valid 'column NOT IN(0,1,2)' string.
+
+Definition: `public function BuildNotInConstraint($field, $values)`
 
 Returns: `string` Valid constraint string
 
@@ -25,20 +41,12 @@ Parameters:
  * `mixed $values` Values or null or false
 
 ### <a id='8a2699461e7886063742610856ec05ac'/>BuildNotInContraint
-Helper to create a valid 'column NOT IN(0,1,2)' string.
+**DEPRECATED** (2023/10) Typo in name, use BuildNotInConstraint instead.	
 
-Definition: `public function BuildNotInContraint($field, $values)`
-
-Returns: `string` Valid constraint string
-
-Parameters:
-
- * `string $field` Column name
-
- * `mixed $values` Values or null or false
 
 ### <a id='89e7f9b7714e31867d6d48a8503dd2b6'/>CacheDLookUp
 **SHORTCUT** to [DataSource::DLookUp](classes_essentials_model_datasource.class#wiki-a57ec97d28370e36b576f667fe3db23d) but uses cache	
+**DEPRECATED** (2023/09) Use CacheExecuteScalar instead	
 
 
 ### <a id='64d64e9e6536ae92abc55f65014e9759'/>CacheExecuteScalar
@@ -88,6 +96,7 @@ Returns: `string` The name
 
 ### <a id='a57ec97d28370e36b576f667fe3db23d'/>DLookUp
 **SHORTCUT** for [DataSource::ExecuteScalar](classes_essentials_model_datasource.class#wiki-7a955658770c0158c4d80d87ace5d2fb)	
+**DEPRECATED** (2023/09) Use ExecuteScalar instead	
 
 
 ### <a id='04fdbd7d6b670d9b63453e316ecd50c7'/>ErrorMsg
@@ -112,6 +121,7 @@ Parameters:
 
 ### <a id='40cd014b7b6251e3a22e6a45a73a64e1'/>Execute
 **SHORTCUT** [DataSource::ExecuteSql](classes_essentials_model_datasource.class#wiki-dc489dc71c5d505ceef7ea51b431faa5)	
+**DEPRECATED** (2023/09) Use ExecuteSql instead	
 
 
 ### <a id='7a955658770c0158c4d80d87ace5d2fb'/>ExecuteScalar
@@ -177,6 +187,7 @@ Returns: `string` The Dsn
 
 ### <a id='3246c0b37b5227af0faeefbb86ab0073'/>GetOne
 **SHORTCUT** [DataSource::ExecuteScalar](classes_essentials_model_datasource.class#wiki-7a955658770c0158c4d80d87ace5d2fb)	
+**DEPRECATED** (2023/09) Use ExecuteScalar instead	
 
 
 ### <a id='c2ca16d048ec66e04bca283eab048ec2'/>Host
@@ -300,6 +311,14 @@ Returns: `string` The quoted column name
 Parameters:
 
  * `string $column` The column name to quote
+
+### <a id='880b8461cba2e295e1828be8d6eedb0a'/>Reconnect
+Reconnects to the database.	
+Note: This should only be nessesary in long running processes.
+
+Definition: `public function Reconnect()`
+
+Returns: `void`
 
 ### <a id='770686f7df75412d837a856564feea4f'/>releaseLock
 **SHORTCUT** [system_release_lock](functions_system#wiki-a6a02bfca4e5ac88460a9344ca968b86)	

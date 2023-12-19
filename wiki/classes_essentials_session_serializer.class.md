@@ -6,8 +6,6 @@ We have our very own that support some specialities like database reconnection, 
 As we implemented our own object storage and serialize it in one run, we can be sure that	
 the referential integrity will be given.
 
-**Namespace**: [ScavixWDF\Session](namespacetree#wiki-f4f962d579053c46c366847eaad311aa)
-
 ### <a id='32a7aaf47c67e07f529ea3feea00dec9'/>Serialize
 Serializes a value	
 Can be anything from complex object to bool value

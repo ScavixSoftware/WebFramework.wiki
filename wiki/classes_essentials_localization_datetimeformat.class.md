@@ -3,8 +3,6 @@
 ##  class <a id='24e21e29541fd2a7d5455b7bc444f6df'/>DateTimeFormat
 Helper class to deal with datetime values.
 
-**Namespace**: [ScavixWDF\Localization](namespacetree#wiki-2da43aac709b522066461eda0199dab0)
-
 ### <a id='520d0db389f362bf79ef56ca0af3dcab'/>Format
 Formats a detetime value to a string.
 

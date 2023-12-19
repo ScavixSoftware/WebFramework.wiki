@@ -593,6 +593,23 @@ Parameters:
 
  * `string $pattern` Filename pattern
 
+## <a id='017e19cc169064caee96006a8922409c'/>system_walk_files
+Searches files in a given directory and calls a callback function for each file.
+
+Definition: `public function system_walk_files($folder, $pattern, $callback, $recursive=true)`
+
+Returns: `void`
+
+Parameters:
+
+ * `mixed $folder` Folder to search
+
+ * `mixed $pattern` [fnmatch](https://www.php.net/manual/en/function.fnmatch.php) pattern
+
+ * `mixed $callback` Function to call for each file. If callback return false, the search will stop.
+
+ * `mixed $recursive` If true, recursively searches subfolders
+
 ## <a id='4a60ad9adb8ede73e087075c2d528037'/>can_rewrite
 Checks if WDF_FEATURES_REWRITE is on	
 You can set it in .htaccess with `SetEnv WDF_FEATURES_REWRITE on`	
@@ -629,7 +646,7 @@ Wraps something into an array if needed.
 If fact does this: `return is_array($data)?$data:array($data);`	
 Note that for `is_null($data)` force_array will return an empty `[]`
 
-Definition: `public function force_array($data)`
+Definition: `public function force_array($data, $empty_for_null=true)`
 
 Returns: `array` The resulting array
 
@@ -637,12 +654,14 @@ Parameters:
 
  * `mixed $data` Anything you want to be an array if it is not aready
 
+ * `bool $empty_for_null` If true and $data is `null` it will return `[]`, else will return `[null]`
+
 ## <a id='2fac7c538e4e94ef2559c2854c70749d'/>castObject
 Casts an object to another type.	
 There are situations where PHP provides you with stdClasses where you want your own type.	
 This function casts any object into another one:	
 ```php	
-class SomeClass { var $someProperty; }	
+class SomeClass { public $someProperty; }	
 class SomeOtherClass { }	
 $std = json_decode('{"someProperty":"someValue"}');	
 $typed = castObject($std,'SomeClass');	
@@ -706,6 +725,7 @@ Parameters:
  * `mixed $args` Subject and property names to check for values
 
 ## <a id='09bf96e249f57fe6540506b9a029368a'/>sif
+**DEPRECATED** Not widely used, modern PHP offers better syntactic sugar	
 Shorthand IF function.	
 This function is something similar to the ?: syntax for IF control structures.	
 Complicated to explain, here's a sample:	
@@ -715,18 +735,6 @@ $a = true ? 1 : (true ? 2 : 3);  // -> 1
 $b = sif(true,1,sif(true,2,3));  // -> 1	
 ```
 So we use [sif](functions_system_functions#wiki-09bf96e249f57fe6540506b9a029368a) to get readable code in a one-liner.
-
-Definition: `public function sif($condition, $true_value, $false_value)`
-
-Returns: `mixed` $true_value or $false_value
-
-Parameters:
-
- * `bool $condition` Condition to check
-
- * `mixed $true_value` Returnvalue if $condition is true
-
- * `mixed $false_value` Returnvalue if $condition is false
 
 ## <a id='2a63117de6700b21651ea40db979a948'/>avail
 Returns true if an object's/array's property/key is set.	
@@ -872,3 +880,77 @@ Returns: `string|false` The detected MIME type or false
 Parameters:
 
  * `string $filename` The filename to check
+
+## <a id='cc91574771820569390679ed97f76fc0'/>array_clean_assoc_or_sequence
+Checks if an array contains only numeric keys and returns a valid 0-based indexed one if so.	
+Samples:	
+```
+$ar = array_clean_assoc_or_sequence(['a','b','c']); // ['a','b','c']	
+$ar = array_clean_assoc_or_sequence([1=>'a',3=>'b',2=>'c']); // ['a','b','c']	
+$ar = array_clean_assoc_or_sequence(['1'=>'a',3=>'b','2'=>'c']); // ['a','b','c']	
+$ar = array_clean_assoc_or_sequence(['hallo'=>'a',3=>'b','2'=>'c']); // ['hallo'=>'a',3=>'b','2'=>'c']	
+```
+
+Definition: `public function array_clean_assoc_or_sequence($array)`
+
+Returns: `array` Cleaned array
+
+Parameters:
+
+ * `mixed $array` Array to clean
+
+## <a id='ee4b066b0896cde3e645a267ce9135b7'/>system_get_caller
+Returns information about a function caller.	
+Searches the [debug_backtrace](https://www.php.net/manual/en/function.debug-backtrace.php) to detect who called the caller of [system_get_caller](functions_system_functions#wiki-ee4b066b0896cde3e645a267ce9135b7).	
+Will skip all Scavix-Wdf related files.
+
+Definition: `public function system_get_caller($skip, $detailed=false)`
+
+Returns: `array|string`
+
+Parameters:
+
+ * `mixed $skip` Optional: Number of entries to skip
+
+ * `mixed $detailed` Optional: Whether to return an array with keys 'location', 'caller' or location only (as string)
+
+## <a id='57b452eb4474e5a9df75c59e42a3bdeb'/>system_get_cookie_values
+Returns all values for a cookie given in a raw cookie string.
+
+Definition: `public function system_get_cookie_values($name, $raw_cookie_string)`
+
+Returns: `array` Array of cookie values
+
+Parameters:
+
+ * `mixed $name` Name of the cookie
+
+ * `mixed $raw_cookie_string` Raw cookie string
+
+## <a id='b5b458b7ace3a846a5718e1292289c6d'/>json_validate
+
+
+Definition: `public function json_validate(string $json, int $depth, int $flags)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `$json` NOT DOCUMENTED
+
+ * `$depth` NOT DOCUMENTED
+
+ * `$flags` NOT DOCUMENTED
+
+## <a id='afcf506080fd07b5f54dd8c84c0bbd15'/>stream_context_set_options
+
+
+Definition: `public function stream_context_set_options($context, $options)`
+
+Returns: `bool` Returns true success or false on failure.
+
+Parameters:
+
+ * `resource $context` The stream or context resource to apply the options to
+
+ * `array $options` The options to set for `stream_or_context`

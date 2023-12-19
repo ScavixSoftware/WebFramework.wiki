@@ -18,8 +18,6 @@ the Args::setOrder() method (default is GPC -> Cookie overrides Post overrides G
 	
 See method commets for details.
 
-**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
-
 ### <a id='d9e8251ba0c1495802660cd3eb679147'/>clearBuffer
 Clears all internal buffers.	
 In some cases it may be usefule to let [Args](classes_base_args.class#wiki-942fc2710fabf2420410841b11be2c0a) parse again instead of relying on previously calculated values.

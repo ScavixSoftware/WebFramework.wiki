@@ -3,8 +3,6 @@
 ##  class <a id='296a2b5a495aa468d0b13c0931b1e082'/>uiCurrencyInput
 Double slider input control allowing you to input currency values.
 
-**Namespace**: [ScavixWDF\JQueryUI\Slider](namespacetree#wiki-f286233805e7d0f994c92e93fb8e89f1)
-
 **Extends**: [uiControl](classes_lib_jquery-ui_uicontrol.class#wiki-b2e070f8556fc98ac81af849577ef3ce) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct

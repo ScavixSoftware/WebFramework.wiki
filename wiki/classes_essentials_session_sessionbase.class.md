@@ -5,8 +5,6 @@ Base class for SessionHandlers.
 Implements basic functionalities and defines some more as	
 abstract which must be implemented by inherited classes.
 
-**Namespace**: [ScavixWDF\Session](namespacetree#wiki-f4f962d579053c46c366847eaad311aa)
-
 **Subclasses**: [DbSession](classes_essentials_session_dbsession.class#wiki-89dda6cfbd96fe0b6fe06681ba13e9a8), [PhpSession](classes_essentials_session_phpsession.class#wiki-c55db4f4ff8315b49a522fd7b312bd9c)
 
 ### <a id='a4545ad333ff41c182f4ea050e04e8b5'/>CreateId

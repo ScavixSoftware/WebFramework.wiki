@@ -4,8 +4,6 @@
 This is a basic &lt;input/&gt;.	
 Used as base class for all kind of inputs.
 
-**Namespace**: [ScavixWDF\Controls\Form](namespacetree#wiki-46f97e6c7b257b559a53d7e662896058)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 **Subclasses**: [Button](classes_lib_controls_form_button.class#wiki-87b7760f14fbff78d8819291f36ab9a0), [CheckBox](classes_lib_controls_form_checkbox.class#wiki-7ea0f1332ade5b23b34502a3bfe715a2), [FileInput](classes_lib_controls_form_fileinput.class#wiki-3a4c1f3462559faed0b00ac313fe02b6), [HiddenInput](classes_lib_controls_form_hiddeninput.class#wiki-d4a193db772b38106b87b0887113b9b2), [PasswordInput](classes_lib_controls_form_passwordinput.class#wiki-9ddb6c49bc47d6412aed87762fecaf16), [RadioButton](classes_lib_controls_form_radiobutton.class#wiki-ccf0503df958552a245a3593e1063cd8), [SubmitButton](classes_lib_controls_form_submitbutton.class#wiki-103a6245152f9c38b7a8a7129cea7b70), [TextInput](classes_lib_controls_form_textinput.class#wiki-c852755f85e80bfa21ab754f8dde93dc)

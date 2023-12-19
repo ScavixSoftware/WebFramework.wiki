@@ -3,8 +3,6 @@
 ##  class <a id='7ea0f1332ade5b23b34502a3bfe715a2'/>CheckBox
 Represents a checkbox.
 
-**Namespace**: [ScavixWDF\Controls\Form](namespacetree#wiki-46f97e6c7b257b559a53d7e662896058)
-
 **Extends**: [Input](classes_lib_controls_form_input.class#wiki-324118a6721dd6b8a9b9f4e327df2bf5) &raquo; [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='5f1af27a6013e86407931adc3b4edac7'/>setAutoSubmit

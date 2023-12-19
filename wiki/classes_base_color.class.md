@@ -3,8 +3,6 @@
 ##  class <a id='cb5feb1b7314637725a2e73bdc9f7295'/>Color
 Helper class to deal with HTML colors.
 
-**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
-
 ### <a id='b8d1b43eae73587ba56baef574709ecb'/>hex
 Composes a Color object from a valid HTML color string.
 
@@ -87,8 +85,6 @@ Parameters:
 Represents a color range.	
 Never construct a ColorRange directly, but use [Color::range](classes_base_color.class#wiki-37b19816109a32106d109e83bbb3c97d),	
 otherwise the classloader may fail.
-
-**Namespace**: [ScavixWDF\Base\Color](namespacetree#wiki-973b564ae6822cace0010397a858ee75)
 
 ### <a id='ffc941d2cd1c98608edc294286b60b24'/>fromPercent
 Return the color corresponding to percent in the range.

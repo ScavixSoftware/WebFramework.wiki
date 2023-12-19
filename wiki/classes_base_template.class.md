@@ -5,11 +5,9 @@ Building blocks of web pages.
 Each template consist of a logic part and a layout part. The logic part is optional and can be handled	
 by this (base) class (see [Template::Make](classes_base_template.class#wiki-529a05ca6c1263aab080ec4f20754411)).
 
-**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
-
 **Extends**: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
-**Subclasses**: [GoogleAnalytics](classes_lib_widgets_googleanalytics.class#wiki-49c1f6ba43ca57e6df16f92e17e5052c), [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef), [SocialBookmarks](classes_lib_widgets_socialbookmarks.class#wiki-36eb590bf4a8fe6abf999cb5bf3bb315)
+**Subclasses**: [GoogleAnalytics](classes_lib_widgets_googleanalytics.class#wiki-49c1f6ba43ca57e6df16f92e17e5052c), [HtmlPage](classes_base_htmlpage.class#wiki-eccd73a7ec388a7226a94ca9311e8fef), [WdfListingFilter](classes_lib_controls_listing_wdflistingfilter.class#wiki-7c1d1c555e730ad0d7aa8e33cacdcc21)
 
 ### <a id='0c9a39ec72ea85bbc8d757028c3a8d97'/>add2var
 Adds a value to an already defined var.	

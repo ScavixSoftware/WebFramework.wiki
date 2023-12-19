@@ -3,8 +3,6 @@
 ##  class <a id='db78c362b1a080c25a40fccf6816153d'/>DateTimeEx
 Extends [DateTime](https://www.php.net/manual/en/class.datetime.php) with sime useful methods.
 
-**Namespace**: [ScavixWDF\Base](namespacetree#wiki-eade4e71dc4bedea01b1cce359c166d0)
-
 **Extends**: [DateTime](https://www.php.net/manual/en/class.datetime.php)
 
 ### <a id='9d8d2d5ab12b515182a505f54db7f538'/>Age
@@ -61,6 +59,10 @@ Parameters:
 
  * `mixed $date` Starting point for the calculation
 
+### <a id='0a242d6d00de8913665fd8ecf38ce042'/>formatIso8601
+**SHORTCUT** [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d)('Y-m-d\TH:i:s.v').'Z'	
+
+
 ### <a id='cccf8e22ca0b883dbc5b8efd393e7631'/>FromOtherTZ
 Returns a new DateTimeEx from datamatching another Timzone.
 
@@ -75,6 +77,13 @@ Parameters:
  * `string $other_timezone` The timezone $source is from
 
  * `string $format` Optional Format, see [DateTimeEx::Make](classes_base_datetimeex.class#wiki-529a05ca6c1263aab080ec4f20754411)
+
+### <a id='c7f5cd7bb0e6c63ef3090570755ad44b'/>getTimestampMs
+Returns the milliseconds since 1970-01-01 00:00:00.
+
+Definition: `public function getTimestampMs()`
+
+Returns: `int`
 
 ### <a id='049acce86eda81acfc89151ebf3133a5'/>is_future_date
 Checks if this represents a date/time in the future.	

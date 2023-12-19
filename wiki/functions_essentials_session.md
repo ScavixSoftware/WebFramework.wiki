@@ -91,3 +91,7 @@ Returns: `void`
 
 ## <a id='98c2c8d64f48b58d59c07b4b0ff282e1'/>session_unserialize
 **SHORTCUT** [Serializer::Unserialize](classes_essentials_session_serializer.class#wiki-e0180a781132712484be757c4c716eeb)	
+
+
+## <a id='6d90be9862b7839d9d1b199e20eb5d84'/>session_needs_url_arguments
+**INTERNAL** Checks if there's need to use GET arguments for session (because of missing cookies), for example if running in an iframe.	

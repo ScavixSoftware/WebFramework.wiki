@@ -3,8 +3,6 @@
 ##  class <a id='51c45b795d5d18a3e4e0c37e8b20a141'/>Table
 An HTML table in DIV notation.
 
-**Namespace**: [ScavixWDF\Controls\Table](namespacetree#wiki-2f2870a08f5e5a9621415c3c41112991)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 **Subclasses**: [DatabaseTable](classes_lib_controls_table_databasetable.class#wiki-adfab757d8335e0aaa13ea2730b3e8e8), [uiTable](classes_lib_jquery-ui_uitable.class#wiki-7cf644a4b4e4185638c87fcac9d15ee1)
@@ -199,7 +197,7 @@ Parameters:
 ### <a id='5a7dacb6e9b5ba37e22f825429355174'/>Persist
 Store this tables current page in the Session.
 
-Definition: `public function Persist($name, WdfBuffer $storage=null)`
+Definition: `public function Persist($name, $storage=null)`
 
 Returns: `static`
 
@@ -327,7 +325,7 @@ Parameters:
 ### <a id='1dc818833cef0a48a9954eb4e830b9e9'/>SetStorage
 Sets the storage container.
 
-Definition: `public function SetStorage(WdfBuffer $storage)`
+Definition: `public function SetStorage($storage)`
 
 Returns: `void`
 

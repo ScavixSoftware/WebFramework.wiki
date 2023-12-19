@@ -3,8 +3,6 @@
 ##  class <a id='e774e750a52cc541605f2aec50ead477'/>WdfReflectionMethod
 Wraps ReflectionMethod class and overrides invokeArgs method to allow control extender pattern to work.
 
-**Namespace**: [ScavixWDF\Reflection](namespacetree#wiki-0cc74f45eaaba24870476bffe5696082)
-
 **Extends**: [ReflectionMethod](https://www.php.net/manual/en/class.reflectionmethod.php)
 
 ### <a id='013b24df7cf59be25d5d26c18bd29214'/>invokeArgs

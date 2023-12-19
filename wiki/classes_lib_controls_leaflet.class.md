@@ -4,8 +4,6 @@
 HTML anchor element	
 Wraped as control to allow to inherit from this class and add code for AJAX handling in that derivered classes.
 
-**Namespace**: [ScavixWDF\Controls](namespacetree#wiki-afbdd231deebc87eb0f6baa6e7bb6d72)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='d0fdbd3dad8dff2f70179649dc4bbf07'/>AddAddress
@@ -136,7 +134,7 @@ Parameters:
  * `string $name` The provider name
 
 ### <a id='f51810adfc3473acf04e9ce443c01880'/>setType
-**DEPRECATED** 	
+**DEPRECATED** (2020/10) This method does nothing. It's just there to be compatible with the gMap control.	
 
 
 ### <a id='65b15adebf1d9ae4d6c0bece4c8fb7c6'/>setUiDisabled

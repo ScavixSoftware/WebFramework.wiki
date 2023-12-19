@@ -6,8 +6,6 @@ Do not use this directly but the functions in logging.php instead.
 Will ensure that logging information is writte to specified files.	
 Will also take care of rotating the logs and cleaning up old logfiles.
 
-**Namespace**: [ScavixWDF\Logging](namespacetree#wiki-b897984c0d896174d161daf5d576ebde)
-
 **Subclasses**: [CliLogger](classes_modules_cli_clilogger.class#wiki-525c498bf7d7de14e8998904a8f2df6f), [TraceLogger](classes_essentials_logging_tracelogger.class#wiki-e77314c1d95bdf526e2c1ae097b13620)
 
 ### <a id='3aea34a0cc77bcae22b69f2e35012688'/>addCategory
@@ -106,7 +104,7 @@ Returns: `void`
 ### <a id='efb2a684e4afb7d55e6147fbe5a332ee'/>write
 Writes a log entry.
 
-Definition: `public function write($severity=false, $log_trace=false, $a1=null, $a2=null, $a3=null, $a4=null, $a5=null, $a6=null, $a7=null, $a8=null, $a9=null, $a10=null)`
+Definition: `public function write($severity=false, $log_trace=false, $args)`
 
 Returns: `void`
 
@@ -116,22 +114,15 @@ Parameters:
 
  * `bool $log_trace` If true appends a trace (see [debug_backtrace](https://www.php.net/manual/en/function.debug-backtrace.php)).
 
- * `mixed $a1` Data to be logged
+ * `mixed $args` Data to be logged
 
- * `mixed $a2` Data to be logged
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
 
- * `mixed $a3` Data to be logged
 
- * `mixed $a4` Data to be logged
+Definition: `protected function __construct($config)`
 
- * `mixed $a5` Data to be logged
+Returns: NOT DOCUMENTED
 
- * `mixed $a6` Data to be logged
+Parameters:
 
- * `mixed $a7` Data to be logged
-
- * `mixed $a8` Data to be logged
-
- * `mixed $a9` Data to be logged
-
- * `mixed $a10` Data to be logged
+ * `$config` NOT DOCUMENTED

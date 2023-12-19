@@ -10,6 +10,7 @@
 * [admin_init](functions_essentials_admin#wiki-1f2cfbe802be4fd67603c846649b417e)
 * [admin_register_handler](functions_essentials_admin#wiki-cf1d17abdde2b9613262fbfc84932726)
 * [appendVersion](functions_system#wiki-ad36d55ffabdccdfe761fc3283c9585f)
+* [array_clean_assoc_or_sequence](functions_system_functions#wiki-cc91574771820569390679ed97f76fc0)
 * [array_first](functions_system_functions#wiki-d73c23b88a5684a83b4d67b0357213c8)
 * [array_last](functions_system_functions#wiki-ed8e9befb452295a003bf4c6f3860748)
 * [array_val](functions_system_functions#wiki-b6c75ee151a8f0c233a4a9ae8c6f6e43)
@@ -51,6 +52,8 @@
 * [cli_execute](functions_modules_cli#wiki-1d90942ad505e555cc535d92effec6bc)
 * [cli_get_processes](functions_modules_cli#wiki-e695567f4e118a45ab16dfa1f162028c)
 * [cli_init](functions_modules_cli#wiki-c4ef79ca6acaa2be7f30036fc82e76eb)
+* [cli_list_processes](functions_modules_cli#wiki-23d6b5e3aed17d674b078b09667b1949)
+* [cli_running_as_sudo](functions_modules_cli#wiki-fd0c97145f484c5094262a178dc8376a)
 * [cli_run_script](functions_modules_cli#wiki-1d07e1b4595657ad7d99807eb2be7f49)
 * [cli_run_taskprocessor](functions_modules_cli#wiki-267776993e9b6c0edac67ab0cb545346)
 * [compile](functions_essentials_resources_lesscompiler.class#wiki-03638f60b1ca9b72e82ca23e29daf48c)
@@ -74,6 +77,7 @@
 
 
 * [default_string](functions_essentials_translation#wiki-41042607c869800412b9434d71e3d247)
+* [Delete](functions_modules_uploads_wdffilemodel.trait#wiki-f2a6c498fb90ee345d997f888fce3b18)
 * [delete_object](functions_essentials_session#wiki-024767cfb4b74c2b68f4d254252b1ab7)
 * [detectEnvironment](functions_system_functions#wiki-0224c2774dbce84ac086c7cbcf99fad1)
 * [detectUTF8](functions_system#wiki-6d6c48880e666162eae0cbce56186d0b)
@@ -89,12 +93,15 @@
 * [ends_with](functions_system_functions#wiki-6ed8b7b43ec4674c0ef761589e1581d4)
 * [equals](functions_essentials_session#wiki-51c3f59625962b899c03595d6cdfb284)
 * [execute_hooks](functions_system#wiki-885ec1e4e7847b7fc05ad16fffb03165)
+* [Exists](functions_modules_uploads_wdffilemodel.trait#wiki-2a8eb028670e972535e8e246be645821)
+* [Extract](functions_modules_uploads_folderarchivetask.class#wiki-97478353818fc5590dc34b57b81a4b23)
 
 ## F
 
 
 * [finish_timer](functions_essentials_logging#wiki-e24d39518877f71376a79db5bf5d71c7)
 * [force_array](functions_system_functions#wiki-e4fe95882a3e67e7aca9b21e4588d5d8)
+* [FormatSize](functions_modules_uploads_wdffilemodel.trait#wiki-b3471f5e2a7a020d6096d27112059b94)
 * [fq_class_name](functions_system#wiki-1676e9a7246ad851469b152f80cd573a)
 
 ## G
@@ -107,12 +114,17 @@
 * [getallheaders](functions_system_functions#wiki-482bb137c6ee3233864e9cf3fb44a28b)
 * [getAppVersion](functions_system_functions#wiki-b13c5c418c9aae36ad0b4b2a7cb99e87)
 * [getAvailableLanguages](functions_essentials_translation#wiki-ffa926db127884e62432920972f6d9d9)
+* [getContent](functions_modules_uploads_wdffilemodel.trait#wiki-684f3532c9799eb41371fc2f5f42c85a)
 * [getEnvironment](functions_system_functions#wiki-8a055dfb757976ee73d382786d6e3964)
+* [getFolderArchive](functions_modules_uploads_wdffilemodel.trait#wiki-fb292963786b4cceb84da7884738d9e2)
+* [GetFullPath](functions_modules_uploads_wdffilemodel.trait#wiki-9699d12b5b35751b1870d0aa5775aa87)
 * [getJsString](functions_essentials_translation#wiki-757be5336a89adec8040b399cac90773)
 * [getRegisteredVariable](functions_essentials_resources_lesscompiler.class#wiki-2ffd33aac63ffe3bb8d5f0cbd4e6809f)
+* [GetSizeString](functions_modules_uploads_wdffilemodel.trait#wiki-f28e124275e2e19a4329fa00a0692596)
 * [getString](functions_essentials_translation#wiki-6dcf13197d7a5901a5ad213f34001fe4)
 * [getStringLang](functions_essentials_translation#wiki-ff6bf725a6c40b552333fdaa49168a6b)
 * [getStringOrig](functions_essentials_translation#wiki-e8d4bc98f104737fc428b4d84a28beac)
+* [GetTableName](functions_modules_uploads_wdffilemodel.trait#wiki-75123a1cfa4419846e9ee39334411ab9)
 * [get_class_simple](functions_system_functions#wiki-89c0de762a82dc1730865fc7905c6c0a)
 * [get_coordinates_by_ip](functions_modules_ip2location#wiki-3dfae228121c07c690a6d88606fa6cf0)
 * [get_countrycode_by_ip](functions_modules_ip2location#wiki-b30631eb54d12c15e5590c77c736ebab)
@@ -161,6 +173,7 @@
 * [internal_getRegionsForLanguage](functions_essentials_localization_cultureinfo.inc#wiki-7bf8939ed6392ff4338e4f3befe035d0)
 * [in_object_storage](functions_essentials_session#wiki-433a6a5eb67b0bd03de1d37df855f9e7)
 * [ip2location_init](functions_modules_ip2location#wiki-0b05504c691fec5ae07172382ed6ea52)
+* [IsAudio](functions_modules_uploads_wdffilemodel.trait#wiki-a3465dacf93e369246bec15ab5c6735a)
 * [isBeta](functions_system_functions#wiki-56f91fe47d90b5453d4172d857d38d86)
 * [isDev](functions_system_functions#wiki-93703f4e5c83076f5762cbc99e252409)
 * [isDevOrBeta](functions_system_functions#wiki-e18e59a0375f0d6fd05dd26930209801)
@@ -171,6 +184,7 @@
 * [isIE8](functions_modules_browser#wiki-ed0bcad480e91f3d3e2443362bad9f16)
 * [isIE9](functions_modules_browser#wiki-e305c7882d4e8fe077eb11e02375508d)
 * [isIE10](functions_modules_browser#wiki-b74c35eeced323b5a402eb97d9422cf3)
+* [IsImage](functions_modules_uploads_wdffilemodel.trait#wiki-e0536782d356948c4e81fcbb62e4beac)
 * [isLive](functions_system_functions#wiki-46937c7abc5a7c674531998a2bbdfed2)
 * [isMinFirefox3](functions_modules_browser#wiki-b99d443ef83afadbb94800965b548e13)
 * [isMinIE7](functions_modules_browser#wiki-18011fcde088229219508e2be71ba149)
@@ -178,6 +192,7 @@
 * [isNotLive](functions_system_functions#wiki-ecb889c83172f70ddb76527654a268f9)
 * [isSandbox](functions_system_functions#wiki-f323a5d487b822da021dcdc970da4c2e)
 * [isSSL](functions_system_functions#wiki-e05d10046b7e8391b055fe658c6865d1)
+* [IsVideo](functions_modules_uploads_wdffilemodel.trait#wiki-c8187e39ed3f30d292330f58da4d12b9)
 * [is_assoc](functions_system_functions#wiki-25a91ab8d861ffc636b40352d5590c39)
 * [is_host](functions_system#wiki-c5481d19211b398778a134b71fedcc55)
 * [is_in](functions_system_functions#wiki-d2664d0431a31b992b8d5aba00a947e3)
@@ -188,6 +203,7 @@
 
 
 * [jsonSerialize](functions_essentials_resources_lesscompiler.class#wiki-0fca5899e83d21ce7af7b697220d4e15)
+* [json_validate](functions_system_functions#wiki-b5b458b7ace3a846a5718e1292289c6d)
 
 ## L
 
@@ -261,10 +277,14 @@
 ## P
 
 
+* [PassToBrowser](functions_modules_uploads_wdffilemodel.trait#wiki-17b1d8d8fc05d23264c569211170a8bb)
 * [payment_init](functions_modules_payment#wiki-1c11fd1b6c734495cc51e412807f5d1b)
 * [payment_list_providers](functions_modules_payment#wiki-b0256f2f3e592d1394d2fb40f7468df0)
 * [prepend_resource_dir](functions_system_functions#wiki-16ef34e734df183b14a3fb48495f79dd)
 * [prepend_wdfresource_dir](functions_system_functions#wiki-134fa633533c38ccefb9cd7a50a149ec)
+* [processFile](functions_modules_uploads_wdffilemodel.trait#wiki-094a2a9d3c89c488e2759afca219fff2)
+* [ProcessUpload](functions_modules_uploads_wdffilemodel.trait#wiki-ba94921f857b4a01c7f4384d7ae6ca10)
+* [ProcessUploads](functions_modules_uploads_wdffilemodel.trait#wiki-da7408c24327cc1d82e8b9adf9dfc541)
 
 ## R
 
@@ -295,6 +315,7 @@
 * [session_init](functions_essentials_session#wiki-15ce315bcc9578ca65870c220f80e5b3)
 * [session_keep_alive](functions_essentials_session#wiki-b7b182f6a178752e6badb4031ab22ee6)
 * [session_kill_all](functions_essentials_session#wiki-22fc4916d74b39857f70d777b4c7f1e5)
+* [session_needs_url_arguments](functions_essentials_session#wiki-6d90be9862b7839d9d1b199e20eb5d84)
 * [session_run](functions_essentials_session#wiki-7187d5531bb09ee2f438f8621ed87ff8)
 * [session_sanitize](functions_essentials_session#wiki-3b07b18ff0b52229d083bfc341d86995)
 * [session_serialize](functions_essentials_session#wiki-5714949caf7cff7c969af06eba7067b8)
@@ -311,6 +332,7 @@
 * [starts_with](functions_system_functions#wiki-76f7d12d470b32eb5e97964dedb0b407)
 * [start_timer](functions_essentials_logging#wiki-b246d8d42d7bee30f75f89d4fc34a252)
 * [store_object](functions_essentials_session#wiki-2bcb5b3e5dce680ae57c3aae822b0fb2)
+* [stream_context_set_options](functions_system_functions#wiki-afcf506080fd07b5f54dd8c84c0bbd15)
 * [strip_only](functions_system_functions#wiki-1045fb010db72b8e71d3d6254698d4f1)
 * [sub_array](functions_system_functions#wiki-570482a2ce1102bf209b23740f2abb14)
 * [switchToBeta](functions_system_functions#wiki-77a03d730620461aa4b1da4c98c57851)
@@ -323,10 +345,13 @@
 * [system_config_default](functions_system#wiki-10330c0d22f7e8e413a186773eb45283)
 * [system_current_request](functions_system#wiki-439224c5fe691cc4c51690bff6f7d763)
 * [system_die](functions_system#wiki-1ca5ac7ae66ce286b72a98084029e58d)
+* [system_die_http](functions_system#wiki-3b724cb29cedfc9920f93aee48bb73f5)
 * [system_encode_for_output](functions_system#wiki-4983a51e6259bd2ffb5a6db9b872c75a)
 * [system_ensure_path_ending](functions_system_functions#wiki-8aa4d9f7fb8e8cf1e28b23acd7b90397)
 * [system_execute](functions_system#wiki-5d4c6455b2da0684810f81f147fcdf46)
 * [system_exit](functions_system#wiki-7797267736885abcb91d4f6bf46f5946)
+* [system_get_caller](functions_system_functions#wiki-ee4b066b0896cde3e645a267ce9135b7)
+* [system_get_cookie_values](functions_system_functions#wiki-57b452eb4474e5a9df75c59e42a3bdeb)
 * [system_get_lock](functions_system#wiki-e34702ee0d2fb7ae4dbcb483dda83198)
 * [system_glob](functions_system_functions#wiki-027dbd52a478a18bb3db0433b4d39f51)
 * [system_glob_rec](functions_system_functions#wiki-3296f1e8f9ad18481b6c15dc1df23196)
@@ -347,6 +372,7 @@
 * [system_spl_autoload](functions_system#wiki-d488e79bb071987199376c7bed1c6b25)
 * [system_stacktrace_to_string](functions_system#wiki-d99ffc2b1c5ddac302b0c559863e4986)
 * [system_to_json](functions_system#wiki-d7ba3a6941f9c0899f30117d23628005)
+* [system_walk_files](functions_system_functions#wiki-017e19cc169064caee96006a8922409c)
 
 ## T
 
@@ -371,7 +397,9 @@
 * [unicode_cleanup_rtl](functions_system_functions#wiki-fcae6c7df275893374d95713fa7fbf3b)
 * [uniord](functions_system_functions#wiki-8cb5a07b68f402b4c4adb30b17fc8dca)
 * [unserializer_active](functions_essentials_session#wiki-161cc0a3722a5596f973aa5e2efc6658)
+* [Update](functions_modules_uploads_folderarchivetask.class#wiki-06933067aafd48425d67bcb01bba5cb6)
 * [updateAppNC](functions_system_functions#wiki-dac9a4092ad8d4b7c3aa459ed5243498)
+* [uploads_init](functions_modules_uploads#wiki-137e621251a5c0b69c333ad743bf8bbe)
 * [urlScheme](functions_system_functions#wiki-40a81e6c9ec3ddd61afa67438a4c9ffc)
 * [use_minified_file](functions_modules_minify#wiki-6baae0fe8b569142108f6cb0d9bced3e)
 * [utf8_clean](functions_system_functions#wiki-d05271ddd0de3b38e2d9fe220bd8e5b0)

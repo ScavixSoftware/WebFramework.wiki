@@ -4,8 +4,6 @@
 Stores objects in a central REDIS server.	
 This may be used if you want to share objects across server boundaries.
 
-**Namespace**: [ScavixWDF\Session](namespacetree#wiki-f4f962d579053c46c366847eaad311aa)
-
 **Extends**: [ObjectStore](classes_essentials_session_objectstore.class#wiki-4ba74563164839d0b8410b3f864f8e58)
 
 ### <a id='8c6384dda98d8864d00e29dc96179970'/>Cleanup

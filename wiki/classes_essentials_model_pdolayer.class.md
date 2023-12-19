@@ -4,8 +4,6 @@
 Just the original slightly extended	
 We need some more functionalities, so extending PDO and using this when connecting to DB in [DataSource](classes_essentials_model_datasource.class#wiki-54deb50017902b27c72b4f5361249106).
 
-**Namespace**: [ScavixWDF\Model](namespacetree#wiki-94cebf04e02aa08c1ab26d403426b59d)
-
 **Extends**: [PDO](https://www.php.net/manual/en/class.pdo.php)
 
 ### <a id='0ee63ccea22773b7b711a299adc32792'/>prepare

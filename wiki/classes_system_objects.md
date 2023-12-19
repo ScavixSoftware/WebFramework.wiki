@@ -76,7 +76,7 @@ Implements buffering methods.
 
 **Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
 
-**Implements**: [Iterator](https://www.php.net/manual/en/class.iterator.php) [JsonSerializable](https://www.php.net/manual/en/class.jsonserializable.php)
+**Implements**: <>
 
 ### <a id='01bc6f8efa4202821e95f4fdf6298b30'/>clear
 Removes all data from the buffer.

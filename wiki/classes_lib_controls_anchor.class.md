@@ -4,8 +4,6 @@
 HTML anchor element	
 Wraped as control to allow to inherit from this class and add code for AJAX handling in that derivered classes.
 
-**Namespace**: [ScavixWDF\Controls](namespacetree#wiki-afbdd231deebc87eb0f6baa6e7bb6d72)
-
 **Extends**: [Control](classes_base_control.class#wiki-a1595abbb4c3a326636dd178757cd6c1) &raquo; [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde)
 
 ### <a id='97e7c9a7d06eac006a28bf05467fcc8b'/>Link

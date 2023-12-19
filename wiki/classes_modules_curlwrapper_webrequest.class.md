@@ -3,8 +3,6 @@
 ##  class <a id='34e0aa17801748720591aab9d3cb05ad'/>WebRequest
 Task to perform webrequests.
 
-**Namespace**: [ScavixWDF\Tasks](namespacetree#wiki-967d955779ce51d51c6a8845713605db)
-
 **Extends**: [Task](classes_tasks_task.class#wiki-eaeb30f9f18e0c50b178676f3eaef45f)
 
 ### <a id='c55582518cba2c464f29f5bae1c68def'/>Get
