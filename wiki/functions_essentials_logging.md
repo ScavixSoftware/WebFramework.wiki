@@ -150,21 +150,12 @@ Parameters:
  * `string $min_severity` A valid severity string
 
 ## <a id='c1556ff77ccbd30fc181a638efdb48ed'/>logging_set_user
+**DEPRECATED** Use [logging_add_category](functions_essentials_logging#wiki-94056a7c868ffd4f03ecb999a56930d4) instead	
 Tries to set up a category for a logged in user.	
 Checks the object store for an object with id $object_storage_id	
 that contains a field $fieldname. Then adds content of that field as category to all loggers.	
 	
 Note: This will NOT extend the logger with information as logging_extend_logger does!
-
-Definition: `public function logging_set_user($object_storage_id, $fieldname)`
-
-Returns: `void`
-
-Parameters:
-
- * `string $object_storage_id` Storage ID of the object to check for
-
- * `string $fieldname` Name of field/property to use as category ('name' will use $obj->name as category)
 
 ## <a id='d3ab8d3e4586d41578f6454130af808e'/>log_write
 **SHORTCUT** Logs to specified severity	

@@ -56,3 +56,7 @@ Notes:
 
 ### <a id='ec9c5a506dcfc43fcc01916c5c9e3bf5'/>TranslateOne
 **INTERNAL** Allow to translate a term in all languages	
+
+
+### <a id='5e5178cf0ca9655db82f49c096de632c'/>TranslateString
+**INTERNAL** 	

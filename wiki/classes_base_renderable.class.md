@@ -276,6 +276,17 @@ Returns: [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f
 **INTERNAL** Adds an object to the rendering stack.	
 
 
+### <a id='b7d745a5d28e50d289267a21b651a2cb'/>rmContent
+Removes content.
+
+Definition: `public function rmContent($content)`
+
+Returns: `static`
+
+Parameters:
+
+ * `mixed $content` The content to be removed
+
 ### <a id='3205c0ded576131ea255ad2bd38b0fb2'/>script
 Adds JavaScript-Code to the [Renderable](classes_base_renderable.class#wiki-f77c38be501be6af485917f8d6525bde) object.
 

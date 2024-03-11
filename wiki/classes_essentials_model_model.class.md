@@ -124,6 +124,10 @@ Parameters:
 
  * `bool|string $className` Optional classname to allow anonymous calls like [Model::MakeFromData](classes_essentials_model_model.class#wiki-5bc03fd3f9f178853fb4efc8013d5d1e)
 
+### <a id='857af22f119fefbfa24769ed2ad6d5e7'/>contains
+**SHORTCUT** [Model::like](classes_essentials_model_model.class#wiki-be1ab1632e4285edc3733b142935c60b)($property,"%$value%")	
+
+
 ### <a id='e2942a04780e223b215eb8b663cf5353'/>count
 Returns the amount of results in the current query.
 
@@ -159,6 +163,10 @@ Ends a condition sub-tree.
 Definition: `public function end()`
 
 Returns: `static`
+
+### <a id='268fffc7bcd54e391539edd666525543'/>endsWith
+**SHORTCUT** [Model::like](classes_essentials_model_model.class#wiki-be1ab1632e4285edc3733b142935c60b)($property,"%$value")	
+
 
 ### <a id='96af1d8312bdb0df42d7bd716f3854a1'/>EnsureDateTime
 Static tool method to ensure $value is of type [DateTimeEx](classes_base_datetimeex.class#wiki-db78c362b1a080c25a40fccf6816153d).
@@ -883,6 +891,10 @@ Parameters:
  * `string $sql_statement_part` The raw SQL code
 
  * `array $args` The arguments of the raw SQL query part
+
+### <a id='a2d3455b6cf08fefb63f76bed85ce7a7'/>startsWith
+**SHORTCUT** [Model::like](classes_essentials_model_model.class#wiki-be1ab1632e4285edc3733b142935c60b)($property,"$value%")	
+
 
 ### <a id='8a5bf3695a31d2da46734641ae952f26'/>TryGetClassFromTablename
 Tries to find a model by its table name.	

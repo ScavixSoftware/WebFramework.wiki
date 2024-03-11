@@ -928,29 +928,8 @@ Parameters:
  * `mixed $raw_cookie_string` Raw cookie string
 
 ## <a id='b5b458b7ace3a846a5718e1292289c6d'/>json_validate
+**INTERNAL** Polyfill for PHP < 8.3	
 
-
-Definition: `public function json_validate(string $json, int $depth, int $flags)`
-
-Returns: NOT DOCUMENTED
-
-Parameters:
-
- * `$json` NOT DOCUMENTED
-
- * `$depth` NOT DOCUMENTED
-
- * `$flags` NOT DOCUMENTED
 
 ## <a id='afcf506080fd07b5f54dd8c84c0bbd15'/>stream_context_set_options
-
-
-Definition: `public function stream_context_set_options($context, $options)`
-
-Returns: `bool` Returns true success or false on failure.
-
-Parameters:
-
- * `resource $context` The stream or context resource to apply the options to
-
- * `array $options` The options to set for `stream_or_context`
+**INTERNAL** Polyfill for PHP < 8.3	

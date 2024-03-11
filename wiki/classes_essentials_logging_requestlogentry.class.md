@@ -24,5 +24,14 @@ Parameters:
 **IMPLEMENTS** <Model::GetTableName()>	
 
 
+### <a id='8346db516e5f3aa534827e7d6c166744'/>Optimize
+Optimizes the requests table.	
+Optimization will be done by renaming the table, optimizing that new table and then renaming it back.	
+Of there's a new table created in the meantime, if will be renamed before and it's data will be integrated.
+
+Definition: `public static function Optimize()`
+
+Returns: `void`
+
 ### <a id='a6122a65eaa676f700ae68d393054a37'/>Start
 **INTERNAL** Starts a new request	

@@ -32,10 +32,12 @@ Parameters:
 Actual PDF creation.	
 This may be used sync from PHP code or async via Task.
 
-Definition: `public static function Url2Pdf($url)`
+Definition: `public static function Url2Pdf($url, $options)`
 
 Returns: `string|false` Returns the PDF filename or false on error
 
 Parameters:
 
  * `string $url` The URL to render as PDF
+
+ * `string $options` Some parameters are available to be specified as options. See source code for details.

@@ -320,6 +320,20 @@ Definition: `public function Reconnect()`
 
 Returns: `void`
 
+### <a id='e360ab11b0cb02808c3a0199807072f6'/>RegisterSlowQuery
+Registers a query as known to be slow.	
+It will be logged only if the runtime exceeds the given expected runtime.
+
+Definition: `public static function RegisterSlowQuery($sql, $expected_runtime_seconds)`
+
+Returns: `void`
+
+Parameters:
+
+ * `mixed $sql` The statement to be registered
+
+ * `mixed $expected_runtime_seconds` Extepcted runtime in seconds
+
 ### <a id='770686f7df75412d837a856564feea4f'/>releaseLock
 **SHORTCUT** [system_release_lock](functions_system#wiki-a6a02bfca4e5ac88460a9344ca968b86)	
 

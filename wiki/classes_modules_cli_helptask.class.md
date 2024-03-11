@@ -4,5 +4,12 @@
 Standard help output
 
 ### <a id='c5301693c4e792bcd5a479ef38fb8f8d'/>Run
+Prints information about classes.
 
-NOT DOCUMENTED
+Definition: `public function Run($args)`
+
+Returns: `void`
+
+Parameters:
+
+ * `mixed $args` The classname to print help for

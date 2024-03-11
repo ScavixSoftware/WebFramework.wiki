@@ -50,6 +50,7 @@ Returns: `array` All Timezone IDs
 
 ### <a id='5303c6b83f2202107bae9ce97e2bd8ba'/>getBrowserCulture
 Detects the browsers culture settings.
+$_SERVER['HTTP_FORCE_LANGUAGE'] = forced by request (like api calls from client, portal, ...)
 
 Definition: `public static function getBrowserCulture()`
 
