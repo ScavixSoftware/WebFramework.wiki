@@ -88,11 +88,11 @@ $this->content( new Control('div') )->css('border','1px solid red')->addClass('m
 
 Definition: `public function content($content, $replace=false)`
 
-Returns: `mixed` The content added
+Returns: `T` The content added
 
 Parameters:
 
- * `mixed $content` The content to be added
+ * `T $content` The content to be added
 
  * `bool $replace` if true replaces the whole content.
 

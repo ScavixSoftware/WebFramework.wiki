@@ -49,12 +49,18 @@ Definition: `public static function getAllTimeZones()`
 Returns: `array` All Timezone IDs
 
 ### <a id='5303c6b83f2202107bae9ce97e2bd8ba'/>getBrowserCulture
-Detects the browsers culture settings.
-$_SERVER['HTTP_FORCE_LANGUAGE'] = forced by request (like api calls from client, portal, ...)
+Detects the browsers culture settings.	
+$_SERVER['HTTP_FORCE_LANGUAGE'] = forced by request (like api calls from client, portal, ...)	
+An override can be given by setting GET['culture'] or COOKIE['culture'], it will be	
+checked only when $checkoverride is true.
 
-Definition: `public static function getBrowserCulture()`
+Definition: `public static function getBrowserCulture($checkoverride=true)`
 
 Returns: `CultureInfo|bool` The detected culture
+
+Parameters:
+
+ * `bool $checkoverride` Whether to check for given culture
 
 ### <a id='65bbcc1fe145c03cc4ff051a37958e47'/>getCultureInfo
 Retuns a CultureInfo object.

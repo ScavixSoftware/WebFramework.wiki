@@ -55,6 +55,17 @@ Parameters:
 
  * `array $config` Logger configuration data
 
+### <a id='567a171b11d95d204fdb909df00d0f5a'/>hasCategory
+Checks for a category
+
+Definition: `public function hasCategory($name)`
+
+Returns: `bool` Whether the category is set or not
+
+Parameters:
+
+ * `string $name` Category to check for
+
 ### <a id='caf9b6b99962bf5c2264824231d7a40c'/>info
 **SHORTCUT** Logs to severity INFO	
 

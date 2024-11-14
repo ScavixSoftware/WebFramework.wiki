@@ -81,6 +81,20 @@ Parameters:
 
  * `array|false $args` Optional arguments to check for (default: false)
 
+### <a id='292ed5e525d66c64f13a3bf54a17c06a'/>Kill
+Kills a running Task identifier by it's name.	
+The name is calculated from the 'run'-method and the given arguments (see [Task::Async](classes_tasks_task.class#wiki-24aa4117da86c41684ad25742832dfa6) and [Task::AsyncOnce](classes_tasks_task.class#wiki-174e5d40bc74f24ea03fec044f71cd32)).
+
+Definition: `public static function Kill($method, $args=false)`
+
+Returns: `bool` True if killed, else false
+
+Parameters:
+
+ * `mixed $method` The run-method (default: run)
+
+ * `mixed $args` Optional arguments given to the task at creation
+
 ### <a id='529a05ca6c1263aab080ec4f20754411'/>Make
 Generic static construction method that can be called on subclasses.	
 Sample: `MyTask::Make()->DoWork();`

@@ -690,7 +690,7 @@ Returns: `string` Simplified classname
 
 Parameters:
 
- * `object $object` The object to get the classname from
+ * `object|string $object` The object to get the classname from
 
  * `bool $lower_case` What do you think?
 
@@ -913,6 +913,18 @@ Parameters:
  * `mixed $skip` Optional: Number of entries to skip
 
  * `mixed $detailed` Optional: Whether to return an array with keys 'location', 'caller' or location only (as string)
+
+## <a id='b48a9ada76fa72c60c177bcd2a590232'/>system_get_caller_by_type
+Returns a specific function caller.	
+Searches the [debug_backtrace](https://www.php.net/manual/en/function.debug-backtrace.php) for an object of a given type (classname).
+
+Definition: `public function system_get_caller_by_type($classname)`
+
+Returns: `object|null` Object of the given type or null if not found
+
+Parameters:
+
+ * `mixed $classname` The classname to search for
 
 ## <a id='57b452eb4474e5a9df75c59e42a3bdeb'/>system_get_cookie_values
 Returns all values for a cookie given in a raw cookie string.

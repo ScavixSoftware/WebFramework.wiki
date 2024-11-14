@@ -9,6 +9,8 @@
 * [add_wdfresource_dir](functions_system_functions#wiki-ba818134b3430fe106a74db20c5fee30)
 * [admin_init](functions_essentials_admin#wiki-1f2cfbe802be4fd67603c846649b417e)
 * [admin_register_handler](functions_essentials_admin#wiki-cf1d17abdde2b9613262fbfc84932726)
+* [ai_init](functions_modules_ai#wiki-71832b062bfc275896408bd7899d8c98)
+* [ai_predict](functions_modules_ai#wiki-490c7bd03c8553413bad74f64eb1290a)
 * [appendVersion](functions_system#wiki-ad36d55ffabdccdfe761fc3283c9585f)
 * [array_clean_assoc_or_sequence](functions_system_functions#wiki-cc91574771820569390679ed97f76fc0)
 * [array_first](functions_system_functions#wiki-d73c23b88a5684a83b4d67b0357213c8)
@@ -114,17 +116,22 @@
 * [getallheaders](functions_system_functions#wiki-482bb137c6ee3233864e9cf3fb44a28b)
 * [getAppVersion](functions_system_functions#wiki-b13c5c418c9aae36ad0b4b2a7cb99e87)
 * [getAvailableLanguages](functions_essentials_translation#wiki-ffa926db127884e62432920972f6d9d9)
+* [getCodeEx](functions_system_objects#wiki-86f1b51550543322cd1d584eef2b2d90)
 * [getContent](functions_modules_uploads_wdffilemodel.trait#wiki-684f3532c9799eb41371fc2f5f42c85a)
 * [getEnvironment](functions_system_functions#wiki-8a055dfb757976ee73d382786d6e3964)
+* [getFileEx](functions_system_objects#wiki-cdca00dab28d22fd5727e571b3f51bda)
 * [getFolderArchive](functions_modules_uploads_wdffilemodel.trait#wiki-fb292963786b4cceb84da7884738d9e2)
 * [GetFullPath](functions_modules_uploads_wdffilemodel.trait#wiki-9699d12b5b35751b1870d0aa5775aa87)
 * [getJsString](functions_essentials_translation#wiki-757be5336a89adec8040b399cac90773)
+* [getLineEx](functions_system_objects#wiki-064e0136dc638b69eb9f960164ff0479)
+* [getMessageEx](functions_system_objects#wiki-340581dc4e3a266827cc207965654439)
 * [getRegisteredVariable](functions_essentials_resources_lesscompiler.class#wiki-2ffd33aac63ffe3bb8d5f0cbd4e6809f)
 * [GetSizeString](functions_modules_uploads_wdffilemodel.trait#wiki-f28e124275e2e19a4329fa00a0692596)
 * [getString](functions_essentials_translation#wiki-6dcf13197d7a5901a5ad213f34001fe4)
 * [getStringLang](functions_essentials_translation#wiki-ff6bf725a6c40b552333fdaa49168a6b)
 * [getStringOrig](functions_essentials_translation#wiki-e8d4bc98f104737fc428b4d84a28beac)
 * [GetTableName](functions_modules_uploads_wdffilemodel.trait#wiki-75123a1cfa4419846e9ee39334411ab9)
+* [getTraceEx](functions_system_objects#wiki-4b5c39ce3d3f565efc35c3154f18e2e5)
 * [get_class_simple](functions_system_functions#wiki-89c0de762a82dc1730865fc7905c6c0a)
 * [get_coordinates_by_ip](functions_modules_ip2location#wiki-3dfae228121c07c690a6d88606fa6cf0)
 * [get_countrycode_by_ip](functions_modules_ip2location#wiki-b30631eb54d12c15e5590c77c736ebab)
@@ -210,10 +217,12 @@
 
 * [localization_init](functions_essentials_localization#wiki-a0dba1b11d887764420f3f0cc34f4321)
 * [localized_to_float_number](functions_essentials_localization#wiki-b0b0c06cae23fe9867afe73ac041852d)
+* [Log](functions_system_objects#wiki-ce0be71e33226e4c1db2bcea5959f16b)
 * [logging_add_category](functions_essentials_logging#wiki-94056a7c868ffd4f03ecb999a56930d4)
 * [logging_add_logger](functions_essentials_logging#wiki-6c21c06a08bfbde30cf052b52e5f432a)
 * [logging_extend_logger](functions_essentials_logging#wiki-a6ad01e149b664a0669687c2d19cc026)
 * [logging_get_logger](functions_essentials_logging#wiki-725a144990a6cfe2b71693bdfe1e0a59)
+* [logging_has_category](functions_essentials_logging#wiki-ccf3649dfd97766323beba29909ef161)
 * [logging_init](functions_essentials_logging#wiki-1197b68f17dd2e361bc045f88f752424)
 * [logging_mem_ok](functions_essentials_logging#wiki-569116819fae5e7c6cc2d615ef12099e)
 * [logging_remove_category](functions_essentials_logging#wiki-6e6f4e9deeab27382bca1ffddc96a6b5)
@@ -289,6 +298,7 @@
 ## R
 
 
+* [Raise](functions_system_objects#wiki-36ec8dc76bf55896199b1276242944af)
 * [redirect](functions_system#wiki-f17ca2c829680ada2fec9fc87bc5f606)
 * [referrer](functions_system#wiki-cea75f8cd36a4f8567d5068b7e7e05e8)
 * [regenerate_session_id](functions_essentials_session#wiki-cd8de859861f81657a98dc5716275966)
@@ -351,6 +361,7 @@
 * [system_execute](functions_system#wiki-5d4c6455b2da0684810f81f147fcdf46)
 * [system_exit](functions_system#wiki-7797267736885abcb91d4f6bf46f5946)
 * [system_get_caller](functions_system_functions#wiki-ee4b066b0896cde3e645a267ce9135b7)
+* [system_get_caller_by_type](functions_system_functions#wiki-b48a9ada76fa72c60c177bcd2a590232)
 * [system_get_cookie_values](functions_system_functions#wiki-57b452eb4474e5a9df75c59e42a3bdeb)
 * [system_get_lock](functions_system#wiki-e34702ee0d2fb7ae4dbcb483dda83198)
 * [system_glob](functions_system_functions#wiki-027dbd52a478a18bb3db0433b4d39f51)
@@ -407,6 +418,7 @@
 ## _
 
 
+* [_prepareArgs](functions_system_objects#wiki-68453dbb25345becbe563f556b7387de)
 * [_text](functions_essentials_translation#wiki-1769b910d8a78077374def1e29cb77c3)
 * [__autoload__template](functions_system#wiki-b0c7829644ec3fdc294a5c2d0611b320)
 * [__priorize_classpath](functions_system#wiki-9fd127309e5379b352aee3f954290483)

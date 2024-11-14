@@ -7,6 +7,7 @@
 * [IDatabaseDriver](classes_essentials_model_driver_idatabasedriver.class#wiki-83dc15b791033247d2ca63dda2028449)
 	* [MySql](classes_essentials_model_driver_mysql.class#wiki-9df306f03daedccf83f5e2983dbb5422)
 	* [SqLite](classes_essentials_model_driver_sqlite.class#wiki-52feb04d6bf96476e94996c1df0b2b10)
+* [ILogWritable](classes_system_objects#wiki-615d9b679952aede227a5e7787fe4bd0)
 * [IShopOrder](classes_modules_payment_ishoporder.class#wiki-1c67f96d00c3c22f1ab9002cd0e3acbb)
 * [IShopOrderItem](classes_modules_payment_ishoporderitem.class#wiki-97745ff2e14aebb2225c7647a8a059bc)
 * [ITimeframeDataobject](classes_modules_timeframe#wiki-ad1992e63a37a9f052f7cec547cd2336)

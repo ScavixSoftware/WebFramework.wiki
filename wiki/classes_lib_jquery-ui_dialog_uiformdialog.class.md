@@ -27,3 +27,18 @@ Returns: `static`
 Parameters:
 
  * `string $text` Text
+
+### <a id='48e31d49def4afe92573021e6198bcc5'/>__construct
+
+
+Definition: `public function __construct($title, $width, $height)`
+
+Returns: NOT DOCUMENTED
+
+Parameters:
+
+ * `$title` NOT DOCUMENTED
+
+ * `$width` NOT DOCUMENTED
+
+ * `$height` NOT DOCUMENTED

@@ -40,4 +40,4 @@ Parameters:
 
  * `string $url` The URL to render as PDF
 
- * `string $options` Some parameters are available to be specified as options. See source code for details.
+ * `array $options` Some parameters are available to be specified as options. See source code for details.

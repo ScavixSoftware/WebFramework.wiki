@@ -779,7 +779,7 @@ See [system_get_lock](functions_system#wiki-e34702ee0d2fb7ae4dbcb483dda83198)() 
 
 Definition: `public function system_release_lock($name, $datasource)`
 
-Returns: `void`
+Returns: `bool` Returns true if the lock was released, else false.
 
 Parameters:
 

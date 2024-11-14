@@ -120,8 +120,8 @@ Parameters:
 
 ### <a id='ba12deb139f325b2eef42ee4bdf4897e'/>AddPolyfills
 Adds polyfill to the rendered HTML page.	
-This feature uses https://polyfill.io to magically make your	
-website work in nearly every browser.
+This feature uses polyfill to magically make your website work in nearly every browser	
+See https://www.all-about-security.de/der-angriff-auf-die-polyfill-io-domaene/ why it's loaded from cloudflare
 
 Definition: `public static function AddPolyfills($pf)`
 

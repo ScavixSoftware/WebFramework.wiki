@@ -7,7 +7,7 @@ See https://select2.org/
 
 ### <a id='4d29ea5f748c4cfda37434ce76a5e788'/>opt
 Sets or gets an option	
-if you specify a $value will set it and retunr `$this`. else will return the option value
+if you specify a $value will set it and return `$this`. else will return the option value
 
 Definition: `public function opt($name, $value=null)`
 

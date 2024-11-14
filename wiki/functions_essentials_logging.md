@@ -127,6 +127,17 @@ Parameters:
 
  * `string $name` Category to add
 
+## <a id='ccf3649dfd97766323beba29909ef161'/>logging_has_category
+Checks if a category has been added.
+
+Definition: `public function logging_has_category($name)`
+
+Returns: `bool` Whether the category is present.
+
+Parameters:
+
+ * `string $name` Category to check for
+
 ## <a id='6e6f4e9deeab27382bca1ffddc96a6b5'/>logging_remove_category
 Removes a category from all loggers.
 

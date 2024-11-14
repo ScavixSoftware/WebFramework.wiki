@@ -69,7 +69,7 @@ Returns: `bool` True if successful, else false
 
 Parameters:
 
- * `string $name` The LOCK name
+ * `array|string $name` The LOCK name as single string or array of lock names to release
 
 ##  class <a id='eb3b02d56cd8f668958c8860f6e9386a'/>WdfBuffer
 Implements buffering methods.
@@ -199,10 +199,15 @@ All controllers must implement this interface
 
 **Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
 
+##  interface <a id='615d9b679952aede227a5e7787fe4bd0'/>ILogWritable
+Defines an objects that handles log-string creation itself.
+
+**Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
+
 ##  class <a id='8e2732da78358e2815cafb7dd802ce07'/>WdfException
 Transparently wraps Exceptions thus providing a way to catch them easily while still having the original
 Exception information.	
-Using static [WdfException::Raise](classes_system_objects#wiki-36ec8dc76bf55896199b1276242944af)() method you can pass in multiple arguments. ScavixWDF will try to detect	
+Using static [WdfException](classes_system_objects#wiki-8e2732da78358e2815cafb7dd802ce07)() method you can pass in multiple arguments. ScavixWDF will try to detect	
 if there's an exception object given and use it (the first one detected) as inner exception object.	
 ```php	
 WdfException::Raise('My simple test');	
@@ -215,80 +220,6 @@ try{ $i=42/0; }catch(Exception $ex){ WdfException::Raise('That was stupid!',$ex)
 **Extends**: [Exception](https://www.php.net/manual/en/class.exception.php)
 
 **Subclasses**: [ToDoException](classes_system_objects#wiki-74a9769eab2d7ac9e892bc7df6529d2e), [WdfDbException](classes_system_objects#wiki-5354ab88b2a6ad50e58a6379a25ca1c8)
-
-### <a id='86f1b51550543322cd1d584eef2b2d90'/>getCodeEx
-Calls this or the inner exceptions getCode() method.	
-See http://www.php.net/manual/en/exception.getcode.php
-
-Definition: `public function getCodeEx()`
-
-Returns: `string` Returns the exception code as integer
-
-### <a id='cdca00dab28d22fd5727e571b3f51bda'/>getFileEx
-Calls this or the inner exceptions getFile() method.	
-See http://www.php.net/manual/en/exception.getfile.php
-
-Definition: `public function getFileEx()`
-
-Returns: `string` Returns the filename in which the exception was created
-
-### <a id='064e0136dc638b69eb9f960164ff0479'/>getLineEx
-Calls this or the inner exceptions getLine() method.	
-See http://www.php.net/manual/en/exception.getline.php
-
-Definition: `public function getLineEx()`
-
-Returns: `string` Returns the line number where the exception was created
-
-### <a id='340581dc4e3a266827cc207965654439'/>getMessageEx
-Returns exception message.	
-Check if there's an inner exception and combines this and that messages into one if so.
-
-Definition: `public function getMessageEx()`
-
-Returns: `string` Combined message
-
-### <a id='4b5c39ce3d3f565efc35c3154f18e2e5'/>getTraceEx
-Calls this or the inner exceptions getTrace() method.	
-See http://www.php.net/manual/en/exception.gettrace.php
-
-Definition: `public function getTraceEx()`
-
-Returns: `array` Returns the Exception stack trace as an array
-
-### <a id='ce0be71e33226e4c1db2bcea5959f16b'/>Log
-Use this to easily log an exception the nice way.	
-Ensures that all your exceptions are logged the same way, so they are easily readable.	
-sample:	
-```php	
-try{	
-some code	
-}catch(Exception $ex){ WdfException::Log("Weird:",$ex); }	
-```
-Note that Raise method will log automatically, so this is mainly useful when silently catching exceptions.
-
-Definition: `public static function Log($args)`
-
-Returns: `void`
-
-Parameters:
-
- * `mixed $args` Messages to be concatenated
-
-### <a id='36ec8dc76bf55896199b1276242944af'/>Raise
-Use this to throw exceptions the easy way.	
-Can be used from derivered classes too like this:	
-```php	
-ToDoException::Raise('implement myclass->mymethod()');	
-```
-
-Definition: `public static function Raise($args)`
-
-Returns: `void`
-
-Parameters:
-
- * `mixed $args` Messages to be concatenated
 
 ##  class <a id='74a9769eab2d7ac9e892bc7df6529d2e'/>ToDoException
 Thrown when something still needs investigation	
@@ -349,3 +280,50 @@ Returns: `string` SQL
 
 ### <a id='a5dee92b516bcba368533147544ec474'/>RaiseStatement
 **INTERNAL** Raises an Exception for a failed DB Statement.	
+
+
+##  class <a id='6f2638ad451912d84b6fd0683745fe1f'/>TerminationException
+Thrown when some process reached a state where graceful but immidiate termination is required.	
+We use this like this: `TerminationException::WithCode('HTTP_500','Server responded with 500, cannot do that now')`
+
+**Namespace**: [ScavixWDF](namespacetree#wiki-a485e7f70fe92ce26805c2fdae381231)
+
+### <a id='67fefbff37bc2e968e1d77d8a70258f9'/>getReason
+Returns the reason string.
+
+Definition: `public function getReason()`
+
+Returns: `string` The reason this exception was thrown of.
+
+### <a id='1e3332b2cd20d2d3db407a20f6913d0d'/>Silent
+Raises a silent TerminationException.
+
+Definition: `public static function Silent(string $reason, $args)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $reason` The reason for the Exception
+
+ * `array $args` Additional arguments to be logged.
+
+### <a id='d4a9fa383ab700c5bdd6f31cf7df0faf'/>Verbose
+Raises a verbose TerminationException.
+
+Definition: `public static function Verbose(string $reason, $args)`
+
+Returns: `void`
+
+Parameters:
+
+ * `string $reason` The reason for the Exception
+
+ * `array $args` Additional arguments to be logged.
+
+### <a id='1120faac6333732ed9cea3e64512e37d'/>writeLog
+Writes the exception to the log if it is verbose.
+
+Definition: `public function writeLog()`
+
+Returns: `void`
